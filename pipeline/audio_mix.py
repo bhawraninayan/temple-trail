@@ -30,6 +30,7 @@ pp=np.sin(2*np.pi*900*tt[:2400])*np.exp(-tt[:2400]*60)
 for at in [2.6, starts[5]+0.2, starts[5]+0.45, starts[5]+0.7, starts[6]+0.0, starts[6]+0.2, starts[6]+0.4]: add(sfx,at,pp,.5)
 n=lambda x:x/max(1e-6,np.abs(x).max())
 duck=1-.55*np.clip(cv2.GaussianBlur(np.abs(vo).reshape(1,-1),(1,4001),0).ravel()*25,0,1)
-mix=n(vo)*.92+(n(beat)*.26+n(drone)*.06)*duck+n(sfx)*.34
+mix=n(vo)*.85+(n(beat)*.18+n(drone)*.05)*duck+n(sfx)*.22
 mix*=np.minimum(1,(T-t)/.6)
-sf.write('/home/claude/reel5/mix.wav',np.clip(mix,-1,1),SR); print('audio ok',round(T,2))
+mix=mix/max(1e-6,np.abs(mix).max())*0.95  # normalise, never clip
+sf.write('/home/claude/reel5/mix.wav',mix,SR); print('audio ok',round(T,2))

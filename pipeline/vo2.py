@@ -10,12 +10,12 @@ import numpy as np, soundfile as sf, librosa
 from kokoro import KPipeline
 
 SR = 24000
-STYLE = {  # speed, semitones, gain
-    'normal':   (1.12, 0.0, 1.0),
-    'surprise': (1.22, 2.2, 1.15),
-    'excited':  (1.28, 1.2, 1.15),
-    'slow':     (0.92, -1.2, 0.95),
-    'whisper':  (0.98, 0.0, 0.75),
+STYLE = {  # speed, semitones (unused: pitch-shifting distorts), gain
+    'normal':   (1.10, 0.0, 0.90),
+    'surprise': (1.22, 0.0, 1.00),
+    'excited':  (1.25, 0.0, 1.00),
+    'slow':     (0.90, 0.0, 0.85),
+    'whisper':  (0.94, 0.0, 0.55),
 }
 rng = np.random.default_rng(0)
 
@@ -34,6 +34,13 @@ def whisperize(w):
     hp = librosa.effects.preemphasis(y, coef=0.6)
     out = 0.85 * hp / (np.abs(hp).max() + 1e-9) + 0.12 * w / (np.abs(w).max() + 1e-9)
     return out
+
+def soft(w):
+    # quiet, close and dark: gentle low-pass, no phase tricks (they distort)
+    S = librosa.stft(w, n_fft=1024, hop_length=256)
+    f = np.linspace(0, SR / 2, S.shape[0])[:, None]
+    S = S * (1 / (1 + (f / 3500) ** 2))
+    return librosa.istft(S, hop_length=256, length=len(w))
 
 def rise(w, semis=1.5):
     # pitch glide up over the last 40% (surprised question shape)
@@ -57,8 +64,7 @@ def main():
             sp, st, g = STYLE[part.get('s', 'normal')]
             w = trim(np.concatenate([a for _, _, a in p(part['t'], voice=voice, speed=sp)]))
             if st: w = librosa.effects.pitch_shift(w, sr=SR, n_steps=st)
-            if part.get('s') == 'whisper': w = whisperize(w)
-            if part.get('s') == 'surprise' and part['t'].strip().endswith('?'): w = rise(w)
+            if part.get('s') == 'whisper': w = soft(w)
             w = w / (np.abs(w).max() + 1e-9) * 0.9 * g
             segs.append(w); segs.append(np.zeros(int(SR * part.get('p', 0.12))))
         out = np.concatenate(segs)

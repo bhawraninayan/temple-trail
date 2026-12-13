@@ -52,20 +52,27 @@ def s1(t, d):
     img = over(img, en('A · B · C · D ?', 80, YEL, 300, st=6))
     return img
 
+_bgp = None
+def pillar_bg():
+    global _bgp
+    if _bgp is None:
+        im = cv2.cvtColor(cv2.imread(PH + '01.jpg'), cv2.COLOR_BGR2RGB); h, w = im.shape[:2]; sc = max(H / h, W / w) * 1.1
+        im = cv2.resize(im, (int(w * sc), int(h * sc)), interpolation=cv2.INTER_AREA); y0 = (im.shape[0] - H) // 2; x0 = (im.shape[1] - W) // 2
+        _bgp = im[y0:y0 + H, x0:x0 + W]
+    return _bgp
+
 def s2(t, d):
-    s, c = surf(); bg(c, t)
-    p = seg(t, .9, 2.3); n = int(1444 * ease(p))
-    shown = min(140, int(140 * ease(p)))
-    for k in range(shown):
-        r_, col = divmod(k, 20); mpillar(c, 50 + col * 52, 1300 - r_ * 75, .45, k)
-    if t < 1.1:  # buttons exploding
-        e = seg(t, .6, 1.1)
-        for k in range(4):
-            a = k * math.pi / 2 + .6; x = W / 2 + math.cos(a) * 700 * e; y = 900 + math.sin(a) * 700 * e
-            c.save(); c.translate(x, y); c.rotate(e * 4); btn(c, -150, -70, 300, 140, PINK); c.restore()
-    img = to_rgb(s)
-    img = over(img, pop(en(f'{n:,}', 260, YEL, 300, st=14), seg(t, 1.0, 1.3), 450, kind='elastic'), seg(t, 1.0, 1.1))
-    img = over(img, en('PILLARS · NO TWO ALIKE', 64, WHITE, 590, st=6), seg(t, d * .65, d * .75))
+    p = seg(t, .9, 2.4); n = int(1444 * ease(p))
+    if t < .9:
+        s, c = surf(); bg(c, t); img = to_rgb(s)
+        img = over(img, pop(hi('जवाब', 140, YEL, 700, st=10), seg(t, 0, .3), 800))
+        return img
+    z = 1.15 - .1 * ease(seg(t, .9, d)); bgi = cv2.warpAffine(pillar_bg(), cv2.getRotationMatrix2D((W / 2, H / 2), 0, z), (W, H), borderMode=cv2.BORDER_REFLECT)
+    img = cv2.addWeighted(bgi, .55 + .3 * ease(seg(t, .9, 1.6)), np.zeros_like(bgi), 0, 0)
+    img = over(img, pop(en(f'{n:,}', 260, YEL, 300, st=14), seg(t, .9, 1.2), 450, kind='elastic'))
+    img = over(img, en('MARBLE PILLARS', 80, WHITE, 590, st=8), seg(t, 1.4, 1.7))
+    img = over(img, en('NO TWO ARE THE SAME', 66, YEL, 700, st=7), seg(t, d * .6, d * .7))
+    img = over(img, en('REAL PHOTO · RANAKPUR', 36, WHITE, 1760, st=3))
     return img
 
 def s3(t, d):
@@ -87,10 +94,17 @@ def s3(t, d):
 
 def s4(t, d):
     s, c = surf(); bg(c, t)
+    p = back(seg(t, 0, .5)); c.save(); c.translate(W / 2, 760); c.scale(S(p * 1.5), S(p * 1.5)); c.set_source_rgba(1, 1, 1, .92)
+    for (x, y, r) in ((-160, 0, 120), (0, -60, 150), (160, 0, 120), (-60, 60, 110), (80, 60, 110)): c.arc(x, y, r, 0, 2 * math.pi); c.fill()
+    # celestial vehicle (vimana) floating in the dream
+    fy = 10 * math.sin(t * 3); c.set_source_rgb(*YEL)
+    c.rectangle(-120, 40 + fy, 240, 40); c.fill()
+    for k in range(3): c.arc(-70 + k * 70, 40 + fy, 32, math.pi, 2 * math.pi); c.fill()
+    c.move_to(-40, -10 + fy); c.line_to(0, -90 + fy); c.line_to(40, -10 + fy); c.close_path(); c.fill()
+    c.restore()
     img = to_rgb(s)
-    img = place_card(img, PH + '00.jpg', seg(t, 0, .4), cy=720, ang0=-4)
-    s2_, c2 = surf()
-    img = over(img, pop(en('CLEAR VIEW, THEY SAY', 58, WHITE, 1100, st=6), seg(t, .5, .8), 1130))
+    img = over(img, en('A DREAM OF A CELESTIAL VEHICLE', 54, WHITE, 300, st=6), seg(t, .4, .7))
+    if t > d * .55: img = place_card(img, PH + '04.jpg', seg(t, d * .55, d * .55 + .4), cy=800, ang0=4)
     return img
 
 def s5(t, d):

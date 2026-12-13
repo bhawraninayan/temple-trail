@@ -147,6 +147,8 @@ def chunks(t, n=3):
     return out
 def clean(x):
     for ch in ',…।.!?"\'': x = x.replace(ch, '')
+    x = x.replace('-', ' ')
+    x = ''.join(chr(0x966 + int(ch)) if ch.isdigit() and ch.isascii() else ch for ch in x)
     return x.strip()
 
 # ---------- audio ----------

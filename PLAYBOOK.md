@@ -24,3 +24,27 @@ Plan + results sheet: https://claude.ai/artifact/JaNg171HX3GoLW659anX2u
 ## Never
 - Never store or use the account password. Never commit secrets.
 - Never post a claim you could not verify.
+
+
+## v3 rules (14 Dec 2026, from Nayan's feedback) — these override anything above
+
+### 1. Facts: Wikipedia first
+- Before writing a script, read the temple's English Wikipedia article (shell works: `curl -A "TempleTrailReels/1.0" "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&redirects=1&titles=<Title>"`).
+- Every number and claim in the voice, on-screen text and caption must be in Wikipedia OR in 2 other reliable sources. If Wikipedia says something is tradition/legend ("local oral tradition", "it is said"), say so in Hindi (परंपरा कहती है / लोककथा / कहते हैं). Never write "only one in India", "never", "nobody knows" unless Wikipedia says so.
+- Write a `facts.md` next to the reel: each claim -> source sentence/URL. Commit it with the reel.
+
+### 2. Voice: ElevenLabs (connector), not Kokoro
+- Use the ElevenLabs connector: creative_generate_speech, model eleven_v4, one call per reel with the WHOLE script; separate lines with `[long pause]`; use tags like [whispers] [surprised] [dramatically] [excited] [slowly] [warmly] [curious] [gasps] [pause].
+- Narrators already tested (Hindi): Kaanha DDavU0DewxVhl2DCyu3L (dramatic mythology), Ayush M RQFxpumf4EpUbos0ISTw (thriller/mystery), Daarsh M ZKLMo7Hivg10TWXRJJCi (energetic epic), Anand Bhidu 9nC1whdLrvjfHf0WgaUY (expressive conversational), Ronav M X40UMynwtoQ3QLmPu5dV (gentle storyteller). Rotate; don't reuse the previous reel's narrator.
+- Call account_get_usage first. A reel costs ~1000 credits (2 takes). If remaining credits are below the estimate (estimate_only), do NOT fall back to Kokoro: skip the reel and tell Nayan credits ran out.
+- After the run: creative_get_flow_run_status once completed -> download media[0].url with curl (elevenlabsusercontent.com is reachable) -> read the `words` timestamps -> line start = first spoken word after each `[long pause]` -> `python3 pipeline/el_cut.py <work> <mp3> <start0,start1,...> <end>` writes vo_N.wav. lines.json "t" = the spoken text of each line without tags.
+- Digits in captions are converted to Devanagari digits automatically (engine.clean).
+
+### 3. Watch it as a viewer before posting (mandatory)
+Render stills (`python3 reel.py stills`) and LOOK at every frame. Fail and fix if any is true:
+- what is on screen does not match what the voice says at that moment (e.g. saying "1444 pillars" while showing abstract sticks -> show a real photo of the pillars instead);
+- a big number/claim appears with no visual that makes sense of it;
+- any box/tofu glyph, text overlapping text, caption covering the main visual;
+- a drawing could be mistaken for the real temple without the word ILLUSTRATION or a real photo nearby;
+- the first 2 seconds have no hook text.
+Then extract 6 frames from the final mp4 and check again. Use at least one real Wikimedia photo exactly where the most important claim is made.

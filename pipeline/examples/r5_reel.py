@@ -54,8 +54,8 @@ def s1(t, d):
     for k, ch in enumerate(name):
         pk = seg(t, .4 + k * .07, .65 + k * .07)
         img = over(img, pop(en(ch, 150, YEL, 970, serif=True, st=8, x=W / 2 + (k - 3) * 112), pk, 1060), pk)
-    img = over(img, en('THE SCULPTOR', 56, WHITE, 1170, st=4), seg(t, d * .5, d * .6))
-    img = over(img, pop(en('ONLY ONE IN INDIA', 70, INK, 260, st=0, box=((1, .88, .4, 1), 20)), seg(t, d * .55, d * .75), 300))
+    img = over(img, en('NAMED AFTER ITS ARCHITECT', 56, WHITE, 1170, st=4), seg(t, d * .5, d * .6))
+    img = over(img, pop(en('BY TRADITION', 64, INK, 260, st=0, box=((1, .88, .4, 1), 20)), seg(t, d * .55, d * .75), 300))
     return img
 
 def s2(t, d):
@@ -70,6 +70,7 @@ def s2(t, d):
     img = over(img, pop(en('1213 CE', 190, WHITE, 300, st=12), seg(t, 0, .35), 400, kind='elastic'))
     img = over(img, en('KAKATIYA KING GANAPATI DEVA', 50, YEL, 1040, st=4), seg(t, .5, .8))
     img = over(img, en('GENERAL RECHARLA RUDRA', 56, WHITE, 1110, st=5), seg(t, 1.0, 1.3))
+    img = over(img, pop(en('40 YEARS TO BUILD', 90, YEL, 1230, st=8), seg(t, d * .75, d * .85), 1280))
     return img
 
 def s3(t, d):
@@ -102,7 +103,7 @@ def s4(t, d):
     for k in range(4): c.move_to(80 + k * 20, 1150); c.line_to(80 + k * 20 + 30 * math.sin(t * 25 + k), 1250); c.stroke()
     img = to_rgb(s)
     img = over(img, pop(en('SAND-BOX FOUNDATION', 74, YEL, 1680, st=6), seg(t, .2, .5), 1720))
-    img = over(img, pop(en('800 YEARS STRONG', 90, WHITE, 260, st=8), seg(t, d * .6, d * .8), 320))
+    img = over(img, pop(en('BUILT TO ABSORB QUAKES', 74, WHITE, 260, st=8), seg(t, d * .6, d * .8), 320))
     return img
 
 def s5(t, d):

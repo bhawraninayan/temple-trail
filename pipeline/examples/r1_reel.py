@@ -72,19 +72,21 @@ def s2(t, d):
     c.move_to(-110, 40); c.line_to(-110, -40); c.line_to(-55, 0); c.line_to(0, -70); c.line_to(55, 0); c.line_to(110, -40); c.line_to(110, 40); c.close_path(); c.fill(); c.restore()
     img = to_rgb(s)
     img = over(img, en('RAJARAJA CHOLA I', 60, INK, 420, st=0), seg(t, .2, .4))
+    if tiers > 0: img = over(img, en(f'{tiers} STOREYS', 90, WHITE, 1560 - 170, st=8), seg(t, .6, .8))
     img = over(img, pop(en('1010 CE', 150, RED, 520, st=10), seg(t, .5, .8), 610, kind='elastic'), seg(t, .5, .6))
     return img
 
 def s3(t, d):
     s, c = surf(); vgrad(c, SKY1, SKY2); ground(c, 1500)
-    # ramp from left ground to top of tower
-    top = 1500 + vimana(c, 760, 1500, .8) * .8
-    c.set_source_rgba(*SAND_D, .9); c.set_line_width(26); c.move_to(-50, 1500); c.line_to(700, top + 40); c.stroke()
-    p = ease(seg(t, .1, d - .5)); bx = -50 + (700 - -50) * p; by = 1500 + (top + 40 - 1500) * p
-    c.save(); c.translate(bx, by - 60); c.rotate(math.atan2(top + 40 - 1500, 750)); c.set_source_rgb(*hx('8d8d8d')); rrect(c, -80, -60, 160, 110, 16); c.fill(); c.restore()
+    imp = .9; sh = max(0, 1 - (t - imp) / .3) if t > imp else 0
+    c.translate(rng.normal(0, 12 * sh), rng.normal(0, 12 * sh))
+    top = 1500 + vimana(c, W / 2, 1500, .75, tiers=13) * .75
+    p = bounce(seg(t, .1, imp + .2)); by = -300 + (top - 40 - -300) * p
+    c.set_source_rgb(*hx('7d7d7d')); rrect(c, W / 2 - 75, by - 70, 150, 110, 14); c.fill()
+    c.set_source_rgba(0, 0, 0, .25); c.rectangle(W / 2 - 75, by + 20, 150, 20); c.fill()
     img = to_rgb(s)
-    img = over(img, pop(en('80 TONNES?', 130, RED, 230, st=10), seg(t, .2, .5), 320))
-    img = over(img, hi('कहा जाता है', 64, INK, 400, st=0), seg(t, .4, .6))
+    img = over(img, pop(en('80 TONNES', 140, RED, 230, st=12), seg(t, imp, imp + .3), 320, kind='elastic'), seg(t, imp, imp + .1))
+    img = over(img, en('ONE GRANITE BLOCK ON TOP', 52, INK, 400, st=0), seg(t, imp + .4, imp + .7))
     return img
 
 def s4(t, d):

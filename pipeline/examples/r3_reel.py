@@ -43,14 +43,16 @@ def s1(t, d):
     s, c = surf(); bg(c, t)
     shift = -200 + 300 * ease(t / d)
     c.save(); c.translate(shift, 0)
-    c.set_source_rgb(*STONE); rrect(c, 420, 760, 520, 420, 30); c.fill()
-    c.set_source_rgb(*STONE_L); c.move_to(440, 760); c.line_to(680, 520); c.line_to(920, 760); c.close_path(); c.fill()
+    c.set_source_rgb(*STONE); c.rectangle(400, 980, 560, 200); c.fill()
+    for k in range(6):
+        w = 520 - k * 70; c.set_source_rgb(*(STONE_L if k % 2 else STONE)); c.rectangle(680 - w / 2, 980 - (k + 1) * 62, w, 62); c.fill()
+    c.set_source_rgb(*STONE_L); c.arc(680, 980 - 6 * 62, 70, math.pi, 2 * math.pi); c.fill()
     wheel(c, 520, 1200, 120, t * 4); wheel(c, 840, 1200, 120, t * 4)
     for k in range(7): horse(c, 20 + k * 52, 1290 - (k % 2) * 40, .75, t * 10 + k)
     c.restore()
     img = to_rgb(s)
     img = over(img, bignum(3, seg(t, 0, .35)))
-    img = over(img, en('7 HORSES · 1 STONE CHARIOT', 56, NAVY, 560, st=0), seg(t, .6, .9))
+    img = over(img, en('A TEMPLE BUILT AS A STONE CHARIOT', 52, NAVY, 560, st=0), seg(t, .6, .9))
     return img
 
 def s2(t, d):

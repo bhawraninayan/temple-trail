@@ -1,3 +1,66 @@
 [
- {"day": 1, "slot": "A", "temple": "Kailasa, Ellora", "hook_type": "Mystery question", "file": "reels/001-kailasa-ellora-v4.mp4", "media_id": "18107260175055425", "posted_ist": "2026-12-13 22:30"}
+ {
+  "day": 1,
+  "slot": "A",
+  "temple": "Kailasa, Ellora",
+  "hook_type": "Mystery question",
+  "file": "reels/001-kailasa-ellora-v4.mp4",
+  "media_id": "18107260175055425",
+  "posted_ist": "2026-12-13 22:30"
+ },
+ {
+  "day": "bulk-2026-12-14",
+  "slot": "R3",
+  "temple": "Konark Sun Temple",
+  "hook_type": "Countdown listicle",
+  "voice": "hf_beta",
+  "file": "reels/002-konark-countdown.mp4",
+  "media_id": null,
+  "status": "scheduled",
+  "posted_ist": "2026-12-14 08:11"
+ },
+ {
+  "day": "bulk-2026-12-14",
+  "slot": "R2",
+  "temple": "Lepakshi",
+  "hook_type": "POV / investigation",
+  "voice": "hm_psi",
+  "file": "reels/003-lepakshi-hanging-pillar.mp4",
+  "media_id": null,
+  "status": "scheduled",
+  "posted_ist": "2026-12-14 10:41"
+ },
+ {
+  "day": "bulk-2026-12-14",
+  "slot": "R4",
+  "temple": "Ranakpur",
+  "hook_type": "Quiz / challenge",
+  "voice": "hm_omega",
+  "file": "reels/004-ranakpur-quiz.mp4",
+  "media_id": null,
+  "status": "scheduled",
+  "posted_ist": "2026-12-14 13:41"
+ },
+ {
+  "day": "bulk-2026-12-14",
+  "slot": "R5",
+  "temple": "Ramappa",
+  "hook_type": "Experiment / unique fact",
+  "voice": "hm_psi",
+  "file": "reels/005-ramappa-floating-bricks.mp4",
+  "media_id": null,
+  "status": "scheduled",
+  "posted_ist": "2026-12-14 16:41"
+ },
+ {
+  "day": "bulk-2026-12-14",
+  "slot": "R1",
+  "temple": "Brihadeeswarar",
+  "hook_type": "Myth-buster",
+  "voice": "hf_alpha",
+  "file": "reels/006-brihadeeswarar-myth.mp4",
+  "media_id": null,
+  "status": "scheduled",
+  "posted_ist": "2026-12-14 18:41"
+ }
 ]

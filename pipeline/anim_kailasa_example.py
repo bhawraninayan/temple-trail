@@ -7,7 +7,7 @@ import numpy as np, cv2, cairocffi as cairo, soundfile as sf
 from PIL import Image, ImageDraw, ImageFont
 
 W, H, FPS = 1080, 1920, 30
-VO = '/home/claude/reel3'; OUT = '/home/claude/reel4'
+VO = '/home/claude/reel5'; OUT = '/home/claude/reel5'
 FD = '/home/claude/fonts/'
 HI = FD + 'noto-sans-devanagari-devanagari-700-normal.ttf'
 EN = FD + 'noto-sans-devanagari-latin-700-normal.ttf'
@@ -491,5 +491,5 @@ if __name__ == '__main__':
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', f'{OUT}/list.txt', '-c', 'copy', f'{OUT}/v.mp4'], check=True)
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', f'{OUT}/v.mp4', '-i', f'{VO}/mix.wav', '-map', '0:v', '-map', '1:a', '-c:v', 'libx264',
                     '-preset', 'veryfast', '-crf', '24', '-maxrate', '5M', '-bufsize', '10M', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '160k',
-                    '-shortest', '-movflags', '+faststart', f'{OUT}/Kailasa_Reel_v4_animated.mp4'], check=True)
+                    '-shortest', '-movflags', '+faststart', f'{OUT}/Kailasa_Reel_v5_voice.mp4'], check=True)
     print('done', round(TOTAL, 1))

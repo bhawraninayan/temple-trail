@@ -1,5 +1,5 @@
 import numpy as np, soundfile as sf, json, cv2
-VO='/home/claude/reel3'; SR=24000; GAP=0.12
+VO='/home/claude/reel5'; SR=24000; GAP=0.12
 lines=json.load(open(f'{VO}/lines.json'))
 parts=[np.concatenate([sf.read(f'{VO}/vo_{i}.wav')[0],np.zeros(int(GAP*SR))]) for i in range(len(lines))]
 starts=np.cumsum([0]+[len(p)/SR for p in parts[:-1]])
@@ -32,4 +32,4 @@ n=lambda x:x/max(1e-6,np.abs(x).max())
 duck=1-.55*np.clip(cv2.GaussianBlur(np.abs(vo).reshape(1,-1),(1,4001),0).ravel()*25,0,1)
 mix=n(vo)*.92+(n(beat)*.26+n(drone)*.06)*duck+n(sfx)*.34
 mix*=np.minimum(1,(T-t)/.6)
-sf.write('/home/claude/reel3/mix.wav',np.clip(mix,-1,1),SR); print('audio ok',round(T,2))
+sf.write('/home/claude/reel5/mix.wav',np.clip(mix,-1,1),SR); print('audio ok',round(T,2))

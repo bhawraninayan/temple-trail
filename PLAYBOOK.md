@@ -48,3 +48,11 @@ Render stills (`python3 reel.py stills`) and LOOK at every frame. Fail and fix i
 - a drawing could be mistaken for the real temple without the word ILLUSTRATION or a real photo nearby;
 - the first 2 seconds have no hook text.
 Then extract 6 frames from the final mp4 and check again. Use at least one real Wikimedia photo exactly where the most important claim is made.
+
+
+### 4. Free voice: F5-Hindi cloned from Nayan's own recording (preferred once voice/reference.wav exists)
+- Setup: `pip install --break-system-packages -q f5-tts && pip uninstall -y torchcodec --break-system-packages` (pipeline/f5run.py patches torchaudio.load to use soundfile).
+- Model: SPRINGLab/F5-Hindi-24KHz (CC-BY-4.0, credit "voice model: SPRING Lab, IIT Madras" in the caption), config F5TTS_Small, CPU, nfe_step 24: ~13x slower than real time (about 7 min per reel).
+- Generate one line at a time: `python3 pipeline/f5run.py voice/reference.wav "$(cat voice/reference.txt)" "<line text>" <work>/vo_<i>.wav`. Emotion comes from the reference recording and from punctuation (… ! ?), not tags.
+- Check every line with whisper-small ASR (language hi); regenerate any line that comes back garbled.
+- Only ever clone voice/reference.wav (Nayan's own voice, recorded for this page). Never clone ElevenLabs or any other person's voice.

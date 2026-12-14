@@ -63,3 +63,9 @@ Instagram caps posts/reels at 5 hashtags (since Dec 2025). Use exactly 5: temple
 
 ## Growth rules
 No follow/unfollow bots, no bought or bot views, no logging in with the password. Grow with hooks (watch first 3s skip rate), shares-worthy facts, 5 hashtags, YouTube Shorts cross-post, replying to every genuine comment within the hour.
+
+## Reel format rules (from 14 Dec data)
+- Kailasa: 1,011 views, 30% skip, ~12.5s avg watch. Konark: 126 views, 47% skip. The first 3 seconds decide reach.
+- Length 20-25 s. The temple must be on screen in the first second, with a "wait, what?" question over it.
+- Run reels as a numbered series ("Temple #N"). The last line asks viewers to follow for #N+1.
+- Every reel is also uploaded as a YouTube Short (queue, 1/day on the free plan).

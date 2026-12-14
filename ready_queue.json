@@ -1,0 +1,16 @@
+{
+ "note": "Finished reels waiting to post. Daily runs post the first item here INSTEAD of making a new reel, after the checks in 'before_post'.",
+ "queue": [
+  {
+   "file": "reels/007-golden-temple-langar.mp4",
+   "temple": "Golden Temple (Harmandir Sahib), Amritsar",
+   "hook_type": "number-first question + payoff (IG9)",
+   "style": "Remotion + Remocn, real photos",
+   "voice": "ElevenLabs Anand Bhidu - Expressive",
+   "before_post": "Open the Commons pages of the 3 photos listed in facts/2026-12-14-golden-temple.md and replace PHOTO_CREDITS with 'Author, licence' for each. If you cannot confirm them, write 'Photos: Wikimedia Commons contributors (free licences), details in our repo' instead.",
+   "caption": "रोज़ 1,00,000 से ज़्यादा थालियाँ… और बिल ₹0 🙏\n\nअमृतसर का हरमंदिर साहिब (स्वर्ण मंदिर)। यहाँ के लंगर में कोई भी, किसी भी धर्म या हैसियत का, ज़मीन पर एक कतार में बैठकर मुफ़्त खाना खाता है। 1830 में महाराजा रणजीत सिंह ने इस पर सोने की परत चढ़वाई, और इसके 4 दरवाज़े बताते हैं कि ये सबके लिए खुला है।\n\nआपने यहाँ लंगर खाया है? 👇 कमेंट करो\n\n📸 PHOTO_CREDITS. Animation is AI-assisted; voice by ElevenLabs.\n\n#GoldenTemple #Amritsar #Langar #IndianTemples #TempleTrail",
+   "yt_title": "रोज़ 1 लाख लोग, बिल ₹0! 🙏 स्वर्ण मंदिर का लंगर #shorts",
+   "thumb_offset": 4300
+  }
+ ]
+}

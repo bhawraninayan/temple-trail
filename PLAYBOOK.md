@@ -87,3 +87,17 @@ No follow/unfollow bots, no bought or bot views, no logging in with the password
 - ElevenLabs free plan = 10,000 credits a month; one take of a 30 s reel costs about 550. Check account_get_usage first; if under 600 credits are left, don't make the reel: post the next ready reel if any, otherwise tell Nayan the voice credits are out.
 - Wikimedia rate-limits our machine: find file names with WebSearch (allowed_domains commons.wikimedia.org), download 1280px thumbs from upload.wikimedia.org one at a time with 20 s gaps, and record author + licence for the caption. Never use a photo whose licence you couldn't confirm without saying so in the caption.
 - Hashtags: exactly 5. Captions: hook in the first 125 characters, specific number, one ask.
+
+## Lessons (day 1-2, checked 14 Dec 18:41 IST)
+| Reel | Hook type | Views | Avg watch | Skip in 3 s |
+|---|---|---|---|---|
+| Kailasa (13 Dec) | Mystery question ("2 lakh tonnes… where did it go?") | 1,274 | 11.7 s | 35% |
+| Ramappa | Surprising fact / experiment (floating bricks) | 22 (2 h old) | 11.8 s | 35% |
+| Konark | Countdown listicle | 159 | 8.4 s | 51% |
+| Ranakpur | Quiz ("count the pillars in 3 s") | 28 (5 h old) | 6.9 s | 70% |
+| Brihadeeswarar | Myth-buster | too new | | |
+- WIN: open on a "wait, what?" fact or mystery question with the temple on screen (Kailasa, Ramappa). They hold ~12 s and lose only a third of viewers in 3 s.
+- LOSE: quiz and countdown openers. 50-70% swipe away in 3 s. Don't use them as the opening; a countdown can sit inside a reel, not start it.
+- Shares are 0 everywhere: end on a line people want to send (a "did you know your friend doesn't know this" fact), not only "follow".
+- Reels posted later the same day got far less reach: spread posts out (09:11 / 13:11 / 19:11), never stack more than 3 a day.
+- Tomorrow: Golden Temple (number + question hook) goes first; new reels copy the Kailasa/Ramappa opening.

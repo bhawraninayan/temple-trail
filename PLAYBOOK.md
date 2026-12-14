@@ -101,3 +101,9 @@ No follow/unfollow bots, no bought or bot views, no logging in with the password
 - Shares are 0 everywhere: end on a line people want to send (a "did you know your friend doesn't know this" fact), not only "follow".
 - Reels posted later the same day got far less reach: spread posts out (09:11 / 13:11 / 19:11), never stack more than 3 a day.
 - Tomorrow: Golden Temple (number + question hook) goes first; new reels copy the Kailasa/Ramappa opening.
+
+## Lessons (YouTube research, 15 Dec 2026, pipeline/yt_research.py)
+- #1 temple Short by far: Great Big Story, "भारत का स्वर्ण मंदिर प्रतिदिन 100,000 लोगों को भोजन कराता है" (~1.07M views). Same angle as our ready reel 007: post it first.
+- Next best are "रहस्य" (mystery) titles about famous temples: Tirupati, Jwalamukhi, Kailasa, Kamakhya, Jagannath. Mystery + famous name beats generic "5 facts" titles (those sit under 100 views).
+- Median length of the top Shorts is ~48 s; ours (25-35 s) is fine, keep it.
+- Agent Reach was checked and rejected: its Instagram part only reads, needs a logged-in desktop Chrome session (cookies) and risks flags. Never like/follow/comment automatically.

@@ -56,3 +56,10 @@ Then extract 6 frames from the final mp4 and check again. Use at least one real 
 - Generate one line at a time: `python3 pipeline/f5run.py voice/reference.wav "$(cat voice/reference.txt)" "<line text>" <work>/vo_<i>.wav`. Emotion comes from the reference recording and from punctuation (… ! ?), not tags.
 - Check every line with whisper-small ASR (language hi); regenerate any line that comes back garbled.
 - Only ever clone voice/reference.wav (Nayan's own voice, recorded for this page). Never clone ElevenLabs or any other person's voice.
+
+
+## Hashtags (updated 14 Dec 2026)
+Instagram caps posts/reels at 5 hashtags (since Dec 2025). Use exactly 5: temple name, place/state, 1 topic tag (e.g. #Kakatiya, #HangingPillar), #IndianTemples, #TempleTrail. Never more.
+
+## Growth rules
+No follow/unfollow bots, no bought or bot views, no logging in with the password. Grow with hooks (watch first 3s skip rate), shares-worthy facts, 5 hashtags, YouTube Shorts cross-post, replying to every genuine comment within the hour.

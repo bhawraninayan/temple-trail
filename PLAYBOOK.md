@@ -69,3 +69,8 @@ No follow/unfollow bots, no bought or bot views, no logging in with the password
 - Length 20-25 s. The temple must be on screen in the first second, with a "wait, what?" question over it.
 - Run reels as a numbered series ("Temple #N"). The last line asks viewers to follow for #N+1.
 - Every reel is also uploaded as a YouTube Short (queue, 1/day on the free plan).
+
+## Open-source tools in the pipeline (14 Dec)
+- faster-whisper (github.com/SYSTRAN/faster-whisper, MIT): engine.py syncs each caption chunk to the spoken word (words_i.json cache, ~5 s per line). On by default; theme sync_words=False turns it off. Install: pip install faster-whisper (pass audio as a numpy array, because the PyAV version here breaks file decoding).
+- yt-dlp (github.com/yt-dlp/yt-dlp, Unlicense): pipeline/yt_research.py lists the top temple Shorts by views. Run it in the weekly review and pick topics and hook styles from the winners. Research only; never re-upload anyone's video.
+- Not used, by rule: follow/like bots, view boosters, password-login tools (instagrapi etc.).

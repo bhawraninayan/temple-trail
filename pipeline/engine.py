@@ -151,6 +151,34 @@ def clean(x):
     x = ''.join(chr(0x966 + int(ch)) if ch.isdigit() and ch.isascii() else ch for ch in x)
     return x.strip()
 
+
+# ---------- word-synced captions (faster-whisper) ----------
+def word_starts(work, i):
+    """Start time of each spoken word in vo_i.wav; cached in words_i.json. None if unavailable."""
+    p = f'{work}/words_{i}.json'
+    if os.path.exists(p): return json.load(open(p))
+    try:
+        from faster_whisper import WhisperModel
+        import scipy.signal as ss
+        global _WM
+        if '_WM' not in globals(): _WM = WhisperModel('small', device='cpu', compute_type='int8')
+        a, sr = sf.read(f'{work}/vo_{i}.wav'); a = a.mean(1) if a.ndim > 1 else a
+        a = ss.resample_poly(a, 16000, sr).astype(np.float32)
+        segs, _ = _WM.transcribe(a, language='hi', word_timestamps=True)
+        st = [round(w.start, 3) for s in segs for w in s.words]
+    except Exception as e:
+        print('word timing skipped:', e); return None
+    json.dump(st, open(p, 'w')); return st
+
+def synced_bounds(work, i, cks, d):
+    st = word_starts(work, i)
+    if not st: return None
+    nw = sum(len(c.split(' ')) for c in cks); out = []; k = 0
+    for c in cks:
+        j = min(len(st) - 1, int(round(k * len(st) / nw)))  # map script word index -> spoken word index
+        out.append(0.0 if not out else max(out[-1] + .05, st[j])); k += len(c.split(' '))
+    return out
+
 # ---------- audio ----------
 def make_audio(work, n_lines, cut_times, theme):
     vo = np.concatenate([np.concatenate([sf.read(f'{work}/vo_{i}.wav')[0], np.zeros(int(GAP * SR))]) for i in range(n_lines)])
@@ -204,6 +232,7 @@ def build(work, scenes, out_name, theme, stills=False):
         d = durs[i]; n = int(round(d * FPS)); fn = scenes[i]
         cks = chunks(l['t'], theme.get('words', 3)); tot = sum(len(x) for x in cks); bounds = []; acc = 0
         for x in cks: bounds.append(acc / tot * (d - GAP)); acc += len(x)
+        if theme.get('sync_words', True) and not stills: bounds = synced_bounds(work, i, cks, d) or bounds
         caps = [hi(clean(x), cap_sz, hl if (j == len(cks) - 1 and theme.get('hl_last')) else cap_col, cap_y, st=8, box=cap_box) for j, x in enumerate(cks)]
         frames = range(n) if not stills else [int(n * q) for q in (0.2, 0.55, 0.9)]
         if not stills:

@@ -15,9 +15,10 @@
   "hook_type": "Countdown listicle",
   "voice": "Daarsh M (ElevenLabs)",
   "file": "reels/002-konark-countdown-v2.mp4",
-  "media_id": null,
-  "status": "scheduled",
-  "posted_ist": "2026-12-14 08:11"
+  "media_id": "17885278947651847",
+  "status": "posted",
+  "posted_ist": "2026-12-14 08:11",
+  "story_media_id": "18111476117366108"
  },
  {
   "day": "bulk-2026-12-14",

@@ -1,69 +1,81 @@
 [
- {
-  "day": 1,
-  "slot": "A",
-  "temple": "Kailasa, Ellora",
-  "hook_type": "Mystery question",
-  "file": "reels/001-kailasa-ellora-v4.mp4",
-  "media_id": "18107260175055425",
-  "posted_ist": "2026-12-13 22:30"
- },
- {
-  "day": "bulk-2026-12-14",
-  "slot": "R3",
-  "temple": "Konark Sun Temple",
-  "hook_type": "Countdown listicle",
-  "voice": "Daarsh M (ElevenLabs)",
-  "file": "reels/002-konark-countdown-v2.mp4",
-  "media_id": "17885278947651847",
-  "status": "posted",
-  "posted_ist": "2026-12-14 08:11",
-  "story_media_id": "18111476117366108"
- },
- {
-  "day": "bulk-2026-12-14",
-  "slot": "R2",
-  "temple": "Lepakshi",
-  "hook_type": "POV / investigation",
-  "voice": "Ayush M (ElevenLabs)",
-  "file": "reels/003-lepakshi-hanging-pillar-v3.mp4",
-  "media_id": null,
-  "status": "failed: Instagram error x5 (10:41 + 11:31 IST); not posted",
-  "posted_ist": "2026-12-14 10:41"
- },
- {
-  "day": "bulk-2026-12-14",
-  "slot": "R4",
-  "temple": "Ranakpur",
-  "hook_type": "Quiz / challenge",
-  "voice": "Anand Bhidu (ElevenLabs)",
-  "file": "reels/004-ranakpur-quiz-v2.mp4",
-  "media_id": "18148623568716756",
-  "status": "posted",
-  "posted_ist": "2026-12-14 13:41"
- },
- {
-  "day": "bulk-2026-12-14",
-  "slot": "R5",
-  "temple": "Ramappa",
-  "hook_type": "Experiment / unique fact",
-  "voice": "Ronav M (ElevenLabs)",
-  "file": "reels/005-ramappa-floating-bricks-v3.mp4",
-  "media_id": "18042866279893145",
-  "status": "posted",
-  "posted_ist": "2026-12-14 16:41"
- },
- {
-  "day": "bulk-2026-12-14",
-  "slot": "R1",
-  "temple": "Brihadeeswarar",
-  "hook_type": "Myth-buster",
-  "voice": "Kaanha (ElevenLabs)",
-  "file": "reels/006-brihadeeswarar-myth-v2.mp4",
-  "media_id": "18123494681101140",
-  "status": "posted",
-  "posted_ist": "2026-12-14 18:41",
-  "evening_story_media_id": "18475271752141771",
-  "evening_story_file": "stories/2026-12-14-teaser-golden-temple.jpg"
- }
+  {
+    "day": 1,
+    "slot": "A",
+    "temple": "Kailasa, Ellora",
+    "hook_type": "Mystery question",
+    "file": "reels/001-kailasa-ellora-v4.mp4",
+    "media_id": "18107260175055425",
+    "posted_ist": "2026-12-13 22:30"
+  },
+  {
+    "day": "bulk-2026-12-14",
+    "slot": "R3",
+    "temple": "Konark Sun Temple",
+    "hook_type": "Countdown listicle",
+    "voice": "Daarsh M (ElevenLabs)",
+    "file": "reels/002-konark-countdown-v2.mp4",
+    "media_id": "17885278947651847",
+    "status": "posted",
+    "posted_ist": "2026-12-14 08:11",
+    "story_media_id": "18111476117366108"
+  },
+  {
+    "day": "bulk-2026-12-14",
+    "slot": "R2",
+    "temple": "Lepakshi",
+    "hook_type": "POV / investigation",
+    "voice": "Ayush M (ElevenLabs)",
+    "file": "reels/003-lepakshi-hanging-pillar-v3.mp4",
+    "media_id": null,
+    "status": "failed: Instagram error x5 (10:41 + 11:31 IST); not posted",
+    "posted_ist": "2026-12-14 10:41"
+  },
+  {
+    "day": "bulk-2026-12-14",
+    "slot": "R4",
+    "temple": "Ranakpur",
+    "hook_type": "Quiz / challenge",
+    "voice": "Anand Bhidu (ElevenLabs)",
+    "file": "reels/004-ranakpur-quiz-v2.mp4",
+    "media_id": "18148623568716756",
+    "status": "posted",
+    "posted_ist": "2026-12-14 13:41"
+  },
+  {
+    "day": "bulk-2026-12-14",
+    "slot": "R5",
+    "temple": "Ramappa",
+    "hook_type": "Experiment / unique fact",
+    "voice": "Ronav M (ElevenLabs)",
+    "file": "reels/005-ramappa-floating-bricks-v3.mp4",
+    "media_id": "18042866279893145",
+    "status": "posted",
+    "posted_ist": "2026-12-14 16:41"
+  },
+  {
+    "day": "bulk-2026-12-14",
+    "slot": "R1",
+    "temple": "Brihadeeswarar",
+    "hook_type": "Myth-buster",
+    "voice": "Kaanha (ElevenLabs)",
+    "file": "reels/006-brihadeeswarar-myth-v2.mp4",
+    "media_id": "18123494681101140",
+    "status": "posted",
+    "posted_ist": "2026-12-14 18:41",
+    "evening_story_media_id": "18475271752141771",
+    "evening_story_file": "stories/2026-12-14-teaser-golden-temple.jpg"
+  },
+  {
+    "day": "2026-12-15",
+    "slot": "09:11",
+    "temple": "Golden Temple (Harmandir Sahib), Amritsar",
+    "hook_type": "number-first question + payoff (IG9)",
+    "style": "Remotion + Remocn, real photos",
+    "voice": "ElevenLabs Anand Bhidu - Expressive",
+    "file": "reels/007-golden-temple-langar.mp4",
+    "media_id": "18120468803605612",
+    "status": "posted",
+    "posted_ist": "2026-12-15 09:22"
+  }
 ]

@@ -422,7 +422,7 @@ export function LumenCount(props: LumenCountProps) {
           right: 0,
           top: floorY,
           bottom: 0,
-          background: c.floor,
+          background: bg === "transparent" ? "none" : c.floor,
         }}
       />
       <div

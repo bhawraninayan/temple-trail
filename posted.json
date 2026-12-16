@@ -103,5 +103,17 @@
   "posted_ist": "2026-12-15 20:14",
   "evening_story_media_id": "18097734542689048",
   "evening_story_file": "stories/2026-12-15-teaser-vittala.jpg"
+ },
+ {
+  "day": "2026-12-16",
+  "slot": "09:11",
+  "temple": "Vijaya Vittala Temple, Hampi",
+  "hook_type": "mystery question + number (IG9): पत्थर के खंभे जो संगीत बजाते हैं? / 56",
+  "style": "Remotion + Remocn, real photos",
+  "voice": "ElevenLabs Kaanha - Dramatic Mythology Narrator",
+  "file": "reels/010-vittala-musical-pillars-v2.mp4",
+  "media_id": "18652833133032027",
+  "status": "posted",
+  "posted_ist": "2026-12-16 09:27"
  }
 ]

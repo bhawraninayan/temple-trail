@@ -107,3 +107,13 @@ No follow/unfollow bots, no bought or bot views, no logging in with the password
 - Next best are "रहस्य" (mystery) titles about famous temples: Tirupati, Jwalamukhi, Kailasa, Kamakhya, Jagannath. Mystery + famous name beats generic "5 facts" titles (those sit under 100 views).
 - Median length of the top Shorts is ~48 s; ours (25-35 s) is fine, keep it.
 - Agent Reach was checked and rejected: its Instagram part only reads, needs a logged-in desktop Chrome session (cookies) and risks flags. Never like/follow/comment automatically.
+
+## v5 rules (16 Dec 2026, Nayan: "no reach, too many tokens") — override v4 where they differ
+- Data (11 reels): every reel after Kailasa stalls at ~110-135 views (Instagram's first test batch). Avg watch 6.5-12 s on 30-36 s reels, 0 shares, 0 comments. Daily reach fell 942 -> 111 as we went to 3 reels/day.
+- New schedule: ONE Thursday-night batch task makes the week's reels (up to 7) into ready_queue.json; a light daily task (19:11 IST) only posts the first ready reel to Instagram + one YouTube upload + comment replies. No rendering or research in the daily task.
+- Reels are SHORT: 12-18 s, 25-40 Hindi words, 3-4 scenes, one surprising number, payoff by second 3, ending that loops back to the opening question. Watch-through beats length.
+- Post as Trial Reels (trial_params graduation_strategy SS_PERFORMANCE): shown to non-followers first, shared to followers automatically if it performs.
+- Voice budget: ElevenLabs free = 10,000 credits/month; a short reel costs ~300. Make only as many reels as credits allow.
+- Reuse one composition (src/Short.tsx, JSON per reel) instead of a new .tsx per reel.
+- Wikimedia: batch the commons API licence query (many titles in one request); download from thumb.wikimedia.org (1920px) with 30 s gaps. upload.wikimedia.org thumbs return 429.
+- Never: follow/like bots, view boosters, password/session-login tools. They risk a ban.

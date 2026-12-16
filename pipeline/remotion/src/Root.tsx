@@ -1,4 +1,8 @@
 import React from 'react';
 import {Composition} from 'remotion';
 import {Reel6} from './Reel6';
-export const Root: React.FC = () => <Composition id="Reel6" component={Reel6} durationInFrames={1007} fps={30} width={1080} height={1920}/>;
+import {Reel10, R10_FRAMES} from './Reel10';
+export const Root: React.FC = () => <>
+  <Composition id="Reel6" component={Reel6} durationInFrames={1007} fps={30} width={1080} height={1920}/>
+  <Composition id="Reel10" component={Reel10} durationInFrames={R10_FRAMES} fps={30} width={1080} height={1920}/>
+</>;

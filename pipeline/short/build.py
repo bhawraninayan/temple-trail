@@ -93,7 +93,7 @@ D={
  (2,'किनारे',dict(src='sh4',a=[.72,.5,1.0],b=[.72,.45,1.12],label='बचा बस ये एक',sub='शोर मंदिर')),
  (3,0,dict(src='sh3',a=[.52,.5,1.0],b=[.52,.45,1.12],dark=.45,cta=[CTA,'जो सिर्फ़ बीच देखकर आया','महाबलीपुरम']))],
 }
-if __name__=='__main__':
+def main():
     os.makedirs('props',exist_ok=True); pub='remotion/public'
     for f in os.listdir('ph/img'): subprocess.run(['ffmpeg','-y','-loglevel','error','-i','ph/img/'+f,'-vf',"scale='min(2400,iw)':-2",'-q:v','3',f'{pub}/{f}'],check=True)
     for k in D:
@@ -122,3 +122,4 @@ if __name__=='__main__':
         cut=[x/FPS for x in st]; engine.make_audio(w,1,cut,dict(bpm=92+int(k[:3])%5*4,boom_at=.1))
         subprocess.run(['cp',f'{w}/mix.wav',f'{pub}/{k}.wav']); json.dump(dict(id=k,audio=f'{k}.wav',dur=n,caps=C,scenes=sc),open(f'props/{k}.json','w'),ensure_ascii=False,indent=1)
         print(k,round(dur,1),'s',st,[c['text'] for c in C][:50])
+if __name__=='__main__': main()

@@ -1,0 +1,290 @@
+{
+ "id": "034-gangaikonda",
+ "audio": "034-gangaikonda.wav",
+ "dur": 662,
+ "caps": [
+  {
+   "text": "गंगा का पानी",
+   "startMs": 0,
+   "endMs": 916,
+   "timestampMs": 0,
+   "confidence": 1
+  },
+  {
+   "text": " तमिलनाडु के",
+   "startMs": 916,
+   "endMs": 1838,
+   "timestampMs": 916,
+   "confidence": 1
+  },
+  {
+   "text": " एक कुएँ में?",
+   "startMs": 1838,
+   "endMs": 2655,
+   "timestampMs": 1838,
+   "confidence": 1
+  },
+  {
+   "text": " कैसे?",
+   "startMs": 2655,
+   "endMs": 3194,
+   "timestampMs": 2655,
+   "confidence": 1
+  },
+  {
+   "text": " राजेंद्र चोल",
+   "startMs": 3457,
+   "endMs": 4413,
+   "timestampMs": 3457,
+   "confidence": 1
+  },
+  {
+   "text": " ने हारे हुए",
+   "startMs": 4413,
+   "endMs": 5335,
+   "timestampMs": 4413,
+   "confidence": 1
+  },
+  {
+   "text": " राज्यों से",
+   "startMs": 5335,
+   "endMs": 6048,
+   "timestampMs": 5335,
+   "confidence": 1
+  },
+  {
+   "text": " घड़ों में गंगाजल",
+   "startMs": 6048,
+   "endMs": 7396,
+   "timestampMs": 6048,
+   "confidence": 1
+  },
+  {
+   "text": " मँगवाया",
+   "startMs": 7396,
+   "endMs": 7953,
+   "timestampMs": 7396,
+   "confidence": 1
+  },
+  {
+   "text": " और इस मंदिर",
+   "startMs": 7953,
+   "endMs": 8970,
+   "timestampMs": 7953,
+   "confidence": 1
+  },
+  {
+   "text": " के कुएँ में",
+   "startMs": 8970,
+   "endMs": 9613,
+   "timestampMs": 8970,
+   "confidence": 1
+  },
+  {
+   "text": " डलवाया!",
+   "startMs": 9613,
+   "endMs": 10211,
+   "timestampMs": 9613,
+   "confidence": 1
+  },
+  {
+   "text": " ये है गंगैकोंड",
+   "startMs": 10333,
+   "endMs": 11467,
+   "timestampMs": 10333,
+   "confidence": 1
+  },
+  {
+   "text": " चोलपुरम",
+   "startMs": 11467,
+   "endMs": 12113,
+   "timestampMs": 11467,
+   "confidence": 1
+  },
+  {
+   "text": " पचपन मीटर",
+   "startMs": 12113,
+   "endMs": 12942,
+   "timestampMs": 12113,
+   "confidence": 1
+  },
+  {
+   "text": " ऊँचा",
+   "startMs": 12942,
+   "endMs": 13342,
+   "timestampMs": 12942,
+   "confidence": 1
+  },
+  {
+   "text": " यानी तंजावुर",
+   "startMs": 13342,
+   "endMs": 14229,
+   "timestampMs": 13342,
+   "confidence": 1
+  },
+  {
+   "text": " के बड़े मंदिर",
+   "startMs": 14229,
+   "endMs": 14942,
+   "timestampMs": 14229,
+   "confidence": 1
+  },
+  {
+   "text": " से",
+   "startMs": 14942,
+   "endMs": 15151,
+   "timestampMs": 14942,
+   "confidence": 1
+  },
+  {
+   "text": " सिर्फ़ तीन मीटर कम!",
+   "startMs": 15151,
+   "endMs": 16351,
+   "timestampMs": 15151,
+   "confidence": 1
+  },
+  {
+   "text": " ये उस दोस्त",
+   "startMs": 16603,
+   "endMs": 17611,
+   "timestampMs": 16603,
+   "confidence": 1
+  },
+  {
+   "text": " को भेजो जिसे",
+   "startMs": 17611,
+   "endMs": 18759,
+   "timestampMs": 17611,
+   "confidence": 1
+  },
+  {
+   "text": " चोल राजाओं की",
+   "startMs": 18759,
+   "endMs": 19803,
+   "timestampMs": 18759,
+   "confidence": 1
+  },
+  {
+   "text": " कहानी पसंद है!",
+   "startMs": 19803,
+   "endMs": 20690,
+   "timestampMs": 19803,
+   "confidence": 1
+  }
+ ],
+ "scenes": [
+  {
+   "src": "gk1.jpg",
+   "a": [
+    0.6,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.6,
+    0.45,
+    1.12
+   ],
+   "hook": [
+    "गंगा का पानी...",
+    "तमिलनाडु के कुएँ में?"
+   ],
+   "note": "असली फोटो: मंदिर का सिंह कुआँ",
+   "from": 0,
+   "dur": 102
+  },
+  {
+   "src": "gk5.jpg",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.1
+   ],
+   "chips": [
+    {
+     "t": "राजेंद्र चोल",
+     "at": 2
+    },
+    {
+     "t": "घड़ों में गंगाजल मँगवाया",
+     "at": 79,
+     "size": 58,
+     "bg": "rgba(0,0,0,.65)",
+     "color": "#fff"
+    }
+   ],
+   "from": 102,
+   "dur": 171
+  },
+  {
+   "src": "gk1.jpg",
+   "a": [
+    0.6,
+    0.5,
+    1.1
+   ],
+   "b": [
+    0.6,
+    0.55,
+    1.25
+   ],
+   "from": 273,
+   "dur": 36
+  },
+  {
+   "src": "gk2.jpg",
+   "a": [
+    0.45,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.45,
+    0.4,
+    1.12
+   ],
+   "label": "गंगैकोंड चोलपुरम",
+   "chips": [
+    {
+     "t": "55 मीटर ऊँचा",
+     "at": 54
+    },
+    {
+     "t": "तंजावुर से 3 मीटर छोटा",
+     "at": 160,
+     "size": 58,
+     "bg": "rgba(0,0,0,.65)",
+     "color": "#fff"
+    }
+   ],
+   "from": 309,
+   "dur": 188
+  },
+  {
+   "src": "gk2.jpg",
+   "a": [
+    0.45,
+    0.4,
+    1.12
+   ],
+   "b": [
+    0.45,
+    0.5,
+    1.0
+   ],
+   "dark": 0.45,
+   "cta": [
+    "उस दोस्त को भेजो",
+    "जिसे चोल राजा पसंद हैं",
+    38
+   ],
+   "from": 497,
+   "dur": 165
+  }
+ ]
+}

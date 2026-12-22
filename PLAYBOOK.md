@@ -128,3 +128,6 @@ No follow/unfollow bots, no bought or bot views, no logging in with the password
 - pipeline/short: scripts.json (lines + emotion 0.5-0.8) -> gen1.py (2 takes per line) -> asr.py (separate process, or it runs out of memory; pick the clearest take) -> build.py (audio, captions, scene JSON) -> remotion/stills.mjs stills|render (src/Short.tsx) -> loudnorm.
 - LumenCount: Latin suffix only (Hindi matras break).
 - Commons: find file names with WebSearch (commons.wikimedia.org only), then one titles query, retrying on 429; the search API is mostly blocked.
+- Photos under 1920 px wide: the API's thumburl points at upload.wikimedia.org (always 429). Build the thumb.wikimedia.org URL at 1280 or 960 instead (pipeline/short/dl4.py), 30 s apart.
+- Give every photo a unique short code across ALL reels (Kamakhya and Karni Mata once shared "km"), and check each photo is the right temple ("Kashi vishwanath temple.jpg" is the BHU temple).
+- Queue filled on 22 Dec 2026 with reels 014-036, one a day to 14 Jan 2027 (Modhera Sun Temple lands on 14 Jan, around Makar Sankranti). ElevenLabs credits return 13 Jan.

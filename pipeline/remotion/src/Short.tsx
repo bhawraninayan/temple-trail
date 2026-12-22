@@ -7,7 +7,7 @@ const FONT = `@font-face{font-family:'HindiBold';src:url(${staticFile('hil.ttf')
 @font-face{font-family:'HindiBold';src:url(${staticFile('hi.ttf')});}`;
 const GOLD = '#f5c542';
 type V3 = [number, number, number];
-export type Scene = {from: number; dur: number; kind?: 'photo' | 'fit' | 'door'; src?: string; a?: V3; b?: V3; top?: number; dark?: number; gray?: boolean; tilt?: number;
+export type Scene = {from: number; dur: number; kind?: 'photo' | 'fit' | 'door' | 'flame'; src?: string; a?: V3; b?: V3; top?: number; dark?: number; gray?: boolean; tilt?: number;
   hook?: [string, string]; label?: string; sub?: string; at?: number; chips?: {t: string; at: number; bg?: string; color?: string; size?: number}[];
   count?: {v: number; prefix?: string; suffix?: string; label: string; at: number; scale?: number}; note?: string; cta?: [string, string, number]};
 export type Short = {id: string; audio: string; dur: number; caps: any[]; scenes: Scene[]};
@@ -47,6 +47,22 @@ const Door: React.FC = () => {
     </svg>
   </AbsoluteFill>;
 };
+// Labelled drawing: natural flames coming out of a rock cleft.
+const Flame: React.FC = () => {
+  const f = useCurrentFrame();
+  const fl = (x: number, y: number, s: number, ph: number) => { const w = Math.sin(f / 4 + ph) * 14, h = 1 + 0.12 * Math.sin(f / 3 + ph * 2);
+    return <g key={ph} transform={`translate(${x} ${y}) scale(${s} ${s * h})`}>
+      <path d={`M0 0 C-90 -20 -80 -140 ${-20 + w} -190 C${-10 + w} -230 ${w} -260 ${10 + w} -330 C${50 + w} -240 95 -150 70 -60 C55 -10 30 0 0 0 Z`} fill="#ff7a18" />
+      <path d={`M5 -4 C-50 -20 -40 -100 ${w * .7} -150 C${10 + w * .7} -170 ${12 + w} -190 ${14 + w} -220 C40 -150 60 -90 42 -40 C32 -8 20 -2 5 -4 Z`} fill="#ffd34d" />
+    </g>; };
+  return <AbsoluteFill style={{background: `radial-gradient(circle at 50% 58%, rgba(190,84,18,${0.75 + 0.1 * Math.sin(f / 5)}) 0%, #2a1208 45%, #080302 100%)`}}>
+    <svg viewBox="0 0 1080 1920">
+      <path d="M0 1920 V1180 L160 1090 L300 1150 L430 1120 L520 1190 L600 1130 L760 1160 L900 1070 L1080 1150 V1920 Z" fill="#1d130d" />
+      <path d="M0 0 H1080 V560 L930 640 L800 560 L640 610 L480 540 L330 620 L150 550 L0 650 Z" fill="#150d08" />
+      {fl(520, 1205, 1.25, 0)}{fl(290, 1160, .7, 2)}{fl(770, 1170, .8, 4)}
+    </svg>
+  </AbsoluteFill>;
+};
 const Pop: React.FC<{children: React.ReactNode; at?: number; style?: React.CSSProperties}> = ({children, at = 0, style}) => {
   const f = useCurrentFrame(); const {fps} = useVideoConfig();
   const s = spring({frame: f - at, fps, config: {damping: 11, stiffness: 160}});
@@ -56,7 +72,7 @@ const SceneView: React.FC<Scene> = (s) => {
   const f = useCurrentFrame(); const dark = s.dark ?? 0.35;
   return <AbsoluteFill>
     <AbsoluteFill style={{transform: s.tilt ? `scale(1.24) rotate(${interpolate(f, [s.at ?? 0, (s.at ?? 0) + 24], [0, s.tilt], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.inOut(Easing.quad)})}deg)` : undefined}}>
-      {s.kind === 'door' ? <Door /> : s.kind === 'fit' ? <Fit {...s} /> : <Photo {...s} />}
+      {s.kind === 'door' ? <Door /> : s.kind === 'flame' ? <Flame /> : s.kind === 'fit' ? <Fit {...s} /> : <Photo {...s} />}
     </AbsoluteFill>
     <AbsoluteFill style={{background: `linear-gradient(180deg, rgba(0,0,0,${dark + 0.2}) 0%, rgba(0,0,0,${dark * 0.4}) 38%, rgba(0,0,0,${dark * 0.4}) 60%, rgba(0,0,0,${dark + 0.3}) 100%)`}} />
     {s.hook && <div style={{position: 'absolute', top: 200, left: 40, right: 40, textAlign: 'center', fontSize: 96, color: '#fff', lineHeight: 1.3, textShadow: '0 4px 24px #000, 0 0 10px #000'}}>{s.hook[0]}<br /><span style={{color: GOLD}}>{s.hook[1]}</span></div>}

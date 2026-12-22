@@ -1,0 +1,233 @@
+{
+ "id": "032-murudeshwar",
+ "audio": "032-murudeshwar.wav",
+ "dur": 490,
+ "caps": [
+  {
+   "text": "समुद्र के",
+   "startMs": 0,
+   "endMs": 583,
+   "timestampMs": 0,
+   "confidence": 1
+  },
+  {
+   "text": " किनारे",
+   "startMs": 583,
+   "endMs": 992,
+   "timestampMs": 583,
+   "confidence": 1
+  },
+  {
+   "text": " एक सौ तेईस फ़ुट",
+   "startMs": 992,
+   "endMs": 2034,
+   "timestampMs": 992,
+   "confidence": 1
+  },
+  {
+   "text": " ऊँचे शिव जी?",
+   "startMs": 2034,
+   "endMs": 2868,
+   "timestampMs": 2034,
+   "confidence": 1
+  },
+  {
+   "text": " ये है कर्नाटक",
+   "startMs": 2975,
+   "endMs": 3953,
+   "timestampMs": 2975,
+   "confidence": 1
+  },
+  {
+   "text": " का मुरुडेश्वर",
+   "startMs": 3953,
+   "endMs": 4806,
+   "timestampMs": 3953,
+   "confidence": 1
+  },
+  {
+   "text": " इस विशाल मूर्ति",
+   "startMs": 4806,
+   "endMs": 5890,
+   "timestampMs": 4806,
+   "confidence": 1
+  },
+  {
+   "text": " को बनने में",
+   "startMs": 5890,
+   "endMs": 6647,
+   "timestampMs": 5890,
+   "confidence": 1
+  },
+  {
+   "text": " करीब दो साल लगे!",
+   "startMs": 6647,
+   "endMs": 7677,
+   "timestampMs": 6647,
+   "confidence": 1
+  },
+  {
+   "text": " और साथ में खड़ा",
+   "startMs": 7958,
+   "endMs": 8847,
+   "timestampMs": 7958,
+   "confidence": 1
+  },
+  {
+   "text": " है",
+   "startMs": 8847,
+   "endMs": 9007,
+   "timestampMs": 8847,
+   "confidence": 1
+  },
+  {
+   "text": " बीस मंज़िल ऊँचा",
+   "startMs": 9007,
+   "endMs": 10180,
+   "timestampMs": 9007,
+   "confidence": 1
+  },
+  {
+   "text": " गोपुरम",
+   "startMs": 10180,
+   "endMs": 10607,
+   "timestampMs": 10180,
+   "confidence": 1
+  },
+  {
+   "text": " जिसमें लिफ़्ट",
+   "startMs": 10607,
+   "endMs": 11513,
+   "timestampMs": 10607,
+   "confidence": 1
+  },
+  {
+   "text": " भी लगी है!",
+   "startMs": 11513,
+   "endMs": 12046,
+   "timestampMs": 11513,
+   "confidence": 1
+  },
+  {
+   "text": " ये उस दोस्त",
+   "startMs": 12681,
+   "endMs": 13374,
+   "timestampMs": 12681,
+   "confidence": 1
+  },
+  {
+   "text": " को भेजो जो हर",
+   "startMs": 13374,
+   "endMs": 14262,
+   "timestampMs": 13374,
+   "confidence": 1
+  },
+  {
+   "text": " बार गोवा का",
+   "startMs": 14262,
+   "endMs": 14920,
+   "timestampMs": 14262,
+   "confidence": 1
+  },
+  {
+   "text": " प्लान बनाता है!",
+   "startMs": 14920,
+   "endMs": 15702,
+   "timestampMs": 14920,
+   "confidence": 1
+  }
+ ],
+ "scenes": [
+  {
+   "src": "mu1.jpg",
+   "a": [
+    0.26,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.26,
+    0.55,
+    1.1
+   ],
+   "hook": [
+    "समुद्र किनारे...",
+    "123 फ़ुट के शिव जी?"
+   ],
+   "note": "असली फोटो: मुरुडेश्वर, कर्नाटक",
+   "from": 0,
+   "dur": 88
+  },
+  {
+   "src": "mu6.jpg",
+   "a": [
+    0.45,
+    0.4,
+    1.0
+   ],
+   "b": [
+    0.4,
+    0.35,
+    1.15
+   ],
+   "label": "मुरुडेश्वर",
+   "sub": "कर्नाटक",
+   "chips": [
+    {
+     "t": "करीब 2 साल में बनी",
+     "at": 111
+    }
+   ],
+   "from": 88,
+   "dur": 149
+  },
+  {
+   "src": "mu7.jpg",
+   "a": [
+    0.5,
+    0.6,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.3,
+    1.1
+   ],
+   "chips": [
+    {
+     "t": "20 मंज़िल का गोपुरम",
+     "at": 33
+    },
+    {
+     "t": "अंदर लिफ़्ट भी!",
+     "at": 100,
+     "bg": "rgba(0,0,0,.65)",
+     "color": "#fff"
+    }
+   ],
+   "from": 237,
+   "dur": 142
+  },
+  {
+   "src": "mu1.jpg",
+   "a": [
+    0.28,
+    0.55,
+    1.12
+   ],
+   "b": [
+    0.26,
+    0.5,
+    1.0
+   ],
+   "dark": 0.45,
+   "cta": [
+    "उस दोस्त को भेजो",
+    "जो हर बार गोवा का प्लान बनाता है",
+    26
+   ],
+   "from": 379,
+   "dur": 111
+  }
+ ]
+}

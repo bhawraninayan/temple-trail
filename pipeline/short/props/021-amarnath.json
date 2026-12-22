@@ -1,0 +1,244 @@
+{
+ "id": "021-amarnath",
+ "audio": "021-amarnath.wav",
+ "dur": 593,
+ "caps": [
+  {
+   "text": "एक शिवलिंग",
+   "startMs": 0,
+   "endMs": 644,
+   "timestampMs": 0,
+   "confidence": 1
+  },
+  {
+   "text": " जिसे किसी इंसान",
+   "startMs": 644,
+   "endMs": 1879,
+   "timestampMs": 644,
+   "confidence": 1
+  },
+  {
+   "text": " ने बनाया ही नहीं?",
+   "startMs": 1879,
+   "endMs": 3911,
+   "timestampMs": 1879,
+   "confidence": 1
+  },
+  {
+   "text": " अमरनाथ में गुफ़ा",
+   "startMs": 4103,
+   "endMs": 5241,
+   "timestampMs": 4103,
+   "confidence": 1
+  },
+  {
+   "text": " की छत से पानी",
+   "startMs": 5241,
+   "endMs": 6476,
+   "timestampMs": 5241,
+   "confidence": 1
+  },
+  {
+   "text": " टपकता है",
+   "startMs": 6476,
+   "endMs": 7102,
+   "timestampMs": 6476,
+   "confidence": 1
+  },
+  {
+   "text": " और जमकर",
+   "startMs": 7102,
+   "endMs": 8041,
+   "timestampMs": 7102,
+   "confidence": 1
+  },
+  {
+   "text": " बर्फ़ का शिवलिंग",
+   "startMs": 8041,
+   "endMs": 8980,
+   "timestampMs": 8041,
+   "confidence": 1
+  },
+  {
+   "text": " बन जाता है!",
+   "startMs": 8980,
+   "endMs": 9659,
+   "timestampMs": 8980,
+   "confidence": 1
+  },
+  {
+   "text": " मान्यता है",
+   "startMs": 9888,
+   "endMs": 10636,
+   "timestampMs": 9888,
+   "confidence": 1
+  },
+  {
+   "text": " यहीं शिव जी",
+   "startMs": 10844,
+   "endMs": 11575,
+   "timestampMs": 10844,
+   "confidence": 1
+  },
+  {
+   "text": " ने पार्वती जी",
+   "startMs": 11575,
+   "endMs": 12653,
+   "timestampMs": 11575,
+   "confidence": 1
+  },
+  {
+   "text": " को",
+   "startMs": 12653,
+   "endMs": 12879,
+   "timestampMs": 12653,
+   "confidence": 1
+  },
+  {
+   "text": " जीवन और अमरता",
+   "startMs": 12879,
+   "endMs": 14201,
+   "timestampMs": 12879,
+   "confidence": 1
+  },
+  {
+   "text": " का रहस्य बताया था",
+   "startMs": 14201,
+   "endMs": 15423,
+   "timestampMs": 14201,
+   "confidence": 1
+  },
+  {
+   "text": " ये उस दोस्त",
+   "startMs": 15557,
+   "endMs": 16391,
+   "timestampMs": 15557,
+   "confidence": 1
+  },
+  {
+   "text": " को भेजो जिसके",
+   "startMs": 16391,
+   "endMs": 17522,
+   "timestampMs": 16391,
+   "confidence": 1
+  },
+  {
+   "text": " साथ अमरनाथ",
+   "startMs": 17522,
+   "endMs": 18357,
+   "timestampMs": 17522,
+   "confidence": 1
+  },
+  {
+   "text": " यात्रा करनी है!",
+   "startMs": 18357,
+   "endMs": 19157,
+   "timestampMs": 18357,
+   "confidence": 1
+  }
+ ],
+ "scenes": [
+  {
+   "src": "am2.jpg",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.14
+   ],
+   "hook": [
+    "ये शिवलिंग...",
+    "किसी ने बनाया ही नहीं?"
+   ],
+   "note": "असली फोटो: अमरनाथ का हिमलिंग",
+   "from": 0,
+   "dur": 122
+  },
+  {
+   "src": "am8.jpg",
+   "a": [
+    0.45,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.45,
+    0.55,
+    1.2
+   ],
+   "label": "अमरनाथ गुफ़ा",
+   "sub": "जम्मू-कश्मीर • 3,888 मीटर",
+   "from": 122,
+   "dur": 102
+  },
+  {
+   "src": "am2.jpg",
+   "a": [
+    0.5,
+    0.5,
+    1.1
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.25
+   ],
+   "chips": [
+    {
+     "t": "टपकता पानी जमकर बना",
+     "at": 17
+    }
+   ],
+   "from": 224,
+   "dur": 71
+  },
+  {
+   "src": "am9.jpg",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.1
+   ],
+   "chips": [
+    {
+     "t": "मान्यता: अमरता का रहस्य",
+     "at": 91,
+     "size": 58
+    }
+   ],
+   "note": "पुरानी पेंटिंग (करीब 1600): अमरनाथ का शिवलिंग",
+   "from": 295,
+   "dur": 170
+  },
+  {
+   "src": "am1.jpg",
+   "a": [
+    0.6,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.6,
+    0.5,
+    1.1
+   ],
+   "dark": 0.45,
+   "cta": [
+    "उस दोस्त को भेजो",
+    "जिसके साथ यात्रा करनी है",
+    32
+   ],
+   "from": 465,
+   "dur": 128
+  }
+ ]
+}

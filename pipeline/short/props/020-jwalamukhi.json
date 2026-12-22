@@ -1,0 +1,270 @@
+{
+ "id": "020-jwalamukhi",
+ "audio": "020-jwalamukhi.wav",
+ "dur": 544,
+ "caps": [
+  {
+   "text": "न तेल",
+   "startMs": 0,
+   "endMs": 456,
+   "timestampMs": 0,
+   "confidence": 1
+  },
+  {
+   "text": " न बाती",
+   "startMs": 456,
+   "endMs": 1256,
+   "timestampMs": 456,
+   "confidence": 1
+  },
+  {
+   "text": " फिर भी इस मंदिर",
+   "startMs": 1256,
+   "endMs": 2178,
+   "timestampMs": 1256,
+   "confidence": 1
+  },
+  {
+   "text": " में आग जलती",
+   "startMs": 2178,
+   "endMs": 2908,
+   "timestampMs": 2178,
+   "confidence": 1
+  },
+  {
+   "text": " रहती है?",
+   "startMs": 2908,
+   "endMs": 3343,
+   "timestampMs": 2908,
+   "confidence": 1
+  },
+  {
+   "text": " ये है हिमाचल",
+   "startMs": 3550,
+   "endMs": 4559,
+   "timestampMs": 3550,
+   "confidence": 1
+  },
+  {
+   "text": " का ज्वालामुखी",
+   "startMs": 4559,
+   "endMs": 5548,
+   "timestampMs": 4559,
+   "confidence": 1
+  },
+  {
+   "text": " मंदिर",
+   "startMs": 5548,
+   "endMs": 5967,
+   "timestampMs": 5548,
+   "confidence": 1
+  },
+  {
+   "text": " यहाँ चट्टानों",
+   "startMs": 5967,
+   "endMs": 6907,
+   "timestampMs": 5967,
+   "confidence": 1
+  },
+  {
+   "text": " से निकलती ज्योति",
+   "startMs": 6907,
+   "endMs": 8037,
+   "timestampMs": 6907,
+   "confidence": 1
+  },
+  {
+   "text": " को ही",
+   "startMs": 8037,
+   "endMs": 8350,
+   "timestampMs": 8037,
+   "confidence": 1
+  },
+  {
+   "text": " देवी माना जाता है",
+   "startMs": 8350,
+   "endMs": 9689,
+   "timestampMs": 8350,
+   "confidence": 1
+  },
+  {
+   "text": " कथा है",
+   "startMs": 9657,
+   "endMs": 10161,
+   "timestampMs": 9657,
+   "confidence": 1
+  },
+  {
+   "text": " अकबर ने इसे",
+   "startMs": 10161,
+   "endMs": 10944,
+   "timestampMs": 10161,
+   "confidence": 1
+  },
+  {
+   "text": " बुझाने की कोशिश",
+   "startMs": 10944,
+   "endMs": 11831,
+   "timestampMs": 10944,
+   "confidence": 1
+  },
+  {
+   "text": " की",
+   "startMs": 11831,
+   "endMs": 12005,
+   "timestampMs": 11831,
+   "confidence": 1
+  },
+  {
+   "text": " नहीं बुझा पाया",
+   "startMs": 12318,
+   "endMs": 13135,
+   "timestampMs": 12318,
+   "confidence": 1
+  },
+  {
+   "text": " तो सोने का छत्र",
+   "startMs": 13222,
+   "endMs": 14161,
+   "timestampMs": 13222,
+   "confidence": 1
+  },
+  {
+   "text": " चढ़ाया!",
+   "startMs": 14161,
+   "endMs": 14627,
+   "timestampMs": 14161,
+   "confidence": 1
+  },
+  {
+   "text": " ये उस दोस्त",
+   "startMs": 14752,
+   "endMs": 15586,
+   "timestampMs": 14752,
+   "confidence": 1
+  },
+  {
+   "text": " को भेजो जो",
+   "startMs": 15586,
+   "endMs": 16456,
+   "timestampMs": 15586,
+   "confidence": 1
+  },
+  {
+   "text": " हिमाचल जाने",
+   "startMs": 16456,
+   "endMs": 17134,
+   "timestampMs": 16456,
+   "confidence": 1
+  },
+  {
+   "text": " वाला है!",
+   "startMs": 17134,
+   "endMs": 17517,
+   "timestampMs": 17134,
+   "confidence": 1
+  }
+ ],
+ "scenes": [
+  {
+   "src": "jw1.jpg",
+   "a": [
+    0.42,
+    0.4,
+    1.0
+   ],
+   "b": [
+    0.42,
+    0.35,
+    1.14
+   ],
+   "hook": [
+    "0 तेल, 0 बाती...",
+    "फिर भी जलती आग?"
+   ],
+   "note": "असली फोटो: ज्वालामुखी मंदिर",
+   "from": 0,
+   "dur": 105
+  },
+  {
+   "src": "jw3.jpg",
+   "a": [
+    0.5,
+    0.5,
+    1.16
+   ],
+   "b": [
+    0.5,
+    0.45,
+    1.27
+   ],
+   "label": "ज्वालामुखी मंदिर",
+   "sub": "कांगड़ा, हिमाचल",
+   "from": 105,
+   "dur": 88
+  },
+  {
+   "kind": "flame",
+   "dark": 0.15,
+   "chips": [
+    {
+     "t": "ज्योति ही देवी हैं",
+     "at": 30
+    }
+   ],
+   "note": "चित्रण (Illustration)",
+   "from": 193,
+   "dur": 95
+  },
+  {
+   "src": "jw4.jpg",
+   "a": [
+    0.45,
+    0.1,
+    1.16
+   ],
+   "b": [
+    0.55,
+    0.1,
+    1.26
+   ],
+   "chips": [
+    {
+     "t": "कथा: अकबर ने बुझाना चाहा",
+     "at": 17,
+     "size": 56
+    },
+    {
+     "t": "फिर चढ़ाया सोने का छत्र",
+     "at": 114,
+     "bg": "rgba(0,0,0,.65)",
+     "color": "#fff"
+    }
+   ],
+   "note": "पुरानी फोटो: ज्वालामुखी मंदिर, 1933",
+   "from": 288,
+   "dur": 153
+  },
+  {
+   "src": "jw1.jpg",
+   "a": [
+    0.42,
+    0.35,
+    1.12
+   ],
+   "b": [
+    0.42,
+    0.4,
+    1.0
+   ],
+   "dark": 0.45,
+   "cta": [
+    "उस दोस्त को भेजो",
+    "जो हिमाचल जाने वाला है",
+    30
+   ],
+   "from": 441,
+   "dur": 103
+  }
+ ]
+}

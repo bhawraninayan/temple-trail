@@ -1,0 +1,233 @@
+{
+ "id": "028-hidimba",
+ "audio": "028-hidimba.wav",
+ "dur": 490,
+ "caps": [
+  {
+   "text": "राक्षस कुल की",
+   "startMs": 0,
+   "endMs": 892,
+   "timestampMs": 0,
+   "confidence": 1
+  },
+  {
+   "text": " एक बेटी",
+   "startMs": 892,
+   "endMs": 1457,
+   "timestampMs": 892,
+   "confidence": 1
+  },
+  {
+   "text": " और उसी का मंदिर?",
+   "startMs": 1457,
+   "endMs": 2623,
+   "timestampMs": 1457,
+   "confidence": 1
+  },
+  {
+   "text": " ये है मनाली",
+   "startMs": 2826,
+   "endMs": 3762,
+   "timestampMs": 2826,
+   "confidence": 1
+  },
+  {
+   "text": " का हिडिंबा देवी",
+   "startMs": 3762,
+   "endMs": 4539,
+   "timestampMs": 3762,
+   "confidence": 1
+  },
+  {
+   "text": " मंदिर",
+   "startMs": 4539,
+   "endMs": 5060,
+   "timestampMs": 4539,
+   "confidence": 1
+  },
+  {
+   "text": " महाभारत में",
+   "startMs": 5060,
+   "endMs": 5899,
+   "timestampMs": 5060,
+   "confidence": 1
+  },
+  {
+   "text": " हिडिंबा",
+   "startMs": 5899,
+   "endMs": 6370,
+   "timestampMs": 5899,
+   "confidence": 1
+  },
+  {
+   "text": " भीम की पत्नी थीं",
+   "startMs": 6370,
+   "endMs": 7344,
+   "timestampMs": 6370,
+   "confidence": 1
+  },
+  {
+   "text": " ये मंदिर चौबीस",
+   "startMs": 7485,
+   "endMs": 8438,
+   "timestampMs": 7485,
+   "confidence": 1
+  },
+  {
+   "text": " मीटर ऊँचा है",
+   "startMs": 8438,
+   "endMs": 9216,
+   "timestampMs": 8438,
+   "confidence": 1
+  },
+  {
+   "text": " पर अंदर देवी",
+   "startMs": 9216,
+   "endMs": 10275,
+   "timestampMs": 9216,
+   "confidence": 1
+  },
+  {
+   "text": " की प्रतिमा",
+   "startMs": 10275,
+   "endMs": 10805,
+   "timestampMs": 10275,
+   "confidence": 1
+  },
+  {
+   "text": " सिर्फ़ तीन इंच की!",
+   "startMs": 10805,
+   "endMs": 11830,
+   "timestampMs": 10805,
+   "confidence": 1
+  },
+  {
+   "text": " ये उस दोस्त",
+   "startMs": 12374,
+   "endMs": 13081,
+   "timestampMs": 12374,
+   "confidence": 1
+  },
+  {
+   "text": " को भेजो जो मनाली",
+   "startMs": 13081,
+   "endMs": 14193,
+   "timestampMs": 13081,
+   "confidence": 1
+  },
+  {
+   "text": " गया",
+   "startMs": 14193,
+   "endMs": 14476,
+   "timestampMs": 14193,
+   "confidence": 1
+  },
+  {
+   "text": " पर ये नहीं",
+   "startMs": 14476,
+   "endMs": 15288,
+   "timestampMs": 14476,
+   "confidence": 1
+  },
+  {
+   "text": " जानता!",
+   "startMs": 15288,
+   "endMs": 15805,
+   "timestampMs": 15288,
+   "confidence": 1
+  }
+ ],
+ "scenes": [
+  {
+   "src": "hd3.jpg",
+   "a": [
+    0.55,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.55,
+    0.45,
+    1.12
+   ],
+   "hook": [
+    "राक्षस कुल की बेटी...",
+    "और उसका मंदिर?"
+   ],
+   "note": "असली फोटो: हिडिंबा देवी मंदिर, मनाली",
+   "from": 0,
+   "dur": 83
+  },
+  {
+   "src": "hd2.jpg",
+   "a": [
+    0.4,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.4,
+    0.4,
+    1.12
+   ],
+   "label": "हिडिंबा देवी मंदिर",
+   "sub": "मनाली, हिमाचल",
+   "chips": [
+    {
+     "t": "भीम की पत्नी",
+     "at": 108
+    }
+   ],
+   "from": 83,
+   "dur": 140
+  },
+  {
+   "src": "hd1.jpg",
+   "a": [
+    0.5,
+    0.35,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.3,
+    1.12
+   ],
+   "chips": [
+    {
+     "t": "24 मीटर ऊँचा",
+     "at": 19
+    },
+    {
+     "t": "प्रतिमा: सिर्फ़ 3 इंच",
+     "at": 113,
+     "bg": "rgba(0,0,0,.65)",
+     "color": "#fff"
+    }
+   ],
+   "from": 223,
+   "dur": 147
+  },
+  {
+   "src": "hd3.jpg",
+   "a": [
+    0.55,
+    0.45,
+    1.12
+   ],
+   "b": [
+    0.55,
+    0.5,
+    1.0
+   ],
+   "dark": 0.45,
+   "cta": [
+    "उस दोस्त को भेजो",
+    "जो मनाली गया पर नहीं जानता",
+    26
+   ],
+   "from": 370,
+   "dur": 120
+  }
+ ]
+}

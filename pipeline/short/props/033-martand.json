@@ -1,0 +1,253 @@
+{
+ "id": "033-martand",
+ "audio": "033-martand.wav",
+ "dur": 563,
+ "caps": [
+  {
+   "text": "कश्मीर में",
+   "startMs": 0,
+   "endMs": 773,
+   "timestampMs": 0,
+   "confidence": 1
+  },
+  {
+   "text": " चौरासी छोटे",
+   "startMs": 773,
+   "endMs": 1729,
+   "timestampMs": 773,
+   "confidence": 1
+  },
+  {
+   "text": " मंदिरों से घिरा",
+   "startMs": 1729,
+   "endMs": 2668,
+   "timestampMs": 1729,
+   "confidence": 1
+  },
+  {
+   "text": " एक सूर्य मंदिर?",
+   "startMs": 2668,
+   "endMs": 3790,
+   "timestampMs": 2668,
+   "confidence": 1
+  },
+  {
+   "text": " ये है मार्तंड",
+   "startMs": 3987,
+   "endMs": 5100,
+   "timestampMs": 3987,
+   "confidence": 1
+  },
+  {
+   "text": " सूर्य मंदिर",
+   "startMs": 5100,
+   "endMs": 5848,
+   "timestampMs": 5100,
+   "confidence": 1
+  },
+  {
+   "text": " इसे आठवीं सदी",
+   "startMs": 5848,
+   "endMs": 7152,
+   "timestampMs": 5848,
+   "confidence": 1
+  },
+  {
+   "text": " में",
+   "startMs": 7152,
+   "endMs": 7413,
+   "timestampMs": 7152,
+   "confidence": 1
+  },
+  {
+   "text": " राजा ललितादित्य",
+   "startMs": 7413,
+   "endMs": 8526,
+   "timestampMs": 7413,
+   "confidence": 1
+  },
+  {
+   "text": " ने बनवाया था",
+   "startMs": 8526,
+   "endMs": 9430,
+   "timestampMs": 8526,
+   "confidence": 1
+  },
+  {
+   "text": " आज सिर्फ़ खंडहर",
+   "startMs": 9447,
+   "endMs": 10491,
+   "timestampMs": 9447,
+   "confidence": 1
+  },
+  {
+   "text": " बचे हैं",
+   "startMs": 10491,
+   "endMs": 11013,
+   "timestampMs": 10491,
+   "confidence": 1
+  },
+  {
+   "text": " पर ये पुराना",
+   "startMs": 11047,
+   "endMs": 11813,
+   "timestampMs": 11047,
+   "confidence": 1
+  },
+  {
+   "text": " चित्र दिखाता",
+   "startMs": 11813,
+   "endMs": 12543,
+   "timestampMs": 11813,
+   "confidence": 1
+  },
+  {
+   "text": " है",
+   "startMs": 12543,
+   "endMs": 12717,
+   "timestampMs": 12543,
+   "confidence": 1
+  },
+  {
+   "text": " ये कभी कैसा",
+   "startMs": 12821,
+   "endMs": 13604,
+   "timestampMs": 12821,
+   "confidence": 1
+  },
+  {
+   "text": " रहा होगा!",
+   "startMs": 13604,
+   "endMs": 14143,
+   "timestampMs": 13604,
+   "confidence": 1
+  },
+  {
+   "text": " ये उस दोस्त",
+   "startMs": 14325,
+   "endMs": 15299,
+   "timestampMs": 14325,
+   "confidence": 1
+  },
+  {
+   "text": " को भेजो जो",
+   "startMs": 15299,
+   "endMs": 16064,
+   "timestampMs": 15299,
+   "confidence": 1
+  },
+  {
+   "text": " कश्मीर गया",
+   "startMs": 16064,
+   "endMs": 16795,
+   "timestampMs": 16064,
+   "confidence": 1
+  },
+  {
+   "text": " पर ये नहीं देखा!",
+   "startMs": 16795,
+   "endMs": 18252,
+   "timestampMs": 16795,
+   "confidence": 1
+  }
+ ],
+ "scenes": [
+  {
+   "src": "ma3.jpg",
+   "a": [
+    0.45,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.45,
+    0.45,
+    1.12
+   ],
+   "hook": [
+    "84 छोटे मंदिर...",
+    "बीच में सूर्य मंदिर?"
+   ],
+   "note": "असली फोटो: मार्तंड सूर्य मंदिर, कश्मीर",
+   "from": 0,
+   "dur": 118
+  },
+  {
+   "src": "ma2.jpg",
+   "a": [
+    0.52,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.52,
+    0.45,
+    1.12
+   ],
+   "label": "मार्तंड सूर्य मंदिर",
+   "sub": "अनंतनाग, कश्मीर",
+   "chips": [
+    {
+     "t": "राजा ललितादित्य • 8वीं सदी",
+     "at": 104,
+     "size": 56
+    }
+   ],
+   "from": 118,
+   "dur": 164
+  },
+  {
+   "src": "ma1.jpg",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.6,
+    0.5,
+    1.08
+   ],
+   "chips": [
+    {
+     "t": "आज सिर्फ़ खंडहर",
+     "at": 19,
+     "bg": "rgba(0,0,0,.65)",
+     "color": "#fff"
+    }
+   ],
+   "from": 282,
+   "dur": 58
+  },
+  {
+   "kind": "fit",
+   "src": "ma5.jpg",
+   "top": 520,
+   "label": "कभी ऐसा रहा होगा?",
+   "note": "कल्पना से बना पुराना चित्र, 1870",
+   "from": 340,
+   "dur": 88
+  },
+  {
+   "src": "ma3.jpg",
+   "a": [
+    0.45,
+    0.45,
+    1.12
+   ],
+   "b": [
+    0.45,
+    0.5,
+    1.0
+   ],
+   "dark": 0.45,
+   "cta": [
+    "उस दोस्त को भेजो",
+    "जो कश्मीर गया पर ये नहीं देखा",
+    37
+   ],
+   "from": 428,
+   "dur": 135
+  }
+ ]
+}

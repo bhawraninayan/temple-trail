@@ -1,0 +1,256 @@
+{
+ "id": "022-srirangam",
+ "audio": "022-srirangam.wav",
+ "dur": 580,
+ "caps": [
+  {
+   "text": "एक ही मंदिर",
+   "startMs": 0,
+   "endMs": 772,
+   "timestampMs": 0,
+   "confidence": 1
+  },
+  {
+   "text": " एक सौ पचपन एकड़",
+   "startMs": 772,
+   "endMs": 2164,
+   "timestampMs": 772,
+   "confidence": 1
+  },
+  {
+   "text": " में?",
+   "startMs": 2164,
+   "endMs": 2390,
+   "timestampMs": 2164,
+   "confidence": 1
+  },
+  {
+   "text": " ये मंदिर है",
+   "startMs": 2564,
+   "endMs": 3537,
+   "timestampMs": 2564,
+   "confidence": 1
+  },
+  {
+   "text": " या पूरा शहर?",
+   "startMs": 3537,
+   "endMs": 4390,
+   "timestampMs": 3537,
+   "confidence": 1
+  },
+  {
+   "text": " ये है तमिलनाडु",
+   "startMs": 4575,
+   "endMs": 5845,
+   "timestampMs": 4575,
+   "confidence": 1
+  },
+  {
+   "text": " का श्रीरंगम",
+   "startMs": 5845,
+   "endMs": 6630,
+   "timestampMs": 5845,
+   "confidence": 1
+  },
+  {
+   "text": " मंदिर",
+   "startMs": 6630,
+   "endMs": 7132,
+   "timestampMs": 6630,
+   "confidence": 1
+  },
+  {
+   "text": " एक ही परिसर",
+   "startMs": 7132,
+   "endMs": 7862,
+   "timestampMs": 7132,
+   "confidence": 1
+  },
+  {
+   "text": " में",
+   "startMs": 7862,
+   "endMs": 8158,
+   "timestampMs": 7862,
+   "confidence": 1
+  },
+  {
+   "text": " इक्कीस गोपुरम!",
+   "startMs": 8158,
+   "endMs": 8975,
+   "timestampMs": 8158,
+   "confidence": 1
+  },
+  {
+   "text": " सबसे ऊँचा गोपुरम",
+   "startMs": 9223,
+   "endMs": 10562,
+   "timestampMs": 9223,
+   "confidence": 1
+  },
+  {
+   "text": " तिहत्तर मीटर",
+   "startMs": 10562,
+   "endMs": 11431,
+   "timestampMs": 10562,
+   "confidence": 1
+  },
+  {
+   "text": " का है",
+   "startMs": 11431,
+   "endMs": 11797,
+   "timestampMs": 11431,
+   "confidence": 1
+  },
+  {
+   "text": " और वो पूरा हुआ",
+   "startMs": 11797,
+   "endMs": 13153,
+   "timestampMs": 11797,
+   "confidence": 1
+  },
+  {
+   "text": " उन्नीस सौ",
+   "startMs": 13153,
+   "endMs": 13491,
+   "timestampMs": 13153,
+   "confidence": 1
+  },
+  {
+   "text": " सत्तासी में!",
+   "startMs": 13491,
+   "endMs": 14666,
+   "timestampMs": 13491,
+   "confidence": 1
+  },
+  {
+   "text": " ये उस दोस्त",
+   "startMs": 14817,
+   "endMs": 15704,
+   "timestampMs": 14817,
+   "confidence": 1
+  },
+  {
+   "text": " को भेजो जो कहता",
+   "startMs": 15704,
+   "endMs": 16695,
+   "timestampMs": 15704,
+   "confidence": 1
+  },
+  {
+   "text": " है",
+   "startMs": 16695,
+   "endMs": 16834,
+   "timestampMs": 16695,
+   "confidence": 1
+  },
+  {
+   "text": " उसने सारे बड़े",
+   "startMs": 17051,
+   "endMs": 17973,
+   "timestampMs": 17051,
+   "confidence": 1
+  },
+  {
+   "text": " मंदिर देखे हैं!",
+   "startMs": 17973,
+   "endMs": 18794,
+   "timestampMs": 17973,
+   "confidence": 1
+  }
+ ],
+ "scenes": [
+  {
+   "src": "sr1.jpg",
+   "a": [
+    0.54,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.54,
+    0.45,
+    1.12
+   ],
+   "hook": [
+    "155 एकड़ में...",
+    "मंदिर है या शहर?"
+   ],
+   "note": "असली फोटो: श्रीरंगम, तमिलनाडु",
+   "from": 0,
+   "dur": 136
+  },
+  {
+   "src": "sr2.jpg",
+   "a": [
+    0.3,
+    0.4,
+    1.0
+   ],
+   "b": [
+    0.38,
+    0.4,
+    1.1
+   ],
+   "dark": 0.45,
+   "label": "श्रीरंगम मंदिर",
+   "sub": "श्री रंगनाथस्वामी, तमिलनाडु",
+   "chips": [
+    {
+     "t": "एक परिसर में 21 गोपुरम",
+     "at": 109
+    }
+   ],
+   "from": 136,
+   "dur": 139
+  },
+  {
+   "src": "sr1.jpg",
+   "a": [
+    0.54,
+    0.42,
+    1.5
+   ],
+   "b": [
+    0.54,
+    0.42,
+    1.9
+   ],
+   "chips": [
+    {
+     "t": "73 मीटर ऊँचा",
+     "at": 42,
+     "size": 76
+    },
+    {
+     "t": "पूरा हुआ: 1987",
+     "at": 101,
+     "bg": "rgba(0,0,0,.65)",
+     "color": "#fff"
+    }
+   ],
+   "from": 275,
+   "dur": 168
+  },
+  {
+   "src": "sr6.jpg",
+   "a": [
+    0.55,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.6,
+    0.5,
+    1.1
+   ],
+   "dark": 0.45,
+   "cta": [
+    "उस दोस्त को भेजो",
+    "जिसने \"सारे मंदिर\" देखे हैं",
+    32
+   ],
+   "from": 443,
+   "dur": 137
+  }
+ ]
+}

@@ -1,0 +1,269 @@
+{
+ "id": "036-modhera",
+ "audio": "036-modhera.wav",
+ "dur": 558,
+ "caps": [
+  {
+   "text": "साल में सिर्फ़",
+   "startMs": 0,
+   "endMs": 643,
+   "timestampMs": 0,
+   "confidence": 1
+  },
+  {
+   "text": " दो बार",
+   "startMs": 643,
+   "endMs": 1147,
+   "timestampMs": 643,
+   "confidence": 1
+  },
+  {
+   "text": " सूरज की पहली",
+   "startMs": 1147,
+   "endMs": 2260,
+   "timestampMs": 1147,
+   "confidence": 1
+  },
+  {
+   "text": " किरण",
+   "startMs": 2260,
+   "endMs": 2504,
+   "timestampMs": 2260,
+   "confidence": 1
+  },
+  {
+   "text": " सीधे गर्भगृह में?",
+   "startMs": 2504,
+   "endMs": 3721,
+   "timestampMs": 2504,
+   "confidence": 1
+  },
+  {
+   "text": " ये है गुजरात",
+   "startMs": 3881,
+   "endMs": 4820,
+   "timestampMs": 3881,
+   "confidence": 1
+  },
+  {
+   "text": " का मोढेरा सूर्य",
+   "startMs": 4820,
+   "endMs": 5725,
+   "timestampMs": 4820,
+   "confidence": 1
+  },
+  {
+   "text": " मंदिर",
+   "startMs": 5725,
+   "endMs": 6342,
+   "timestampMs": 5725,
+   "confidence": 1
+  },
+  {
+   "text": " करीब",
+   "startMs": 6342,
+   "endMs": 6672,
+   "timestampMs": 6342,
+   "confidence": 1
+  },
+  {
+   "text": " एक हज़ार साल",
+   "startMs": 6672,
+   "endMs": 7403,
+   "timestampMs": 6672,
+   "confidence": 1
+  },
+  {
+   "text": " पुराना!",
+   "startMs": 7403,
+   "endMs": 7785,
+   "timestampMs": 7403,
+   "confidence": 1
+  },
+  {
+   "text": " इसे ऐसे बनाया",
+   "startMs": 7995,
+   "endMs": 9021,
+   "timestampMs": 7995,
+   "confidence": 1
+  },
+  {
+   "text": " गया",
+   "startMs": 9021,
+   "endMs": 9299,
+   "timestampMs": 9021,
+   "confidence": 1
+  },
+  {
+   "text": " कि जब दिन और",
+   "startMs": 9299,
+   "endMs": 10186,
+   "timestampMs": 9299,
+   "confidence": 1
+  },
+  {
+   "text": " रात बराबर हों",
+   "startMs": 10186,
+   "endMs": 10986,
+   "timestampMs": 10186,
+   "confidence": 1
+  },
+  {
+   "text": " तब पहली किरण",
+   "startMs": 10986,
+   "endMs": 11969,
+   "timestampMs": 10986,
+   "confidence": 1
+  },
+  {
+   "text": " वहाँ पहुँचे",
+   "startMs": 11969,
+   "endMs": 12542,
+   "timestampMs": 11969,
+   "confidence": 1
+  },
+  {
+   "text": " जहाँ सूर्य देव",
+   "startMs": 12542,
+   "endMs": 13777,
+   "timestampMs": 12542,
+   "confidence": 1
+  },
+  {
+   "text": " की मूर्ति थी!",
+   "startMs": 13777,
+   "endMs": 14456,
+   "timestampMs": 13777,
+   "confidence": 1
+  },
+  {
+   "text": " ये उस दोस्त",
+   "startMs": 14682,
+   "endMs": 15360,
+   "timestampMs": 14682,
+   "confidence": 1
+  },
+  {
+   "text": " को भेजो जिसे",
+   "startMs": 15360,
+   "endMs": 16230,
+   "timestampMs": 15360,
+   "confidence": 1
+  },
+  {
+   "text": " विज्ञान और",
+   "startMs": 16230,
+   "endMs": 16769,
+   "timestampMs": 16230,
+   "confidence": 1
+  },
+  {
+   "text": " मंदिर",
+   "startMs": 16769,
+   "endMs": 17099,
+   "timestampMs": 16769,
+   "confidence": 1
+  },
+  {
+   "text": " दोनों पसंद हैं!",
+   "startMs": 17099,
+   "endMs": 18070,
+   "timestampMs": 17099,
+   "confidence": 1
+  }
+ ],
+ "scenes": [
+  {
+   "src": "md1.jpg",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.55,
+    0.5,
+    1.12
+   ],
+   "hook": [
+    "साल में 2 बार...",
+    "सूरज सीधे गर्भगृह में?"
+   ],
+   "note": "असली फोटो: मोढेरा सूर्य मंदिर",
+   "from": 0,
+   "dur": 115
+  },
+  {
+   "src": "md4.jpg",
+   "a": [
+    0.5,
+    0.3,
+    1.1
+   ],
+   "b": [
+    0.5,
+    0.25,
+    1.2
+   ],
+   "label": "मोढेरा सूर्य मंदिर",
+   "sub": "गुजरात",
+   "chips": [
+    {
+     "t": "करीब 1000 साल पुराना",
+     "at": 75
+    }
+   ],
+   "from": 115,
+   "dur": 123
+  },
+  {
+   "src": "md6.jpg",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.2
+   ],
+   "chips": [
+    {
+     "t": "जब दिन = रात",
+     "at": 55
+    },
+    {
+     "t": "पहली किरण अंदर",
+     "at": 104,
+     "bg": "rgba(0,0,0,.65)",
+     "color": "#fff"
+    }
+   ],
+   "note": "असली फोटो: मंदिर की छत",
+   "from": 238,
+   "dur": 201
+  },
+  {
+   "src": "md2.jpg",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.1
+   ],
+   "dark": 0.45,
+   "cta": [
+    "उस दोस्त को भेजो",
+    "जिसे विज्ञान और मंदिर पसंद हैं",
+    25
+   ],
+   "from": 439,
+   "dur": 119
+  }
+ ]
+}

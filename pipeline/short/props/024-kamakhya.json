@@ -1,0 +1,268 @@
+{
+ "id": "024-kamakhya",
+ "audio": "024-kamakhya.wav",
+ "dur": 585,
+ "caps": [
+  {
+   "text": "इस शक्तिपीठ",
+   "startMs": 0,
+   "endMs": 679,
+   "timestampMs": 0,
+   "confidence": 1
+  },
+  {
+   "text": " में",
+   "startMs": 679,
+   "endMs": 958,
+   "timestampMs": 679,
+   "confidence": 1
+  },
+  {
+   "text": " कोई मूर्ति ही",
+   "startMs": 958,
+   "endMs": 1758,
+   "timestampMs": 958,
+   "confidence": 1
+  },
+  {
+   "text": " नहीं?",
+   "startMs": 1758,
+   "endMs": 2018,
+   "timestampMs": 1758,
+   "confidence": 1
+  },
+  {
+   "text": " तो पूजा किसकी",
+   "startMs": 2175,
+   "endMs": 3027,
+   "timestampMs": 2175,
+   "confidence": 1
+  },
+  {
+   "text": " होती है?",
+   "startMs": 3027,
+   "endMs": 3445,
+   "timestampMs": 3027,
+   "confidence": 1
+  },
+  {
+   "text": " ये है असम का",
+   "startMs": 4439,
+   "endMs": 5587,
+   "timestampMs": 4439,
+   "confidence": 1
+  },
+  {
+   "text": " कामाख्या मंदिर",
+   "startMs": 5587,
+   "endMs": 6631,
+   "timestampMs": 5587,
+   "confidence": 1
+  },
+  {
+   "text": " यहाँ चट्टान",
+   "startMs": 6631,
+   "endMs": 7413,
+   "timestampMs": 6631,
+   "confidence": 1
+  },
+  {
+   "text": " की एक दरार की",
+   "startMs": 7413,
+   "endMs": 8231,
+   "timestampMs": 7413,
+   "confidence": 1
+  },
+  {
+   "text": " पूजा होती है",
+   "startMs": 8231,
+   "endMs": 8926,
+   "timestampMs": 8231,
+   "confidence": 1
+  },
+  {
+   "text": " जो हमेशा पानी",
+   "startMs": 9083,
+   "endMs": 10022,
+   "timestampMs": 9083,
+   "confidence": 1
+  },
+  {
+   "text": " से भरी रहती है",
+   "startMs": 10022,
+   "endMs": 10859,
+   "timestampMs": 10022,
+   "confidence": 1
+  },
+  {
+   "text": " और साल में एक",
+   "startMs": 10976,
+   "endMs": 11898,
+   "timestampMs": 10976,
+   "confidence": 1
+  },
+  {
+   "text": " बार",
+   "startMs": 11898,
+   "endMs": 12194,
+   "timestampMs": 11898,
+   "confidence": 1
+  },
+  {
+   "text": " अंबुबाची मेले",
+   "startMs": 12194,
+   "endMs": 13359,
+   "timestampMs": 12194,
+   "confidence": 1
+  },
+  {
+   "text": " पर",
+   "startMs": 13359,
+   "endMs": 13568,
+   "timestampMs": 13359,
+   "confidence": 1
+  },
+  {
+   "text": " मंदिर तीन दिन",
+   "startMs": 13568,
+   "endMs": 14594,
+   "timestampMs": 13568,
+   "confidence": 1
+  },
+  {
+   "text": " के लिए बंद हो",
+   "startMs": 14594,
+   "endMs": 15289,
+   "timestampMs": 14594,
+   "confidence": 1
+  },
+  {
+   "text": " जाता है!",
+   "startMs": 15289,
+   "endMs": 16088,
+   "timestampMs": 15289,
+   "confidence": 1
+  },
+  {
+   "text": " ये उस दोस्त",
+   "startMs": 16153,
+   "endMs": 17022,
+   "timestampMs": 16153,
+   "confidence": 1
+  },
+  {
+   "text": " को भेजो जिसे",
+   "startMs": 17022,
+   "endMs": 17927,
+   "timestampMs": 17022,
+   "confidence": 1
+  },
+  {
+   "text": " असम घूमने जाना है!",
+   "startMs": 17927,
+   "endMs": 18918,
+   "timestampMs": 17927,
+   "confidence": 1
+  }
+ ],
+ "scenes": [
+  {
+   "src": "kk1.jpg",
+   "a": [
+    0.3,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.36,
+    0.45,
+    1.12
+   ],
+   "hook": [
+    "कोई मूर्ति नहीं...",
+    "तो पूजा किसकी?"
+   ],
+   "note": "असली फोटो: कामाख्या मंदिर",
+   "from": 0,
+   "dur": 132
+  },
+  {
+   "src": "kk5.jpg",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.45,
+    1.12
+   ],
+   "label": "कामाख्या मंदिर",
+   "sub": "गुवाहाटी, असम",
+   "chips": [
+    {
+     "t": "चट्टान की दरार की पूजा",
+     "at": 78
+    },
+    {
+     "t": "हमेशा पानी से भरी",
+     "at": 148,
+     "bg": "rgba(0,0,0,.65)",
+     "color": "#fff"
+    }
+   ],
+   "from": 132,
+   "dur": 196
+  },
+  {
+   "src": "kk2.jpg",
+   "a": [
+    0.4,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.1
+   ],
+   "chips": [
+    {
+     "t": "अंबुबाची मेला",
+     "at": 38
+    },
+    {
+     "t": "मंदिर 3 दिन बंद",
+     "at": 98,
+     "bg": "#d83a2e",
+     "color": "#fff"
+    }
+   ],
+   "note": "असली फोटो: अंबुबाची मेला, 2023",
+   "from": 328,
+   "dur": 155
+  },
+  {
+   "src": "kk1.jpg",
+   "a": [
+    0.36,
+    0.45,
+    1.12
+   ],
+   "b": [
+    0.3,
+    0.5,
+    1.0
+   ],
+   "dark": 0.45,
+   "cta": [
+    "उस दोस्त को भेजो",
+    "जिसे असम घूमने जाना है",
+    31
+   ],
+   "from": 483,
+   "dur": 102
+  }
+ ]
+}

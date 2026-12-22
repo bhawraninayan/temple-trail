@@ -1,0 +1,271 @@
+{
+ "id": "027-badrinath",
+ "audio": "027-badrinath.wav",
+ "dur": 526,
+ "caps": [
+  {
+   "text": "बर्फ़ीले पहाड़ों",
+   "startMs": 0,
+   "endMs": 960,
+   "timestampMs": 0,
+   "confidence": 1
+  },
+  {
+   "text": " के बीच",
+   "startMs": 960,
+   "endMs": 1342,
+   "timestampMs": 960,
+   "confidence": 1
+  },
+  {
+   "text": " पचपन डिग्री",
+   "startMs": 1342,
+   "endMs": 2160,
+   "timestampMs": 1342,
+   "confidence": 1
+  },
+  {
+   "text": " गर्म पानी का कुंड?",
+   "startMs": 2160,
+   "endMs": 2994,
+   "timestampMs": 2160,
+   "confidence": 1
+  },
+  {
+   "text": " ये है बद्रीनाथ",
+   "startMs": 3226,
+   "endMs": 4566,
+   "timestampMs": 3226,
+   "confidence": 1
+  },
+  {
+   "text": " मंदिर के ठीक",
+   "startMs": 4566,
+   "endMs": 5331,
+   "timestampMs": 4566,
+   "confidence": 1
+  },
+  {
+   "text": " नीचे तप्त कुंड",
+   "startMs": 5331,
+   "endMs": 6061,
+   "timestampMs": 5331,
+   "confidence": 1
+  },
+  {
+   "text": " है",
+   "startMs": 6061,
+   "endMs": 6235,
+   "timestampMs": 6061,
+   "confidence": 1
+  },
+  {
+   "text": " जिसका पानी",
+   "startMs": 6409,
+   "endMs": 7105,
+   "timestampMs": 6409,
+   "confidence": 1
+  },
+  {
+   "text": " साल भर गर्म",
+   "startMs": 7105,
+   "endMs": 7940,
+   "timestampMs": 7105,
+   "confidence": 1
+  },
+  {
+   "text": " रहता है!",
+   "startMs": 7940,
+   "endMs": 8357,
+   "timestampMs": 7940,
+   "confidence": 1
+  },
+  {
+   "text": " परंपरा कहती",
+   "startMs": 9113,
+   "endMs": 10000,
+   "timestampMs": 9113,
+   "confidence": 1
+  },
+  {
+   "text": " है",
+   "startMs": 10000,
+   "endMs": 10173,
+   "timestampMs": 10000,
+   "confidence": 1
+  },
+  {
+   "text": " आदि शंकराचार्य",
+   "startMs": 10173,
+   "endMs": 11339,
+   "timestampMs": 10173,
+   "confidence": 1
+  },
+  {
+   "text": " को भगवान की",
+   "startMs": 11339,
+   "endMs": 12260,
+   "timestampMs": 11339,
+   "confidence": 1
+  },
+  {
+   "text": " मूर्ति",
+   "startMs": 12260,
+   "endMs": 12591,
+   "timestampMs": 12260,
+   "confidence": 1
+  },
+  {
+   "text": " इसी कुंड से",
+   "startMs": 12591,
+   "endMs": 13426,
+   "timestampMs": 12591,
+   "confidence": 1
+  },
+  {
+   "text": " मिली थी",
+   "startMs": 13426,
+   "endMs": 13920,
+   "timestampMs": 13426,
+   "confidence": 1
+  },
+  {
+   "text": " ये उस दोस्त",
+   "startMs": 14043,
+   "endMs": 14878,
+   "timestampMs": 14043,
+   "confidence": 1
+  },
+  {
+   "text": " को भेजो जिसके",
+   "startMs": 14878,
+   "endMs": 15835,
+   "timestampMs": 14878,
+   "confidence": 1
+  },
+  {
+   "text": " साथ चार धाम",
+   "startMs": 15835,
+   "endMs": 16513,
+   "timestampMs": 15835,
+   "confidence": 1
+  },
+  {
+   "text": " जाना है!",
+   "startMs": 16513,
+   "endMs": 16930,
+   "timestampMs": 16513,
+   "confidence": 1
+  }
+ ],
+ "scenes": [
+  {
+   "src": "bd2.jpg",
+   "a": [
+    0.06,
+    0.45,
+    1.0
+   ],
+   "b": [
+    0.03,
+    0.4,
+    1.1
+   ],
+   "hook": [
+    "55°C गर्म कुंड...",
+    "बर्फ़ीले पहाड़ों में?"
+   ],
+   "note": "असली फोटो: तप्त कुंड, बद्रीनाथ",
+   "from": 0,
+   "dur": 95
+  },
+  {
+   "src": "bd3.jpg",
+   "a": [
+    0.6,
+    0.4,
+    1.0
+   ],
+   "b": [
+    0.6,
+    0.35,
+    1.1
+   ],
+   "label": "बद्रीनाथ मंदिर",
+   "sub": "उत्तराखंड • करीब 3,100 मीटर",
+   "from": 95,
+   "dur": 71
+  },
+  {
+   "src": "bd2.jpg",
+   "a": [
+    0.03,
+    0.35,
+    1.1
+   ],
+   "b": [
+    0.02,
+    0.3,
+    1.22
+   ],
+   "chips": [
+    {
+     "t": "तप्त कुंड: साल भर गर्म",
+     "at": 47
+    }
+   ],
+   "from": 166,
+   "dur": 106
+  },
+  {
+   "src": "bd7.jpg",
+   "a": [
+    0.47,
+    0.4,
+    1.0
+   ],
+   "b": [
+    0.47,
+    0.4,
+    1.1
+   ],
+   "chips": [
+    {
+     "t": "परंपरा: आदि शंकराचार्य को",
+     "at": 43,
+     "size": 56
+    },
+    {
+     "t": "मूर्ति इसी कुंड से मिली",
+     "at": 106,
+     "size": 56,
+     "bg": "rgba(0,0,0,.65)",
+     "color": "#fff"
+    }
+   ],
+   "from": 272,
+   "dur": 148
+  },
+  {
+   "src": "bd3.jpg",
+   "a": [
+    0.6,
+    0.35,
+    1.1
+   ],
+   "b": [
+    0.6,
+    0.4,
+    1.0
+   ],
+   "dark": 0.45,
+   "cta": [
+    "उस दोस्त को भेजो",
+    "जिसके साथ चार धाम जाना है",
+    29
+   ],
+   "from": 420,
+   "dur": 106
+  }
+ ]
+}

@@ -1,0 +1,262 @@
+{
+ "id": "035-chidambaram",
+ "audio": "035-chidambaram.wav",
+ "dur": 617,
+ "caps": [
+  {
+   "text": "पर्दे के पीछे",
+   "startMs": 0,
+   "endMs": 817,
+   "timestampMs": 0,
+   "confidence": 1
+  },
+  {
+   "text": " सिर्फ़ खाली",
+   "startMs": 817,
+   "endMs": 1582,
+   "timestampMs": 817,
+   "confidence": 1
+  },
+  {
+   "text": " जगह?",
+   "startMs": 1582,
+   "endMs": 1861,
+   "timestampMs": 1582,
+   "confidence": 1
+  },
+  {
+   "text": " यही है इस मंदिर",
+   "startMs": 1861,
+   "endMs": 3113,
+   "timestampMs": 1861,
+   "confidence": 1
+  },
+  {
+   "text": " का रहस्य!",
+   "startMs": 3113,
+   "endMs": 3758,
+   "timestampMs": 3113,
+   "confidence": 1
+  },
+  {
+   "text": " ये है तमिलनाडु",
+   "startMs": 3878,
+   "endMs": 5113,
+   "timestampMs": 3878,
+   "confidence": 1
+  },
+  {
+   "text": " का चिदंबरम नटराज",
+   "startMs": 5113,
+   "endMs": 6087,
+   "timestampMs": 5113,
+   "confidence": 1
+  },
+  {
+   "text": " मंदिर",
+   "startMs": 6087,
+   "endMs": 6574,
+   "timestampMs": 6087,
+   "confidence": 1
+  },
+  {
+   "text": " यहाँ पर्दे के",
+   "startMs": 6574,
+   "endMs": 7339,
+   "timestampMs": 6574,
+   "confidence": 1
+  },
+  {
+   "text": " पीछे की खाली",
+   "startMs": 7339,
+   "endMs": 8070,
+   "timestampMs": 7339,
+   "confidence": 1
+  },
+  {
+   "text": " जगह को ही",
+   "startMs": 8070,
+   "endMs": 8644,
+   "timestampMs": 8070,
+   "confidence": 1
+  },
+  {
+   "text": " रहस्य कहते हैं",
+   "startMs": 8644,
+   "endMs": 9946,
+   "timestampMs": 8644,
+   "confidence": 1
+  },
+  {
+   "text": " पाँच तत्वों",
+   "startMs": 10069,
+   "endMs": 10782,
+   "timestampMs": 10069,
+   "confidence": 1
+  },
+  {
+   "text": " में से",
+   "startMs": 10782,
+   "endMs": 11113,
+   "timestampMs": 10782,
+   "confidence": 1
+  },
+  {
+   "text": " ये मंदिर आकाश",
+   "startMs": 11113,
+   "endMs": 12243,
+   "timestampMs": 11113,
+   "confidence": 1
+  },
+  {
+   "text": " का प्रतीक माना",
+   "startMs": 12243,
+   "endMs": 13008,
+   "timestampMs": 12243,
+   "confidence": 1
+  },
+  {
+   "text": " जाता है",
+   "startMs": 13008,
+   "endMs": 13443,
+   "timestampMs": 13008,
+   "confidence": 1
+  },
+  {
+   "text": " यानी वो",
+   "startMs": 13443,
+   "endMs": 14226,
+   "timestampMs": 13443,
+   "confidence": 1
+  },
+  {
+   "text": " जो दिखता नहीं",
+   "startMs": 14226,
+   "endMs": 15182,
+   "timestampMs": 14226,
+   "confidence": 1
+  },
+  {
+   "text": " पर हर जगह है",
+   "startMs": 15182,
+   "endMs": 16728,
+   "timestampMs": 15182,
+   "confidence": 1
+  },
+  {
+   "text": " ये उस दोस्त",
+   "startMs": 16850,
+   "endMs": 17754,
+   "timestampMs": 16850,
+   "confidence": 1
+  },
+  {
+   "text": " को भेजो जो",
+   "startMs": 17754,
+   "endMs": 18623,
+   "timestampMs": 17754,
+   "confidence": 1
+  },
+  {
+   "text": " तमिलनाडु घूमने",
+   "startMs": 18623,
+   "endMs": 19423,
+   "timestampMs": 18623,
+   "confidence": 1
+  },
+  {
+   "text": " जा रहा है!",
+   "startMs": 19423,
+   "endMs": 20034,
+   "timestampMs": 19423,
+   "confidence": 1
+  }
+ ],
+ "scenes": [
+  {
+   "src": "ch1.jpg",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.12
+   ],
+   "hook": [
+    "पर्दे के पीछे...",
+    "सिर्फ़ खाली जगह?"
+   ],
+   "note": "असली फोटो: मंदिर की सोने की छत",
+   "from": 0,
+   "dur": 115
+  },
+  {
+   "src": "ch2.jpg",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.4,
+    1.12
+   ],
+   "label": "नटराज मंदिर",
+   "sub": "चिदंबरम, तमिलनाडु",
+   "chips": [
+    {
+     "t": "खाली जगह = रहस्य",
+     "at": 118
+    }
+   ],
+   "from": 115,
+   "dur": 186
+  },
+  {
+   "src": "ch4.jpg",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.4,
+    1.12
+   ],
+   "chips": [
+    {
+     "t": "5 तत्वों में: आकाश",
+     "at": 54
+    }
+   ],
+   "from": 301,
+   "dur": 203
+  },
+  {
+   "src": "ch1.jpg",
+   "a": [
+    0.5,
+    0.5,
+    1.12
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "dark": 0.45,
+   "cta": [
+    "उस दोस्त को भेजो",
+    "जो तमिलनाडु घूमने जा रहा है",
+    31
+   ],
+   "from": 504,
+   "dur": 113
+  }
+ ]
+}

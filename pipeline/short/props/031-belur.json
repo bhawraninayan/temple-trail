@@ -1,0 +1,256 @@
+{
+ "id": "031-belur",
+ "audio": "031-belur.wav",
+ "dur": 528,
+ "caps": [
+  {
+   "text": "पत्थर का ये",
+   "startMs": 0,
+   "endMs": 643,
+   "timestampMs": 0,
+   "confidence": 1
+  },
+  {
+   "text": " भारी खंभा",
+   "startMs": 643,
+   "endMs": 1217,
+   "timestampMs": 643,
+   "confidence": 1
+  },
+  {
+   "text": " कभी घूमता था?",
+   "startMs": 1217,
+   "endMs": 2104,
+   "timestampMs": 1217,
+   "confidence": 1
+  },
+  {
+   "text": " ये है कर्नाटक",
+   "startMs": 2307,
+   "endMs": 3473,
+   "timestampMs": 2307,
+   "confidence": 1
+  },
+  {
+   "text": " के बेलूर का",
+   "startMs": 3473,
+   "endMs": 4133,
+   "timestampMs": 3473,
+   "confidence": 1
+  },
+  {
+   "text": " चेन्नकेशव मंदिर",
+   "startMs": 4133,
+   "endMs": 5090,
+   "timestampMs": 4133,
+   "confidence": 1
+  },
+  {
+   "text": " इसे पूरा होने",
+   "startMs": 5090,
+   "endMs": 6012,
+   "timestampMs": 5090,
+   "confidence": 1
+  },
+  {
+   "text": " में",
+   "startMs": 6012,
+   "endMs": 6377,
+   "timestampMs": 6012,
+   "confidence": 1
+  },
+  {
+   "text": " एक सौ तीन साल लगे!",
+   "startMs": 6377,
+   "endMs": 7843,
+   "timestampMs": 6377,
+   "confidence": 1
+  },
+  {
+   "text": " यानी पूरी तीन",
+   "startMs": 7968,
+   "endMs": 8814,
+   "timestampMs": 7968,
+   "confidence": 1
+  },
+  {
+   "text": " पीढ़ियाँ!",
+   "startMs": 8814,
+   "endMs": 9248,
+   "timestampMs": 8814,
+   "confidence": 1
+  },
+  {
+   "text": " और कहते हैं",
+   "startMs": 9248,
+   "endMs": 10135,
+   "timestampMs": 9248,
+   "confidence": 1
+  },
+  {
+   "text": " अंदर का नरसिंह",
+   "startMs": 10135,
+   "endMs": 11057,
+   "timestampMs": 10135,
+   "confidence": 1
+  },
+  {
+   "text": " खंभा",
+   "startMs": 11057,
+   "endMs": 11318,
+   "timestampMs": 11057,
+   "confidence": 1
+  },
+  {
+   "text": " पहले अपनी जगह",
+   "startMs": 11318,
+   "endMs": 12301,
+   "timestampMs": 11318,
+   "confidence": 1
+  },
+  {
+   "text": " पर घूम सकता था",
+   "startMs": 12301,
+   "endMs": 13309,
+   "timestampMs": 12301,
+   "confidence": 1
+  },
+  {
+   "text": " ये उस दोस्त",
+   "startMs": 13335,
+   "endMs": 14205,
+   "timestampMs": 13335,
+   "confidence": 1
+  },
+  {
+   "text": " को भेजो जिसे",
+   "startMs": 14205,
+   "endMs": 15266,
+   "timestampMs": 14205,
+   "confidence": 1
+  },
+  {
+   "text": " पत्थर",
+   "startMs": 15266,
+   "endMs": 15735,
+   "timestampMs": 15266,
+   "confidence": 1
+  },
+  {
+   "text": " बस पत्थर लगता है!",
+   "startMs": 15735,
+   "endMs": 17005,
+   "timestampMs": 15735,
+   "confidence": 1
+  }
+ ],
+ "scenes": [
+  {
+   "src": "bl1.jpg",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.45,
+    1.12
+   ],
+   "hook": [
+    "पत्थर का ये खंभा...",
+    "कभी घूमता था?"
+   ],
+   "note": "असली फोटो: नरसिंह खंभा, बेलूर",
+   "from": 0,
+   "dur": 68
+  },
+  {
+   "src": "bl3.jpg",
+   "a": [
+    0.45,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.45,
+    0.5,
+    1.1
+   ],
+   "label": "चेन्नकेशव मंदिर",
+   "sub": "बेलूर, कर्नाटक",
+   "chips": [
+    {
+     "t": "103 साल में बना",
+     "at": 123,
+     "size": 80
+    }
+   ],
+   "from": 68,
+   "dur": 170
+  },
+  {
+   "src": "bl2.jpg",
+   "a": [
+    0.3,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.08
+   ],
+   "chips": [
+    {
+     "t": "3 पीढ़ियाँ",
+     "at": 21
+    }
+   ],
+   "from": 238,
+   "dur": 65
+  },
+  {
+   "src": "bl1.jpg",
+   "a": [
+    0.5,
+    0.45,
+    1.1
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.25
+   ],
+   "chips": [
+    {
+     "t": "कहते हैं: घूम सकता था",
+     "at": 18
+    }
+   ],
+   "from": 303,
+   "dur": 96
+  },
+  {
+   "src": "bl3.jpg",
+   "a": [
+    0.45,
+    0.5,
+    1.1
+   ],
+   "b": [
+    0.45,
+    0.5,
+    1.0
+   ],
+   "dark": 0.45,
+   "cta": [
+    "उस दोस्त को भेजो",
+    "जिसे पत्थर बस पत्थर लगता है",
+    31
+   ],
+   "from": 399,
+   "dur": 129
+  }
+ ]
+}

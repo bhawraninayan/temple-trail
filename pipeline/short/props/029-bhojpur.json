@@ -1,0 +1,281 @@
+{
+ "id": "029-bhojpur",
+ "audio": "029-bhojpur.wav",
+ "dur": 585,
+ "caps": [
+  {
+   "text": "ये मंदिर",
+   "startMs": 0,
+   "endMs": 653,
+   "timestampMs": 0,
+   "confidence": 1
+  },
+  {
+   "text": " करीब एक हज़ार",
+   "startMs": 653,
+   "endMs": 1679,
+   "timestampMs": 653,
+   "confidence": 1
+  },
+  {
+   "text": " साल से अधूरा",
+   "startMs": 1679,
+   "endMs": 2410,
+   "timestampMs": 1679,
+   "confidence": 1
+  },
+  {
+   "text": " है!",
+   "startMs": 2410,
+   "endMs": 2584,
+   "timestampMs": 2410,
+   "confidence": 1
+  },
+  {
+   "text": " क्यों?",
+   "startMs": 2584,
+   "endMs": 3202,
+   "timestampMs": 2584,
+   "confidence": 1
+  },
+  {
+   "text": " ये है मध्य",
+   "startMs": 3324,
+   "endMs": 4246,
+   "timestampMs": 3324,
+   "confidence": 1
+  },
+  {
+   "text": " प्रदेश का",
+   "startMs": 4246,
+   "endMs": 4890,
+   "timestampMs": 4246,
+   "confidence": 1
+  },
+  {
+   "text": " भोजेश्वर मंदिर",
+   "startMs": 4890,
+   "endMs": 5982,
+   "timestampMs": 4890,
+   "confidence": 1
+  },
+  {
+   "text": " माना जाता है",
+   "startMs": 5982,
+   "endMs": 7064,
+   "timestampMs": 5982,
+   "confidence": 1
+  },
+  {
+   "text": " इसे राजा भोज",
+   "startMs": 7064,
+   "endMs": 8216,
+   "timestampMs": 7064,
+   "confidence": 1
+  },
+  {
+   "text": " ने बनवाया था",
+   "startMs": 8216,
+   "endMs": 9145,
+   "timestampMs": 8216,
+   "confidence": 1
+  },
+  {
+   "text": " इसका नक्शा आज",
+   "startMs": 9278,
+   "endMs": 10339,
+   "timestampMs": 9278,
+   "confidence": 1
+  },
+  {
+   "text": " भी",
+   "startMs": 10339,
+   "endMs": 10565,
+   "timestampMs": 10339,
+   "confidence": 1
+  },
+  {
+   "text": " पास की चट्टानों",
+   "startMs": 10565,
+   "endMs": 11704,
+   "timestampMs": 10565,
+   "confidence": 1
+  },
+  {
+   "text": " पर खुदा है!",
+   "startMs": 11704,
+   "endMs": 12278,
+   "timestampMs": 11704,
+   "confidence": 1
+  },
+  {
+   "text": " पर काम अचानक",
+   "startMs": 12452,
+   "endMs": 13374,
+   "timestampMs": 12452,
+   "confidence": 1
+  },
+  {
+   "text": " क्यों रुका",
+   "startMs": 13374,
+   "endMs": 13861,
+   "timestampMs": 13374,
+   "confidence": 1
+  },
+  {
+   "text": " ये कोई नहीं",
+   "startMs": 13982,
+   "endMs": 14695,
+   "timestampMs": 13982,
+   "confidence": 1
+  },
+  {
+   "text": " जानता",
+   "startMs": 14695,
+   "endMs": 15408,
+   "timestampMs": 14695,
+   "confidence": 1
+  },
+  {
+   "text": " ये उस दोस्त",
+   "startMs": 15279,
+   "endMs": 16166,
+   "timestampMs": 15279,
+   "confidence": 1
+  },
+  {
+   "text": " को भेजो जो हर",
+   "startMs": 16166,
+   "endMs": 17471,
+   "timestampMs": 16166,
+   "confidence": 1
+  },
+  {
+   "text": " काम अधूरा छोड़",
+   "startMs": 17471,
+   "endMs": 18462,
+   "timestampMs": 17471,
+   "confidence": 1
+  },
+  {
+   "text": " देता है!",
+   "startMs": 18462,
+   "endMs": 18897,
+   "timestampMs": 18462,
+   "confidence": 1
+  }
+ ],
+ "scenes": [
+  {
+   "src": "bh7.jpg",
+   "a": [
+    0.35,
+    0.4,
+    1.0
+   ],
+   "b": [
+    0.35,
+    0.35,
+    1.14
+   ],
+   "hook": [
+    "1000 साल से अधूरा...",
+    "ये मंदिर क्यों रुका?"
+   ],
+   "note": "असली फोटो: भोजपुर, मध्य प्रदेश",
+   "from": 0,
+   "dur": 98
+  },
+  {
+   "src": "bh4.jpg",
+   "a": [
+    0.5,
+    0.4,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.35,
+    1.1
+   ],
+   "label": "भोजेश्वर मंदिर",
+   "sub": "भोजपुर, मध्य प्रदेश",
+   "chips": [
+    {
+     "t": "माना जाता है: राजा भोज",
+     "at": 131,
+     "size": 56
+    }
+   ],
+   "from": 98,
+   "dur": 179
+  },
+  {
+   "src": "bh3.jpg",
+   "a": [
+    0.1,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.25,
+    0.5,
+    1.05
+   ],
+   "chips": [
+    {
+     "t": "चट्टानों पर खुदा नक्शा",
+     "at": 60
+    }
+   ],
+   "note": "असली फोटो: जहाँ नक्शे खुदे हैं",
+   "from": 277,
+   "dur": 102
+  },
+  {
+   "src": "bh5.jpg",
+   "a": [
+    0.75,
+    0.6,
+    1.0
+   ],
+   "b": [
+    0.72,
+    0.6,
+    1.12
+   ],
+   "chips": [
+    {
+     "t": "काम क्यों रुका? पता नहीं",
+     "at": 22,
+     "size": 58,
+     "bg": "#d83a2e",
+     "color": "#fff"
+    }
+   ],
+   "from": 379,
+   "dur": 78
+  },
+  {
+   "src": "bh7.jpg",
+   "a": [
+    0.35,
+    0.35,
+    1.12
+   ],
+   "b": [
+    0.35,
+    0.4,
+    1.0
+   ],
+   "dark": 0.45,
+   "cta": [
+    "उस दोस्त को भेजो",
+    "जो हर काम अधूरा छोड़ता है",
+    32
+   ],
+   "from": 457,
+   "dur": 128
+  }
+ ]
+}

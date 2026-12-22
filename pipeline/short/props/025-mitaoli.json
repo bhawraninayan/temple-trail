@@ -1,0 +1,243 @@
+{
+ "id": "025-mitaoli",
+ "audio": "025-mitaoli.wav",
+ "dur": 567,
+ "caps": [
+  {
+   "text": "क्या हमारा संसद",
+   "startMs": 0,
+   "endMs": 990,
+   "timestampMs": 0,
+   "confidence": 1
+  },
+  {
+   "text": " भवन",
+   "startMs": 990,
+   "endMs": 1338,
+   "timestampMs": 990,
+   "confidence": 1
+  },
+  {
+   "text": " इस मंदिर को",
+   "startMs": 1338,
+   "endMs": 2225,
+   "timestampMs": 1338,
+   "confidence": 1
+  },
+  {
+   "text": " देखकर बना था?",
+   "startMs": 2225,
+   "endMs": 3042,
+   "timestampMs": 2225,
+   "confidence": 1
+  },
+  {
+   "text": " ये है मध्य",
+   "startMs": 3272,
+   "endMs": 4194,
+   "timestampMs": 3272,
+   "confidence": 1
+  },
+  {
+   "text": " प्रदेश का चौंसठ",
+   "startMs": 4194,
+   "endMs": 5168,
+   "timestampMs": 4194,
+   "confidence": 1
+  },
+  {
+   "text": " योगिनी मंदिर",
+   "startMs": 5168,
+   "endMs": 6211,
+   "timestampMs": 5168,
+   "confidence": 1
+  },
+  {
+   "text": " पूरा गोल",
+   "startMs": 6211,
+   "endMs": 7081,
+   "timestampMs": 6211,
+   "confidence": 1
+  },
+  {
+   "text": " और अंदर पैंसठ कमरे!",
+   "startMs": 7081,
+   "endMs": 8594,
+   "timestampMs": 7081,
+   "confidence": 1
+  },
+  {
+   "text": " कहते हैं",
+   "startMs": 8793,
+   "endMs": 9436,
+   "timestampMs": 8793,
+   "confidence": 1
+  },
+  {
+   "text": " पुराने संसद",
+   "startMs": 9541,
+   "endMs": 10410,
+   "timestampMs": 9541,
+   "confidence": 1
+  },
+  {
+   "text": " भवन का डिज़ाइन",
+   "startMs": 10410,
+   "endMs": 11280,
+   "timestampMs": 10410,
+   "confidence": 1
+  },
+  {
+   "text": " यहीं से आया",
+   "startMs": 11280,
+   "endMs": 11993,
+   "timestampMs": 11280,
+   "confidence": 1
+  },
+  {
+   "text": " और ये मंदिर",
+   "startMs": 11993,
+   "endMs": 12810,
+   "timestampMs": 11993,
+   "confidence": 1
+  },
+  {
+   "text": " कई भूकंप झेलकर",
+   "startMs": 12810,
+   "endMs": 14123,
+   "timestampMs": 12810,
+   "confidence": 1
+  },
+  {
+   "text": " भी खड़ा है!",
+   "startMs": 14123,
+   "endMs": 14715,
+   "timestampMs": 14123,
+   "confidence": 1
+  },
+  {
+   "text": " ये उस दोस्त",
+   "startMs": 14930,
+   "endMs": 15817,
+   "timestampMs": 14930,
+   "confidence": 1
+  },
+  {
+   "text": " को भेजो और",
+   "startMs": 15817,
+   "endMs": 16564,
+   "timestampMs": 15817,
+   "confidence": 1
+  },
+  {
+   "text": " पूछो",
+   "startMs": 16564,
+   "endMs": 16912,
+   "timestampMs": 16564,
+   "confidence": 1
+  },
+  {
+   "text": " मिलता है या नहीं?",
+   "startMs": 16912,
+   "endMs": 18321,
+   "timestampMs": 16912,
+   "confidence": 1
+  }
+ ],
+ "scenes": [
+  {
+   "src": "mt2.jpg",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.12
+   ],
+   "hook": [
+    "संसद भवन...",
+    "इस मंदिर से बना?"
+   ],
+   "note": "असली फोटो: मितावली, मध्य प्रदेश",
+   "from": 0,
+   "dur": 97
+  },
+  {
+   "kind": "fit",
+   "src": "mt1.jpg",
+   "top": 640,
+   "label": "चौंसठ योगिनी मंदिर",
+   "sub": "मितावली, मध्य प्रदेश",
+   "chips": [
+    {
+     "t": "अंदर 65 कमरे",
+     "at": 137
+    }
+   ],
+   "from": 97,
+   "dur": 165
+  },
+  {
+   "kind": "fit",
+   "src": "pa3.jpg",
+   "top": 560,
+   "label": "पुराना संसद भवन",
+   "sub": "नई दिल्ली",
+   "chips": [
+    {
+     "t": "कहते हैं: डिज़ाइन यहीं से",
+     "at": 65,
+     "size": 56
+    }
+   ],
+   "from": 262,
+   "dur": 96
+  },
+  {
+   "src": "mt4.jpg",
+   "a": [
+    0.45,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.1
+   ],
+   "chips": [
+    {
+     "t": "कई भूकंप झेले, फिर भी खड़ा",
+     "at": 26,
+     "size": 56
+    }
+   ],
+   "from": 358,
+   "dur": 88
+  },
+  {
+   "src": "mt2.jpg",
+   "a": [
+    0.5,
+    0.5,
+    1.12
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "dark": 0.45,
+   "cta": [
+    "उस दोस्त को भेजो",
+    "और पूछो: मिलता है?",
+    51
+   ],
+   "from": 446,
+   "dur": 121
+  }
+ ]
+}

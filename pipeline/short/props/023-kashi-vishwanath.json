@@ -1,0 +1,233 @@
+{
+ "id": "023-kashi-vishwanath",
+ "audio": "023-kashi-vishwanath.wav",
+ "dur": 511,
+ "caps": [
+  {
+   "text": "एक मंदिर के",
+   "startMs": 0,
+   "endMs": 598,
+   "timestampMs": 0,
+   "confidence": 1
+  },
+  {
+   "text": " लिए",
+   "startMs": 598,
+   "endMs": 771,
+   "timestampMs": 598,
+   "confidence": 1
+  },
+  {
+   "text": " पूरा एक टन सोना?",
+   "startMs": 771,
+   "endMs": 1902,
+   "timestampMs": 771,
+   "confidence": 1
+  },
+  {
+   "text": " किसने दिया?",
+   "startMs": 1902,
+   "endMs": 2667,
+   "timestampMs": 1902,
+   "confidence": 1
+  },
+  {
+   "text": " ये है काशी",
+   "startMs": 3398,
+   "endMs": 4267,
+   "timestampMs": 3398,
+   "confidence": 1
+  },
+  {
+   "text": " विश्वनाथ",
+   "startMs": 4267,
+   "endMs": 4945,
+   "timestampMs": 4267,
+   "confidence": 1
+  },
+  {
+   "text": " महाराजा रणजीत",
+   "startMs": 4945,
+   "endMs": 5894,
+   "timestampMs": 4945,
+   "confidence": 1
+  },
+  {
+   "text": " सिंह ने",
+   "startMs": 5894,
+   "endMs": 6424,
+   "timestampMs": 5894,
+   "confidence": 1
+  },
+  {
+   "text": " इसके शिखर के",
+   "startMs": 6424,
+   "endMs": 7398,
+   "timestampMs": 6424,
+   "confidence": 1
+  },
+  {
+   "text": " लिए एक टन सोना",
+   "startMs": 7398,
+   "endMs": 8354,
+   "timestampMs": 7398,
+   "confidence": 1
+  },
+  {
+   "text": " दान किया!",
+   "startMs": 8354,
+   "endMs": 8893,
+   "timestampMs": 8354,
+   "confidence": 1
+  },
+  {
+   "text": " और आज का मंदिर",
+   "startMs": 9095,
+   "endMs": 10000,
+   "timestampMs": 9095,
+   "confidence": 1
+  },
+  {
+   "text": " बनवाया",
+   "startMs": 10000,
+   "endMs": 10521,
+   "timestampMs": 10000,
+   "confidence": 1
+  },
+  {
+   "text": " रानी अहिल्याबाई",
+   "startMs": 10521,
+   "endMs": 11695,
+   "timestampMs": 10521,
+   "confidence": 1
+  },
+  {
+   "text": " होल्कर ने",
+   "startMs": 11695,
+   "endMs": 12391,
+   "timestampMs": 11695,
+   "confidence": 1
+  },
+  {
+   "text": " सत्रह सौ अस्सी में",
+   "startMs": 12391,
+   "endMs": 13619,
+   "timestampMs": 12391,
+   "confidence": 1
+  },
+  {
+   "text": " ये उस दोस्त",
+   "startMs": 13751,
+   "endMs": 14446,
+   "timestampMs": 13751,
+   "confidence": 1
+  },
+  {
+   "text": " को भेजो जिसके",
+   "startMs": 14446,
+   "endMs": 15455,
+   "timestampMs": 14446,
+   "confidence": 1
+  },
+  {
+   "text": " साथ काशी जाना है!",
+   "startMs": 15455,
+   "endMs": 16377,
+   "timestampMs": 15455,
+   "confidence": 1
+  }
+ ],
+ "scenes": [
+  {
+   "src": "ka1.jpg",
+   "a": [
+    0.55,
+    0.45,
+    1.12
+   ],
+   "b": [
+    0.55,
+    0.4,
+    1.25
+   ],
+   "hook": [
+    "1 टन सोना...",
+    "किसने दिया?"
+   ],
+   "note": "काशी विश्वनाथ, करीब 1915 (पुरानी रंगी हुई फोटो)",
+   "from": 0,
+   "dur": 100
+  },
+  {
+   "src": "ka1.jpg",
+   "a": [
+    0.85,
+    0.35,
+    1.3
+   ],
+   "b": [
+    0.85,
+    0.3,
+    1.5
+   ],
+   "label": "काशी विश्वनाथ",
+   "sub": "वाराणसी",
+   "chips": [
+    {
+     "t": "महाराजा रणजीत सिंह",
+     "at": 48
+    },
+    {
+     "t": "1 टन सोना दान",
+     "at": 127,
+     "bg": "rgba(0,0,0,.65)",
+     "color": "#fff"
+    }
+   ],
+   "from": 100,
+   "dur": 171
+  },
+  {
+   "kind": "fit",
+   "src": "ah1.jpg",
+   "top": 440,
+   "b": [
+    0,
+    0,
+    1.03
+   ],
+   "label": "अहिल्याबाई होल्कर",
+   "chips": [
+    {
+     "t": "1780: आज का मंदिर बनवाया",
+     "at": 101,
+     "size": 58
+    }
+   ],
+   "note": "उनकी मूर्ति, काशी विश्वनाथ परिसर",
+   "from": 271,
+   "dur": 140
+  },
+  {
+   "src": "ka1.jpg",
+   "a": [
+    0.4,
+    0.6,
+    1.35
+   ],
+   "b": [
+    0.5,
+    0.45,
+    1.12
+   ],
+   "dark": 0.45,
+   "cta": [
+    "उस दोस्त को भेजो",
+    "जिसके साथ काशी जाना है",
+    27
+   ],
+   "from": 411,
+   "dur": 100
+  }
+ ]
+}

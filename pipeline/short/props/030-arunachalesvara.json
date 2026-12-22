@@ -1,0 +1,277 @@
+{
+ "id": "030-arunachalesvara",
+ "audio": "030-arunachalesvara.wav",
+ "dur": 663,
+ "caps": [
+  {
+   "text": "पूरे पहाड़ की",
+   "startMs": 0,
+   "endMs": 836,
+   "timestampMs": 0,
+   "confidence": 1
+  },
+  {
+   "text": " चोटी पर",
+   "startMs": 836,
+   "endMs": 1427,
+   "timestampMs": 836,
+   "confidence": 1
+  },
+  {
+   "text": " इतना बड़ा दीया?",
+   "startMs": 1427,
+   "endMs": 4897,
+   "timestampMs": 1427,
+   "confidence": 1
+  },
+  {
+   "text": " ये है तमिलनाडु",
+   "startMs": 4943,
+   "endMs": 6195,
+   "timestampMs": 4943,
+   "confidence": 1
+  },
+  {
+   "text": " का अरुणाचलेश्वर",
+   "startMs": 6195,
+   "endMs": 7291,
+   "timestampMs": 6195,
+   "confidence": 1
+  },
+  {
+   "text": " मंदिर",
+   "startMs": 7291,
+   "endMs": 7743,
+   "timestampMs": 7291,
+   "confidence": 1
+  },
+  {
+   "text": " कार्तिगई दीपम",
+   "startMs": 7743,
+   "endMs": 8630,
+   "timestampMs": 7743,
+   "confidence": 1
+  },
+  {
+   "text": " पर यहाँ महादीप",
+   "startMs": 8630,
+   "endMs": 9669,
+   "timestampMs": 8630,
+   "confidence": 1
+  },
+  {
+   "text": " जलता है",
+   "startMs": 9669,
+   "endMs": 10195,
+   "timestampMs": 9669,
+   "confidence": 1
+  },
+  {
+   "text": " जो मीलों दूर",
+   "startMs": 10195,
+   "endMs": 11065,
+   "timestampMs": 10195,
+   "confidence": 1
+  },
+  {
+   "text": " से दिखता है!",
+   "startMs": 11065,
+   "endMs": 11795,
+   "timestampMs": 11065,
+   "confidence": 1
+  },
+  {
+   "text": " मान्यता है",
+   "startMs": 11926,
+   "endMs": 12674,
+   "timestampMs": 11926,
+   "confidence": 1
+  },
+  {
+   "text": " यहाँ शिव जी",
+   "startMs": 12674,
+   "endMs": 13839,
+   "timestampMs": 12674,
+   "confidence": 1
+  },
+  {
+   "text": " अग्नि के रूप",
+   "startMs": 13839,
+   "endMs": 14674,
+   "timestampMs": 13839,
+   "confidence": 1
+  },
+  {
+   "text": " में हैं",
+   "startMs": 14674,
+   "endMs": 14987,
+   "timestampMs": 14674,
+   "confidence": 1
+  },
+  {
+   "text": " और मंदिर का",
+   "startMs": 14987,
+   "endMs": 15995,
+   "timestampMs": 14987,
+   "confidence": 1
+  },
+  {
+   "text": " गोपुरम",
+   "startMs": 15995,
+   "endMs": 16517,
+   "timestampMs": 15995,
+   "confidence": 1
+  },
+  {
+   "text": " छियासठ मीटर",
+   "startMs": 16517,
+   "endMs": 17647,
+   "timestampMs": 16517,
+   "confidence": 1
+  },
+  {
+   "text": " ऊँचा है!",
+   "startMs": 17647,
+   "endMs": 18256,
+   "timestampMs": 17647,
+   "confidence": 1
+  },
+  {
+   "text": " ये उस दोस्त",
+   "startMs": 18464,
+   "endMs": 19316,
+   "timestampMs": 18464,
+   "confidence": 1
+  },
+  {
+   "text": " को भेजो जिसे",
+   "startMs": 19316,
+   "endMs": 20342,
+   "timestampMs": 19316,
+   "confidence": 1
+  },
+  {
+   "text": " ये नज़ारा देखना है!",
+   "startMs": 20342,
+   "endMs": 21508,
+   "timestampMs": 20342,
+   "confidence": 1
+  }
+ ],
+ "scenes": [
+  {
+   "src": "ar4.jpg",
+   "a": [
+    0.5,
+    0.65,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.6,
+    1.12
+   ],
+   "hook": [
+    "पहाड़ की चोटी पर...",
+    "इतना बड़ा दीया?"
+   ],
+   "note": "असली फोटो: अरुणाचल पहाड़ की चोटी",
+   "from": 0,
+   "dur": 147
+  },
+  {
+   "src": "ar1.jpg",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.45,
+    1.12
+   ],
+   "label": "अरुणाचलेश्वर मंदिर",
+   "sub": "तिरुवन्नामलाई, तमिलनाडु",
+   "from": 147,
+   "dur": 84
+  },
+  {
+   "src": "ar2.jpg",
+   "a": [
+    0.95,
+    0.4,
+    1.0
+   ],
+   "b": [
+    0.92,
+    0.38,
+    1.22
+   ],
+   "dark": 0.12,
+   "note": "असली फोटो: चोटी पर वो रोशनी ही महादीप है",
+   "chips": [
+    {
+     "t": "कार्तिगई महादीप",
+     "at": 44
+    },
+    {
+     "t": "मीलों दूर से दिखता है",
+     "at": 84,
+     "bg": "rgba(0,0,0,.65)",
+     "color": "#fff"
+    }
+   ],
+   "from": 231,
+   "dur": 125
+  },
+  {
+   "src": "ar3.jpg",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.4,
+    1.12
+   ],
+   "chips": [
+    {
+     "t": "अग्नि का रूप",
+     "at": 59
+    },
+    {
+     "t": "गोपुरम: 66 मीटर",
+     "at": 124,
+     "bg": "rgba(0,0,0,.65)",
+     "color": "#fff"
+    }
+   ],
+   "from": 356,
+   "dur": 196
+  },
+  {
+   "src": "ar4.jpg",
+   "a": [
+    0.5,
+    0.6,
+    1.12
+   ],
+   "b": [
+    0.5,
+    0.65,
+    1.0
+   ],
+   "dark": 0.45,
+   "cta": [
+    "उस दोस्त को भेजो",
+    "जिसे ये नज़ारा देखना है",
+    33
+   ],
+   "from": 552,
+   "dur": 111
+  }
+ ]
+}

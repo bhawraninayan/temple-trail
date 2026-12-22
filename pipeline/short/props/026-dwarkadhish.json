@@ -1,0 +1,273 @@
+{
+ "id": "026-dwarkadhish",
+ "audio": "026-dwarkadhish.wav",
+ "dur": 574,
+ "caps": [
+  {
+   "text": "अठहत्तर मीटर",
+   "startMs": 0,
+   "endMs": 704,
+   "timestampMs": 0,
+   "confidence": 1
+  },
+  {
+   "text": " ऊपर एक झंडा",
+   "startMs": 704,
+   "endMs": 1678,
+   "timestampMs": 704,
+   "confidence": 1
+  },
+  {
+   "text": " जो दिन में कई",
+   "startMs": 1678,
+   "endMs": 2582,
+   "timestampMs": 1678,
+   "confidence": 1
+  },
+  {
+   "text": " बार बदला जाता है?",
+   "startMs": 2582,
+   "endMs": 3609,
+   "timestampMs": 2582,
+   "confidence": 1
+  },
+  {
+   "text": " ये है गुजरात",
+   "startMs": 3799,
+   "endMs": 4843,
+   "timestampMs": 3799,
+   "confidence": 1
+  },
+  {
+   "text": " का द्वारकाधीश",
+   "startMs": 4843,
+   "endMs": 5725,
+   "timestampMs": 4843,
+   "confidence": 1
+  },
+  {
+   "text": " मंदिर",
+   "startMs": 5725,
+   "endMs": 6164,
+   "timestampMs": 5725,
+   "confidence": 1
+  },
+  {
+   "text": " पाँच मंज़िल",
+   "startMs": 6164,
+   "endMs": 6860,
+   "timestampMs": 6164,
+   "confidence": 1
+  },
+  {
+   "text": " का मंदिर",
+   "startMs": 6860,
+   "endMs": 7347,
+   "timestampMs": 6860,
+   "confidence": 1
+  },
+  {
+   "text": " बहत्तर खंभों",
+   "startMs": 7347,
+   "endMs": 8251,
+   "timestampMs": 7347,
+   "confidence": 1
+  },
+  {
+   "text": " पर टिका हुआ!",
+   "startMs": 8251,
+   "endMs": 8947,
+   "timestampMs": 8251,
+   "confidence": 1
+  },
+  {
+   "text": " और इस झंडे का",
+   "startMs": 9178,
+   "endMs": 10152,
+   "timestampMs": 9178,
+   "confidence": 1
+  },
+  {
+   "text": " कपड़ा",
+   "startMs": 10152,
+   "endMs": 10535,
+   "timestampMs": 10152,
+   "confidence": 1
+  },
+  {
+   "text": " पूरे बावन गज",
+   "startMs": 10535,
+   "endMs": 11596,
+   "timestampMs": 10535,
+   "confidence": 1
+  },
+  {
+   "text": " का होता है!",
+   "startMs": 11596,
+   "endMs": 12482,
+   "timestampMs": 11596,
+   "confidence": 1
+  },
+  {
+   "text": " यहाँ विराजते",
+   "startMs": 12482,
+   "endMs": 13230,
+   "timestampMs": 12482,
+   "confidence": 1
+  },
+  {
+   "text": " हैं",
+   "startMs": 13230,
+   "endMs": 13491,
+   "timestampMs": 13230,
+   "confidence": 1
+  },
+  {
+   "text": " द्वारका के राजा",
+   "startMs": 13491,
+   "endMs": 14465,
+   "timestampMs": 13491,
+   "confidence": 1
+  },
+  {
+   "text": " श्री कृष्ण",
+   "startMs": 14465,
+   "endMs": 15428,
+   "timestampMs": 14465,
+   "confidence": 1
+  },
+  {
+   "text": " ये उस दोस्त",
+   "startMs": 15541,
+   "endMs": 16463,
+   "timestampMs": 15541,
+   "confidence": 1
+  },
+  {
+   "text": " को भेजो जो कृष्ण",
+   "startMs": 16463,
+   "endMs": 17750,
+   "timestampMs": 16463,
+   "confidence": 1
+  },
+  {
+   "text": " जी का भक्त है!",
+   "startMs": 17750,
+   "endMs": 18515,
+   "timestampMs": 17750,
+   "confidence": 1
+  }
+ ],
+ "scenes": [
+  {
+   "src": "dw1.jpg",
+   "a": [
+    0.17,
+    0.3,
+    1.0
+   ],
+   "b": [
+    0.17,
+    0.2,
+    1.12
+   ],
+   "hook": [
+    "78 मीटर ऊपर झंडा...",
+    "दिन में कई बार नया?"
+   ],
+   "dark": 0.3,
+   "note": "असली फोटो: द्वारकाधीश मंदिर",
+   "from": 0,
+   "dur": 112
+  },
+  {
+   "src": "dw6.jpg",
+   "a": [
+    0.25,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.3,
+    0.45,
+    1.12
+   ],
+   "label": "द्वारकाधीश मंदिर",
+   "sub": "द्वारका, गुजरात",
+   "chips": [
+    {
+     "t": "5 मंज़िल",
+     "at": 73
+    },
+    {
+     "t": "72 खंभे",
+     "at": 108,
+     "bg": "rgba(0,0,0,.65)",
+     "color": "#fff"
+    }
+   ],
+   "from": 112,
+   "dur": 162
+  },
+  {
+   "src": "dw2.jpg",
+   "a": [
+    0.45,
+    0.4,
+    1.0
+   ],
+   "b": [
+    0.45,
+    0.2,
+    1.2
+   ],
+   "chips": [
+    {
+     "t": "52 गज का झंडा",
+     "at": 57,
+     "size": 76
+    }
+   ],
+   "from": 274,
+   "dur": 99
+  },
+  {
+   "src": "dw7.jpg",
+   "a": [
+    0.48,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.48,
+    0.45,
+    1.1
+   ],
+   "label": "द्वारका",
+   "sub": "गोमती नदी के किनारे",
+   "from": 373,
+   "dur": 92
+  },
+  {
+   "src": "dw1.jpg",
+   "a": [
+    0.17,
+    0.3,
+    1.12
+   ],
+   "b": [
+    0.17,
+    0.3,
+    1.0
+   ],
+   "dark": 0.45,
+   "cta": [
+    "उस दोस्त को भेजो",
+    "जो कृष्ण जी का भक्त है",
+    34
+   ],
+   "from": 465,
+   "dur": 109
+  }
+ ]
+}

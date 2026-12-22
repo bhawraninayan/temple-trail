@@ -141,5 +141,18 @@
   "posted_ist": "2026-12-16 19:38",
   "evening_story_media_id": "18132929801484538",
   "evening_story_file": "stories/2026-12-16-teaser-khajuraho.jpg"
+ },
+ {
+  "day": "2026-12-22",
+  "slot": "19:11",
+  "temple": "Padmanabhaswamy Temple, Thiruvananthapuram",
+  "hook_type": "mystery question: 6वाँ तहखाना आज भी बंद क्यों? / 18 ft",
+  "style": "short v5",
+  "voice": "ElevenLabs Ayush M",
+  "file": "reels/013-padmanabhaswamy.mp4",
+  "media_id": "17874032661658416",
+  "status": "posted",
+  "posted_ist": "2026-12-22 21:01",
+  "note": "posted as normal reel: Trial Reel refused (account has too few followers for trial reels)"
  }
 ]

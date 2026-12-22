@@ -117,3 +117,8 @@ No follow/unfollow bots, no bought or bot views, no logging in with the password
 - Reuse one composition (src/Short.tsx, JSON per reel) instead of a new .tsx per reel.
 - Wikimedia: batch the commons API licence query (many titles in one request); download from thumb.wikimedia.org (1920px) with 30 s gaps. upload.wikimedia.org thumbs return 429.
 - Never: follow/like bots, view boosters, password/session-login tools. They risk a ban.
+
+## Lessons (22 Dec 2026, weekly stats, 11 reels, last 14 days)
+- 22 Dec, views: Kailasa mystery question 1,284; then Konark countdown 251, Brihadeeswarar myth-buster 176; the other eight sit at 109-135.
+- 22 Dec, avg watch: Brihadeeswarar myth 12.4 s, Kailasa 11.7 s, Ranakpur 11.5 s, Ramappa 10.4 s; lowest Golden Temple 6.5 s, Kedarnath 7.0 s. Lowest 3 s skip: Virupaksha 32%, Kailasa 34%.
+- 22 Dec, shares: 0 on all 11, comments 0; saves only Kailasa 3, Golden Temple 1. Next batch: mystery question or myth-buster openers. No reels made this run: 262 voice credits left, reset 13 Jan 2027.

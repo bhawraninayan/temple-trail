@@ -1,0 +1,274 @@
+{
+ "id": "019-shore-temple",
+ "audio": "019-shore-temple.wav",
+ "dur": 607,
+ "caps": [
+  {
+   "text": "सुनामी आई",
+   "startMs": 0,
+   "endMs": 733,
+   "timestampMs": 0,
+   "confidence": 1
+  },
+  {
+   "text": " और एक छिपा हुआ",
+   "startMs": 733,
+   "endMs": 2177,
+   "timestampMs": 733,
+   "confidence": 1
+  },
+  {
+   "text": " मंदिर बाहर आ गया?",
+   "startMs": 2177,
+   "endMs": 3359,
+   "timestampMs": 2177,
+   "confidence": 1
+  },
+  {
+   "text": " साल दो हज़ार",
+   "startMs": 3548,
+   "endMs": 4562,
+   "timestampMs": 3548,
+   "confidence": 1
+  },
+  {
+   "text": " चार",
+   "startMs": 4562,
+   "endMs": 4870,
+   "timestampMs": 4562,
+   "confidence": 1
+  },
+  {
+   "text": " महाबलीपुरम",
+   "startMs": 4870,
+   "endMs": 5791,
+   "timestampMs": 4870,
+   "confidence": 1
+  },
+  {
+   "text": " लहरों के बाद",
+   "startMs": 5791,
+   "endMs": 6644,
+   "timestampMs": 5791,
+   "confidence": 1
+  },
+  {
+   "text": " दिखा",
+   "startMs": 6644,
+   "endMs": 6991,
+   "timestampMs": 6644,
+   "confidence": 1
+  },
+  {
+   "text": " ग्रेनाइट का",
+   "startMs": 6991,
+   "endMs": 7861,
+   "timestampMs": 6991,
+   "confidence": 1
+  },
+  {
+   "text": " एक पुराना",
+   "startMs": 7861,
+   "endMs": 8557,
+   "timestampMs": 7861,
+   "confidence": 1
+  },
+  {
+   "text": " टूटा हुआ मंदिर!",
+   "startMs": 8557,
+   "endMs": 9762,
+   "timestampMs": 8557,
+   "confidence": 1
+  },
+  {
+   "text": " कहते हैं यहाँ",
+   "startMs": 9892,
+   "endMs": 10744,
+   "timestampMs": 9892,
+   "confidence": 1
+  },
+  {
+   "text": " सात मंदिर थे",
+   "startMs": 10744,
+   "endMs": 11738,
+   "timestampMs": 10744,
+   "confidence": 1
+  },
+  {
+   "text": " छह समुद्र में",
+   "startMs": 11738,
+   "endMs": 12605,
+   "timestampMs": 11738,
+   "confidence": 1
+  },
+  {
+   "text": " डूब गए",
+   "startMs": 12605,
+   "endMs": 13057,
+   "timestampMs": 12605,
+   "confidence": 1
+  },
+  {
+   "text": " और किनारे पर",
+   "startMs": 13057,
+   "endMs": 14066,
+   "timestampMs": 13057,
+   "confidence": 1
+  },
+  {
+   "text": " बचा",
+   "startMs": 14066,
+   "endMs": 14379,
+   "timestampMs": 14066,
+   "confidence": 1
+  },
+  {
+   "text": " बस ये एक",
+   "startMs": 14518,
+   "endMs": 15390,
+   "timestampMs": 14518,
+   "confidence": 1
+  },
+  {
+   "text": " ये उस दोस्त",
+   "startMs": 15510,
+   "endMs": 16397,
+   "timestampMs": 15510,
+   "confidence": 1
+  },
+  {
+   "text": " को भेजो जो",
+   "startMs": 16397,
+   "endMs": 17423,
+   "timestampMs": 16397,
+   "confidence": 1
+  },
+  {
+   "text": " महाबलीपुरम में",
+   "startMs": 17423,
+   "endMs": 18362,
+   "timestampMs": 17423,
+   "confidence": 1
+  },
+  {
+   "text": " सिर्फ़ बीच देखकर आया!",
+   "startMs": 18362,
+   "endMs": 19704,
+   "timestampMs": 18362,
+   "confidence": 1
+  }
+ ],
+ "scenes": [
+  {
+   "src": "sh1.jpg",
+   "a": [
+    0.35,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.35,
+    0.4,
+    1.15
+   ],
+   "hook": [
+    "2004 की सुनामी...",
+    "और निकला एक मंदिर?"
+   ],
+   "note": "महाबलीपुरम के पास का समुद्र",
+   "from": 0,
+   "dur": 105
+  },
+  {
+   "src": "sh2.jpg",
+   "a": [
+    0.45,
+    0.6,
+    1.0
+   ],
+   "b": [
+    0.42,
+    0.55,
+    1.15
+   ],
+   "label": "महाबलीपुरम",
+   "sub": "तमिलनाडु • 2004",
+   "chips": [
+    {
+     "t": "ग्रेनाइट का टूटा मंदिर दिखा",
+     "at": 105,
+     "size": 56
+    }
+   ],
+   "note": "फोटो शोर मंदिर की है, निकले हुए अवशेषों की नहीं",
+   "from": 105,
+   "dur": 190
+  },
+  {
+   "src": "sh1.jpg",
+   "a": [
+    0.3,
+    0.4,
+    1.15
+   ],
+   "b": [
+    0.45,
+    0.4,
+    1.0
+   ],
+   "chips": [
+    {
+     "t": "कहते हैं: 7 मंदिर थे",
+     "at": 27
+    },
+    {
+     "t": "6 समुद्र में डूबे",
+     "at": 57,
+     "bg": "rgba(0,0,0,.65)",
+     "color": "#fff"
+    }
+   ],
+   "note": "महाबलीपुरम के पास का समुद्र",
+   "from": 295,
+   "dur": 108
+  },
+  {
+   "src": "sh4.jpg",
+   "a": [
+    0.72,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.72,
+    0.45,
+    1.12
+   ],
+   "label": "बचा बस ये एक",
+   "sub": "शोर मंदिर",
+   "from": 403,
+   "dur": 61
+  },
+  {
+   "src": "sh3.jpg",
+   "a": [
+    0.52,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.52,
+    0.45,
+    1.12
+   ],
+   "dark": 0.45,
+   "cta": [
+    "उस दोस्त को भेजो",
+    "जो सिर्फ़ बीच देखकर आया",
+    59
+   ],
+   "from": 464,
+   "dur": 143
+  }
+ ]
+}

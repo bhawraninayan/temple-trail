@@ -1,0 +1,245 @@
+{
+ "id": "018-tungnath",
+ "audio": "018-tungnath.wav",
+ "dur": 491,
+ "caps": [
+  {
+   "text": "पहाड़ों के ऊपर",
+   "startMs": 0,
+   "endMs": 729,
+   "timestampMs": 0,
+   "confidence": 1
+  },
+  {
+   "text": " एक मंदिर",
+   "startMs": 729,
+   "endMs": 1251,
+   "timestampMs": 729,
+   "confidence": 1
+  },
+  {
+   "text": " जो झुकता जा",
+   "startMs": 1251,
+   "endMs": 2173,
+   "timestampMs": 1251,
+   "confidence": 1
+  },
+  {
+   "text": " रहा है?",
+   "startMs": 2173,
+   "endMs": 2641,
+   "timestampMs": 2173,
+   "confidence": 1
+  },
+  {
+   "text": " ये है उत्तराखंड",
+   "startMs": 2770,
+   "endMs": 3849,
+   "timestampMs": 2770,
+   "confidence": 1
+  },
+  {
+   "text": " का तुंगनाथ",
+   "startMs": 3849,
+   "endMs": 4614,
+   "timestampMs": 3849,
+   "confidence": 1
+  },
+  {
+   "text": " दुनिया के सबसे",
+   "startMs": 4614,
+   "endMs": 5501,
+   "timestampMs": 4614,
+   "confidence": 1
+  },
+  {
+   "text": " ऊँचे शिव मंदिरों",
+   "startMs": 5501,
+   "endMs": 6370,
+   "timestampMs": 5501,
+   "confidence": 1
+  },
+  {
+   "text": " में से एक",
+   "startMs": 6370,
+   "endMs": 7040,
+   "timestampMs": 6370,
+   "confidence": 1
+  },
+  {
+   "text": " और दो हज़ार",
+   "startMs": 7159,
+   "endMs": 7662,
+   "timestampMs": 7159,
+   "confidence": 1
+  },
+  {
+   "text": " तेईस में",
+   "startMs": 7662,
+   "endMs": 8428,
+   "timestampMs": 7662,
+   "confidence": 1
+  },
+  {
+   "text": " पुरातत्व विभाग",
+   "startMs": 8428,
+   "endMs": 9332,
+   "timestampMs": 8428,
+   "confidence": 1
+  },
+  {
+   "text": " ने पाया",
+   "startMs": 9332,
+   "endMs": 9732,
+   "timestampMs": 9332,
+   "confidence": 1
+  },
+  {
+   "text": " ये मंदिर पाँच",
+   "startMs": 9732,
+   "endMs": 10602,
+   "timestampMs": 9732,
+   "confidence": 1
+  },
+  {
+   "text": " से छह डिग्री",
+   "startMs": 10602,
+   "endMs": 11360,
+   "timestampMs": 10602,
+   "confidence": 1
+  },
+  {
+   "text": " झुक चुका है!",
+   "startMs": 11360,
+   "endMs": 12030,
+   "timestampMs": 11360,
+   "confidence": 1
+  },
+  {
+   "text": " ये उस दोस्त",
+   "startMs": 12150,
+   "endMs": 13037,
+   "timestampMs": 12150,
+   "confidence": 1
+  },
+  {
+   "text": " को भेजो जिसके",
+   "startMs": 13037,
+   "endMs": 14203,
+   "timestampMs": 13037,
+   "confidence": 1
+  },
+  {
+   "text": " साथ यहाँ का",
+   "startMs": 14203,
+   "endMs": 15107,
+   "timestampMs": 14203,
+   "confidence": 1
+  },
+  {
+   "text": " ट्रेक करना है!",
+   "startMs": 15107,
+   "endMs": 15768,
+   "timestampMs": 15107,
+   "confidence": 1
+  }
+ ],
+ "scenes": [
+  {
+   "src": "tg1.jpg",
+   "a": [
+    0.42,
+    0.45,
+    1.0
+   ],
+   "b": [
+    0.42,
+    0.42,
+    1.15
+   ],
+   "hook": [
+    "पहाड़ों पर मंदिर...",
+    "6° तक झुका हुआ?"
+   ],
+   "note": "असली फोटो: तुंगनाथ, सर्दियों में",
+   "from": 0,
+   "dur": 82
+  },
+  {
+   "src": "tg2.jpg",
+   "a": [
+    0.55,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.55,
+    0.35,
+    1.12
+   ],
+   "label": "तुंगनाथ",
+   "sub": "उत्तराखंड • 3,680 मीटर",
+   "chips": [
+    {
+     "t": "सबसे ऊँचे शिव मंदिरों में एक",
+     "at": 73,
+     "size": 56
+    }
+   ],
+   "from": 82,
+   "dur": 131
+  },
+  {
+   "src": "tg4.jpg",
+   "a": [
+    0.42,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.42,
+    0.5,
+    1.0
+   ],
+   "tilt": 5.5,
+   "at": 99,
+   "chips": [
+    {
+     "t": "ASI • 2023",
+     "at": 40,
+     "bg": "rgba(0,0,0,.65)",
+     "color": "#fff"
+    },
+    {
+     "t": "5–6° झुका",
+     "at": 99,
+     "size": 84
+    }
+   ],
+   "note": "झुकाव दिखाने के लिए फोटो घुमाई गई है",
+   "from": 213,
+   "dur": 150
+  },
+  {
+   "src": "tg3.jpg",
+   "a": [
+    0.4,
+    0.5,
+    1.1
+   ],
+   "b": [
+    0.4,
+    0.5,
+    1.0
+   ],
+   "dark": 0.45,
+   "cta": [
+    "उस दोस्त को भेजो",
+    "जिसके साथ यहाँ ट्रेक करना है",
+    47
+   ],
+   "from": 363,
+   "dur": 128
+  }
+ ]
+}

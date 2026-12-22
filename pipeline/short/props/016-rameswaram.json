@@ -1,0 +1,246 @@
+{
+ "id": "016-rameswaram",
+ "audio": "016-rameswaram.wav",
+ "dur": 535,
+ "caps": [
+  {
+   "text": "एक ही मंदिर",
+   "startMs": 0,
+   "endMs": 718,
+   "timestampMs": 0,
+   "confidence": 1
+  },
+  {
+   "text": " के गलियारे",
+   "startMs": 718,
+   "endMs": 1344,
+   "timestampMs": 718,
+   "confidence": 1
+  },
+  {
+   "text": " में",
+   "startMs": 1344,
+   "endMs": 1622,
+   "timestampMs": 1344,
+   "confidence": 1
+  },
+  {
+   "text": " बारह सौ खंभे?",
+   "startMs": 1622,
+   "endMs": 2457,
+   "timestampMs": 1622,
+   "confidence": 1
+  },
+  {
+   "text": " ये कहाँ है?",
+   "startMs": 2457,
+   "endMs": 3239,
+   "timestampMs": 2457,
+   "confidence": 1
+  },
+  {
+   "text": " रामेश्वरम में!",
+   "startMs": 3452,
+   "endMs": 4408,
+   "timestampMs": 3452,
+   "confidence": 1
+  },
+  {
+   "text": " भारत के हिंदू",
+   "startMs": 4408,
+   "endMs": 5469,
+   "timestampMs": 4408,
+   "confidence": 1
+  },
+  {
+   "text": " मंदिरों का सबसे",
+   "startMs": 5469,
+   "endMs": 6669,
+   "timestampMs": 5469,
+   "confidence": 1
+  },
+  {
+   "text": " लंबा गलियारा",
+   "startMs": 6669,
+   "endMs": 7520,
+   "timestampMs": 6669,
+   "confidence": 1
+  },
+  {
+   "text": " और कथा है",
+   "startMs": 7640,
+   "endMs": 8422,
+   "timestampMs": 7640,
+   "confidence": 1
+  },
+  {
+   "text": " यहाँ दो शिवलिंग",
+   "startMs": 8422,
+   "endMs": 9622,
+   "timestampMs": 8422,
+   "confidence": 1
+  },
+  {
+   "text": " हैं",
+   "startMs": 9622,
+   "endMs": 9814,
+   "timestampMs": 9622,
+   "confidence": 1
+  },
+  {
+   "text": " एक राम जी ने",
+   "startMs": 9814,
+   "endMs": 10666,
+   "timestampMs": 9814,
+   "confidence": 1
+  },
+  {
+   "text": " रेत से बनाया",
+   "startMs": 10666,
+   "endMs": 11431,
+   "timestampMs": 10666,
+   "confidence": 1
+  },
+  {
+   "text": " दूसरा हनुमान",
+   "startMs": 11431,
+   "endMs": 12318,
+   "timestampMs": 11431,
+   "confidence": 1
+  },
+  {
+   "text": " जी कैलाश से लाए",
+   "startMs": 12318,
+   "endMs": 13291,
+   "timestampMs": 12318,
+   "confidence": 1
+  },
+  {
+   "text": " ये उस दोस्त",
+   "startMs": 13422,
+   "endMs": 14379,
+   "timestampMs": 13422,
+   "confidence": 1
+  },
+  {
+   "text": " को भेजो जिसके",
+   "startMs": 14379,
+   "endMs": 15683,
+   "timestampMs": 14379,
+   "confidence": 1
+  },
+  {
+   "text": " साथ इस गलियारे",
+   "startMs": 15683,
+   "endMs": 16639,
+   "timestampMs": 15683,
+   "confidence": 1
+  },
+  {
+   "text": " में चलना है!",
+   "startMs": 16639,
+   "endMs": 17248,
+   "timestampMs": 16639,
+   "confidence": 1
+  }
+ ],
+ "scenes": [
+  {
+   "src": "rm1.jpg",
+   "a": [
+    0.5,
+    0.75,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.55,
+    1.2
+   ],
+   "hook": [
+    "एक ही गलियारा...",
+    "1200 खंभे?"
+   ],
+   "note": "असली फोटो: गलियारा, रामनाथस्वामी मंदिर",
+   "from": 0,
+   "dur": 102
+  },
+  {
+   "src": "rm2.jpg",
+   "a": [
+    0.5,
+    0.8,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.75,
+    1.15
+   ],
+   "label": "रामेश्वरम",
+   "sub": "रामनाथस्वामी मंदिर, तमिलनाडु",
+   "chips": [
+    {
+     "t": "सबसे लंबा गलियारा",
+     "at": 80
+    }
+   ],
+   "from": 102,
+   "dur": 126
+  },
+  {
+   "src": "rm4.jpg",
+   "a": [
+    0.45,
+    0.6,
+    1.0
+   ],
+   "b": [
+    0.45,
+    0.4,
+    1.1
+   ],
+   "chips": [
+    {
+     "t": "कथा: 2 शिवलिंग",
+     "at": 42
+    },
+    {
+     "t": "1. राम जी: रेत से",
+     "at": 66,
+     "bg": "rgba(0,0,0,.65)",
+     "color": "#fff"
+    },
+    {
+     "t": "2. हनुमान जी: कैलाश से",
+     "at": 115,
+     "bg": "rgba(0,0,0,.65)",
+     "color": "#fff"
+    }
+   ],
+   "from": 228,
+   "dur": 173
+  },
+  {
+   "src": "rm3.jpg",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.55,
+    1.15
+   ],
+   "dark": 0.45,
+   "cta": [
+    "उस दोस्त को भेजो",
+    "जिसके साथ यहाँ चलना है",
+    84
+   ],
+   "from": 401,
+   "dur": 134
+  }
+ ]
+}

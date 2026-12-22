@@ -1,0 +1,214 @@
+{
+ "id": "013-padmanabhaswamy",
+ "audio": "013-padmanabhaswamy.wav",
+ "dur": 502,
+ "caps": [
+  {
+   "text": "इस मंदिर का",
+   "startMs": 69,
+   "endMs": 765,
+   "timestampMs": 69,
+   "confidence": 1
+  },
+  {
+   "text": " छठा तहखाना",
+   "startMs": 834,
+   "endMs": 1973,
+   "timestampMs": 834,
+   "confidence": 1
+  },
+  {
+   "text": " आज भी बंद क्यों है?",
+   "startMs": 2130,
+   "endMs": 3208,
+   "timestampMs": 2130,
+   "confidence": 1
+  },
+  {
+   "text": " बाकी खुले",
+   "startMs": 4086,
+   "endMs": 4782,
+   "timestampMs": 4086,
+   "confidence": 1
+  },
+  {
+   "text": " तो निकला सोना",
+   "startMs": 4921,
+   "endMs": 5640,
+   "timestampMs": 4921,
+   "confidence": 1
+  },
+  {
+   "text": " ही सोना!",
+   "startMs": 5663,
+   "endMs": 6243,
+   "timestampMs": 5663,
+   "confidence": 1
+  },
+  {
+   "text": " अठारह फ़ुट लंबी",
+   "startMs": 6452,
+   "endMs": 7426,
+   "timestampMs": 6452,
+   "confidence": 1
+  },
+  {
+   "text": " सोने की चेन!",
+   "startMs": 7460,
+   "endMs": 8382,
+   "timestampMs": 7460,
+   "confidence": 1
+  },
+  {
+   "text": " पर छठे पर बना",
+   "startMs": 8593,
+   "endMs": 9591,
+   "timestampMs": 8593,
+   "confidence": 1
+  },
+  {
+   "text": " है",
+   "startMs": 9660,
+   "endMs": 10252,
+   "timestampMs": 9660,
+   "confidence": 1
+  },
+  {
+   "text": " एक साँप",
+   "startMs": 10286,
+   "endMs": 11269,
+   "timestampMs": 10286,
+   "confidence": 1
+  },
+  {
+   "text": " मान्यता है",
+   "startMs": 11339,
+   "endMs": 12139,
+   "timestampMs": 11339,
+   "confidence": 1
+  },
+  {
+   "text": " इसे खोलना अशुभ है",
+   "startMs": 12173,
+   "endMs": 13626,
+   "timestampMs": 12173,
+   "confidence": 1
+  },
+  {
+   "text": " ये उस दोस्त",
+   "startMs": 13719,
+   "endMs": 14286,
+   "timestampMs": 13719,
+   "confidence": 1
+  },
+  {
+   "text": " को भेजो जो",
+   "startMs": 14321,
+   "endMs": 14843,
+   "timestampMs": 14321,
+   "confidence": 1
+  },
+  {
+   "text": " पूछेगा",
+   "startMs": 14878,
+   "endMs": 15504,
+   "timestampMs": 14878,
+   "confidence": 1
+  },
+  {
+   "text": " अंदर है क्या?",
+   "startMs": 15539,
+   "endMs": 16443,
+   "timestampMs": 15539,
+   "confidence": 1
+  }
+ ],
+ "scenes": [
+  {
+   "src": "pd1.jpg",
+   "a": [
+    0.52,
+    0.6,
+    1.02
+   ],
+   "b": [
+    0.52,
+    0.5,
+    1.16
+   ],
+   "hook": [
+    "6वाँ तहखाना...",
+    "आज भी बंद क्यों?"
+   ],
+   "note": "पद्मनाभस्वामी मंदिर, तिरुवनंतपुरम",
+   "from": 0,
+   "dur": 121
+  },
+  {
+   "src": "pd2.jpg",
+   "a": [
+    0.76,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.8,
+    0.45,
+    1.12
+   ],
+   "label": "पद्मनाभस्वामी मंदिर",
+   "sub": "केरल",
+   "dark": 0.5,
+   "chips": [
+    {
+     "t": "लंबी सोने की चेन",
+     "at": 92
+    }
+   ],
+   "count": {
+    "v": 18,
+    "suffix": " ft",
+    "label": "",
+    "at": 73
+   },
+   "from": 121,
+   "dur": 135
+  },
+  {
+   "kind": "door",
+   "label": "6वाँ: Vault B",
+   "chips": [
+    {
+     "t": "मान्यता: खोलना अशुभ",
+     "at": 84,
+     "bg": "#d83a2e",
+     "color": "#fff"
+    }
+   ],
+   "note": "चित्रण (Illustration) • असली दरवाज़े की फोटो नहीं",
+   "from": 256,
+   "dur": 154
+  },
+  {
+   "src": "pd3.jpg",
+   "a": [
+    0.38,
+    0.4,
+    1.0
+   ],
+   "b": [
+    0.38,
+    0.4,
+    1.12
+   ],
+   "dark": 0.45,
+   "cta": [
+    "उस दोस्त को भेजो",
+    "जो पूछेगा: अंदर है क्या?",
+    56
+   ],
+   "from": 410,
+   "dur": 92
+  }
+ ]
+}

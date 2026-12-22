@@ -121,4 +121,10 @@ No follow/unfollow bots, no bought or bot views, no logging in with the password
 ## Lessons (22 Dec 2026, weekly stats, 11 reels, last 14 days)
 - 22 Dec, views: Kailasa mystery question 1,284; then Konark countdown 251, Brihadeeswarar myth-buster 176; the other eight sit at 109-135.
 - 22 Dec, avg watch: Brihadeeswarar myth 12.4 s, Kailasa 11.7 s, Ranakpur 11.5 s, Ramappa 10.4 s; lowest Golden Temple 6.5 s, Kedarnath 7.0 s. Lowest 3 s skip: Virupaksha 32%, Kailasa 34%.
-- 22 Dec, shares: 0 on all 11, comments 0; saves only Kailasa 3, Golden Temple 1. Next batch: mystery question or myth-buster openers. No reels made this run: 262 voice credits left, reset 13 Jan 2027.
+- 22 Dec, shares: 0 on all 11, comments 0; saves only Kailasa 3, Golden Temple 1. Next batch: mystery question or myth-buster openers.
+
+## Free voice + short-reel pipeline (22 Dec 2026, Nayan: "use free voice whatever you have")
+- When ElevenLabs credits are out (next reset 13 Jan 2027), use Chatterbox Multilingual (MIT, Hindi, CPU, ~8x slower than real time), not raw Kokoro. Setup: Python 3.11 venv; torch 2.6 cpu; chatterbox-tts, faster-whisper, kokoro, "setuptools<80". Reference voices are Kokoro's synthetic Hindi voices (first lines of gen.py), never a real person.
+- pipeline/short: scripts.json (lines + emotion 0.5-0.8) -> gen1.py (2 takes per line) -> asr.py (separate process, or it runs out of memory; pick the clearest take) -> build.py (audio, captions, scene JSON) -> remotion/stills.mjs stills|render (src/Short.tsx) -> loudnorm.
+- LumenCount: Latin suffix only (Hindi matras break).
+- Commons: find file names with WebSearch (commons.wikimedia.org only), then one titles query, retrying on 429; the search API is mostly blocked.

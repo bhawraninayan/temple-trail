@@ -1,0 +1,242 @@
+{
+ "id": "014-tirupati",
+ "audio": "014-tirupati.wav",
+ "dur": 490,
+ "caps": [
+  {
+   "text": "सिर्फ़ सत्ताईस",
+   "startMs": 0,
+   "endMs": 593,
+   "timestampMs": 0,
+   "confidence": 1
+  },
+  {
+   "text": " दिन में",
+   "startMs": 593,
+   "endMs": 1204,
+   "timestampMs": 593,
+   "confidence": 1
+  },
+  {
+   "text": " बारह लाख लोगों",
+   "startMs": 1204,
+   "endMs": 2103,
+   "timestampMs": 1204,
+   "confidence": 1
+  },
+  {
+   "text": " ने अपने बाल",
+   "startMs": 2103,
+   "endMs": 2660,
+   "timestampMs": 2103,
+   "confidence": 1
+  },
+  {
+   "text": " दे दिए!",
+   "startMs": 2660,
+   "endMs": 3109,
+   "timestampMs": 2660,
+   "confidence": 1
+  },
+  {
+   "text": " पर क्यों?",
+   "startMs": 3109,
+   "endMs": 3541,
+   "timestampMs": 3109,
+   "confidence": 1
+  },
+  {
+   "text": " ये है तिरुपति",
+   "startMs": 3773,
+   "endMs": 4914,
+   "timestampMs": 3773,
+   "confidence": 1
+  },
+  {
+   "text": " बालाजी",
+   "startMs": 4914,
+   "endMs": 5552,
+   "timestampMs": 4914,
+   "confidence": 1
+  },
+  {
+   "text": " यहाँ बाल चढ़ाना",
+   "startMs": 5552,
+   "endMs": 6433,
+   "timestampMs": 5552,
+   "confidence": 1
+  },
+  {
+   "text": " मतलब",
+   "startMs": 6433,
+   "endMs": 6774,
+   "timestampMs": 6433,
+   "confidence": 1
+  },
+  {
+   "text": " अपना अहंकार",
+   "startMs": 6774,
+   "endMs": 7781,
+   "timestampMs": 6774,
+   "confidence": 1
+  },
+  {
+   "text": " भगवान को सौंप देना",
+   "startMs": 7781,
+   "endMs": 8865,
+   "timestampMs": 7781,
+   "confidence": 1
+  },
+  {
+   "text": " इसीलिए यहाँ",
+   "startMs": 9063,
+   "endMs": 9806,
+   "timestampMs": 9063,
+   "confidence": 1
+  },
+  {
+   "text": " ग्यारह सौ से",
+   "startMs": 9806,
+   "endMs": 10705,
+   "timestampMs": 9806,
+   "confidence": 1
+  },
+  {
+   "text": " ज़्यादा नाई",
+   "startMs": 10705,
+   "endMs": 11262,
+   "timestampMs": 10705,
+   "confidence": 1
+  },
+  {
+   "text": " सेवा करते हैं!",
+   "startMs": 11262,
+   "endMs": 12119,
+   "timestampMs": 11262,
+   "confidence": 1
+  },
+  {
+   "text": " ये उस दोस्त",
+   "startMs": 12244,
+   "endMs": 13143,
+   "timestampMs": 12244,
+   "confidence": 1
+  },
+  {
+   "text": " को भेजो जो",
+   "startMs": 13143,
+   "endMs": 14114,
+   "timestampMs": 13143,
+   "confidence": 1
+  },
+  {
+   "text": " तिरुपति में",
+   "startMs": 14114,
+   "endMs": 14761,
+   "timestampMs": 14114,
+   "confidence": 1
+  },
+  {
+   "text": " बाल देकर आया है!",
+   "startMs": 14761,
+   "endMs": 15802,
+   "timestampMs": 14761,
+   "confidence": 1
+  }
+ ],
+ "scenes": [
+  {
+   "src": "tr1.jpg",
+   "a": [
+    0.47,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.47,
+    0.4,
+    1.12
+   ],
+   "hook": [
+    "27 दिन में...",
+    "12 लाख लोगों के बाल?"
+   ],
+   "note": "तिरुमला मंदिर • आँकड़े: 1 से 27 मई 2026",
+   "from": 0,
+   "dur": 112
+  },
+  {
+   "src": "tr3.jpg",
+   "a": [
+    0.6,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.6,
+    0.35,
+    1.12
+   ],
+   "label": "तिरुपति बालाजी",
+   "sub": "तिरुमला, आंध्र प्रदेश",
+   "chips": [
+    {
+     "t": "बाल चढ़ाना = अहंकार सौंपना",
+     "at": 91,
+     "size": 58
+    }
+   ],
+   "from": 112,
+   "dur": 158
+  },
+  {
+   "src": "tr2.jpg",
+   "a": [
+    0.45,
+    0.9,
+    1.05
+   ],
+   "b": [
+    0.45,
+    0.9,
+    1.2
+   ],
+   "dark": 0.5,
+   "chips": [
+    {
+     "t": "नाई सेवा में लगे हैं",
+     "at": 61
+    }
+   ],
+   "count": {
+    "v": 1100,
+    "suffix": "+",
+    "label": "",
+    "at": 24
+   },
+   "from": 270,
+   "dur": 96
+  },
+  {
+   "src": "tr1.jpg",
+   "a": [
+    0.47,
+    0.4,
+    1.15
+   ],
+   "b": [
+    0.47,
+    0.5,
+    1.0
+   ],
+   "dark": 0.45,
+   "cta": [
+    "उस दोस्त को भेजो",
+    "जो तिरुपति में बाल देकर आया",
+    84
+   ],
+   "from": 366,
+   "dur": 124
+  }
+ ]
+}

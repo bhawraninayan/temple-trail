@@ -1,0 +1,269 @@
+{
+ "id": "015-karni-mata",
+ "audio": "015-karni-mata.wav",
+ "dur": 595,
+ "caps": [
+  {
+   "text": "बीस हज़ार",
+   "startMs": 0,
+   "endMs": 681,
+   "timestampMs": 0,
+   "confidence": 1
+  },
+  {
+   "text": " चूहे",
+   "startMs": 681,
+   "endMs": 1060,
+   "timestampMs": 681,
+   "confidence": 1
+  },
+  {
+   "text": " और लोग इनका",
+   "startMs": 1060,
+   "endMs": 2121,
+   "timestampMs": 1060,
+   "confidence": 1
+  },
+  {
+   "text": " जूठा प्रसाद",
+   "startMs": 2121,
+   "endMs": 2852,
+   "timestampMs": 2121,
+   "confidence": 1
+  },
+  {
+   "text": " खाते हैं?",
+   "startMs": 2852,
+   "endMs": 3338,
+   "timestampMs": 2852,
+   "confidence": 1
+  },
+  {
+   "text": " ये है राजस्थान",
+   "startMs": 3502,
+   "endMs": 4754,
+   "timestampMs": 3502,
+   "confidence": 1
+  },
+  {
+   "text": " का करणी माता",
+   "startMs": 4754,
+   "endMs": 5832,
+   "timestampMs": 4754,
+   "confidence": 1
+  },
+  {
+   "text": " मंदिर",
+   "startMs": 5832,
+   "endMs": 6303,
+   "timestampMs": 5832,
+   "confidence": 1
+  },
+  {
+   "text": " मान्यता है",
+   "startMs": 6303,
+   "endMs": 6998,
+   "timestampMs": 6303,
+   "confidence": 1
+  },
+  {
+   "text": " ये चूहे माता",
+   "startMs": 6998,
+   "endMs": 8198,
+   "timestampMs": 6998,
+   "confidence": 1
+  },
+  {
+   "text": " के वंशज हैं",
+   "startMs": 8198,
+   "endMs": 8963,
+   "timestampMs": 8198,
+   "confidence": 1
+  },
+  {
+   "text": " जो फिर से जन्मे हैं",
+   "startMs": 8963,
+   "endMs": 10428,
+   "timestampMs": 8963,
+   "confidence": 1
+  },
+  {
+   "text": " और अगर ग़लती",
+   "startMs": 10564,
+   "endMs": 11503,
+   "timestampMs": 10564,
+   "confidence": 1
+  },
+  {
+   "text": " से एक भी मर",
+   "startMs": 11503,
+   "endMs": 12303,
+   "timestampMs": 11503,
+   "confidence": 1
+  },
+  {
+   "text": " गया",
+   "startMs": 12303,
+   "endMs": 12581,
+   "timestampMs": 12303,
+   "confidence": 1
+  },
+  {
+   "text": " तो बदले में",
+   "startMs": 12668,
+   "endMs": 13468,
+   "timestampMs": 12668,
+   "confidence": 1
+  },
+  {
+   "text": " सोने या चाँदी",
+   "startMs": 13468,
+   "endMs": 14616,
+   "timestampMs": 13468,
+   "confidence": 1
+  },
+  {
+   "text": " का चूहा देना",
+   "startMs": 14616,
+   "endMs": 15346,
+   "timestampMs": 14616,
+   "confidence": 1
+  },
+  {
+   "text": " पड़ता है!",
+   "startMs": 15346,
+   "endMs": 15798,
+   "timestampMs": 15346,
+   "confidence": 1
+  },
+  {
+   "text": " ये उस दोस्त",
+   "startMs": 16020,
+   "endMs": 16785,
+   "timestampMs": 16020,
+   "confidence": 1
+  },
+  {
+   "text": " को भेजो जो एक",
+   "startMs": 16785,
+   "endMs": 17898,
+   "timestampMs": 16785,
+   "confidence": 1
+  },
+  {
+   "text": " चूहा देखकर भागता है!",
+   "startMs": 17898,
+   "endMs": 19220,
+   "timestampMs": 17898,
+   "confidence": 1
+  }
+ ],
+ "scenes": [
+  {
+   "src": "km1.jpg",
+   "a": [
+    0.45,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.45,
+    0.5,
+    1.12
+   ],
+   "hook": [
+    "20,000 चूहे...",
+    "और इनका जूठा प्रसाद?"
+   ],
+   "note": "असली फोटो: करणी माता मंदिर",
+   "from": 0,
+   "dur": 104
+  },
+  {
+   "src": "km2.jpg",
+   "a": [
+    0.4,
+    0.3,
+    1.0
+   ],
+   "b": [
+    0.35,
+    0.3,
+    1.12
+   ],
+   "label": "करणी माता मंदिर",
+   "sub": "देशनोक, राजस्थान",
+   "from": 104,
+   "dur": 84
+  },
+  {
+   "src": "km4.jpg",
+   "a": [
+    0.2,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.3,
+    0.5,
+    1.1
+   ],
+   "chips": [
+    {
+     "t": "मान्यता: माता के वंशज",
+     "at": 22
+    }
+   ],
+   "from": 188,
+   "dur": 127
+  },
+  {
+   "src": "km3.jpg",
+   "a": [
+    0.12,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.2,
+    0.5,
+    1.08
+   ],
+   "chips": [
+    {
+     "t": "एक भी मर गया?",
+     "at": 36,
+     "bg": "#d83a2e",
+     "color": "#fff"
+    },
+    {
+     "t": "सोने या चाँदी का चूहा दो",
+     "at": 89
+    }
+   ],
+   "from": 315,
+   "dur": 164
+  },
+  {
+   "src": "km4.jpg",
+   "a": [
+    0.55,
+    0.4,
+    1.1
+   ],
+   "b": [
+    0.7,
+    0.5,
+    1.0
+   ],
+   "dark": 0.45,
+   "cta": [
+    "उस दोस्त को भेजो",
+    "जो चूहा देखकर भागता है",
+    67
+   ],
+   "from": 479,
+   "dur": 116
+  }
+ ]
+}

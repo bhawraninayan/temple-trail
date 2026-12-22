@@ -1,0 +1,265 @@
+{
+ "id": "017-khajuraho",
+ "audio": "017-khajuraho.wav",
+ "dur": 536,
+ "caps": [
+  {
+   "text": "पचासी मंदिर",
+   "startMs": 0,
+   "endMs": 882,
+   "timestampMs": 0,
+   "confidence": 1
+  },
+  {
+   "text": " और दुनिया इन्हें",
+   "startMs": 882,
+   "endMs": 1925,
+   "timestampMs": 882,
+   "confidence": 1
+  },
+  {
+   "text": " भूल ही गई!",
+   "startMs": 1925,
+   "endMs": 2534,
+   "timestampMs": 1925,
+   "confidence": 1
+  },
+  {
+   "text": " कैसे?",
+   "startMs": 2534,
+   "endMs": 3125,
+   "timestampMs": 2534,
+   "confidence": 1
+  },
+  {
+   "text": " खजुराहो को चंदेल",
+   "startMs": 3620,
+   "endMs": 4682,
+   "timestampMs": 3620,
+   "confidence": 1
+  },
+  {
+   "text": " राजाओं ने",
+   "startMs": 4682,
+   "endMs": 5256,
+   "timestampMs": 4682,
+   "confidence": 1
+  },
+  {
+   "text": " करीब एक हज़ार",
+   "startMs": 5256,
+   "endMs": 6109,
+   "timestampMs": 5256,
+   "confidence": 1
+  },
+  {
+   "text": " साल पहले बनवाया",
+   "startMs": 6109,
+   "endMs": 7697,
+   "timestampMs": 6109,
+   "confidence": 1
+  },
+  {
+   "text": " फिर इन्हें जंगल",
+   "startMs": 7777,
+   "endMs": 8681,
+   "timestampMs": 7777,
+   "confidence": 1
+  },
+  {
+   "text": " ने ढक लिया",
+   "startMs": 8681,
+   "endMs": 9307,
+   "timestampMs": 8681,
+   "confidence": 1
+  },
+  {
+   "text": " जब तक गाँव वाले",
+   "startMs": 9394,
+   "endMs": 10333,
+   "timestampMs": 9394,
+   "confidence": 1
+  },
+  {
+   "text": " एक अंग्रेज़",
+   "startMs": 10333,
+   "endMs": 10820,
+   "timestampMs": 10333,
+   "confidence": 1
+  },
+  {
+   "text": " इंजीनियर को",
+   "startMs": 10820,
+   "endMs": 11464,
+   "timestampMs": 10820,
+   "confidence": 1
+  },
+  {
+   "text": " यहाँ नहीं लाए",
+   "startMs": 11464,
+   "endMs": 12246,
+   "timestampMs": 11464,
+   "confidence": 1
+  },
+  {
+   "text": " आज बचे हैं",
+   "startMs": 12373,
+   "endMs": 13121,
+   "timestampMs": 12373,
+   "confidence": 1
+  },
+  {
+   "text": " सिर्फ़ पच्चीस",
+   "startMs": 13121,
+   "endMs": 13886,
+   "timestampMs": 13121,
+   "confidence": 1
+  },
+  {
+   "text": " ये उस दोस्त",
+   "startMs": 13886,
+   "endMs": 14704,
+   "timestampMs": 13886,
+   "confidence": 1
+  },
+  {
+   "text": " को भेजो जिसे",
+   "startMs": 14704,
+   "endMs": 15643,
+   "timestampMs": 14704,
+   "confidence": 1
+  },
+  {
+   "text": " खजुराहो की ये",
+   "startMs": 15643,
+   "endMs": 16408,
+   "timestampMs": 15643,
+   "confidence": 1
+  },
+  {
+   "text": " कहानी नहीं पता!",
+   "startMs": 16408,
+   "endMs": 17243,
+   "timestampMs": 16408,
+   "confidence": 1
+  }
+ ],
+ "scenes": [
+  {
+   "src": "kj2.jpg",
+   "a": [
+    0.72,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.72,
+    0.45,
+    1.12
+   ],
+   "hook": [
+    "85 मंदिर...",
+    "और दुनिया भूल गई?"
+   ],
+   "note": "असली फोटो: कंदारिया महादेव मंदिर",
+   "from": 0,
+   "dur": 107
+  },
+  {
+   "src": "kj3.jpg",
+   "a": [
+    0.5,
+    0.7,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.4,
+    1.12
+   ],
+   "label": "खजुराहो",
+   "sub": "मध्य प्रदेश",
+   "chips": [
+    {
+     "t": "चंदेल राजा • ~1000 साल पहले",
+     "at": 21,
+     "size": 56
+    }
+   ],
+   "from": 107,
+   "dur": 125
+  },
+  {
+   "src": "kj4.jpg",
+   "a": [
+    0.05,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.35,
+    0.5,
+    1.08
+   ],
+   "chips": [
+    {
+     "t": "जंगल ने ढक लिया",
+     "at": 19,
+     "bg": "rgba(0,0,0,.65)",
+     "color": "#fff"
+    },
+    {
+     "t": "1830 का दशक: फिर मिले",
+     "at": 62
+    }
+   ],
+   "note": "पुरानी असली फोटो: विश्वनाथ मंदिर (Getty Museum)",
+   "from": 232,
+   "dur": 138
+  },
+  {
+   "src": "kj1.jpg",
+   "a": [
+    0.5,
+    0.4,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.35,
+    1.08
+   ],
+   "dark": 0.45,
+   "label": "आज बचे हैं सिर्फ़",
+   "count": {
+    "v": 25,
+    "label": "",
+    "at": 0,
+    "scale": 0.55
+   },
+   "from": 370,
+   "dur": 45
+  },
+  {
+   "src": "kj2.jpg",
+   "a": [
+    0.72,
+    0.45,
+    1.12
+   ],
+   "b": [
+    0.72,
+    0.5,
+    1.0
+   ],
+   "dark": 0.45,
+   "cta": [
+    "उस दोस्त को भेजो",
+    "जिसे ये कहानी नहीं पता",
+    77
+   ],
+   "from": 415,
+   "dur": 121
+  }
+ ]
+}

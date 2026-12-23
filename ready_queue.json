@@ -2,28 +2,6 @@
  "note": "Finished reels waiting to post. Daily runs post the first item here INSTEAD of making a new reel, after the checks in 'before_post'.",
  "queue": [
   {
-   "file": "reels/015-karni-mata.mp4",
-   "temple": "Karni Mata Temple, Deshnoke",
-   "hook_type": "shock question: 20,000 चूहे और इनका जूठा प्रसाद?",
-   "voice": "Chatterbox (free), female A",
-   "trial": true,
-   "caption": "20,000 चूहे... और लोग इनका जूठा प्रसाद खाते हैं? 🐀\n\nकरणी माता मंदिर, देशनोक (राजस्थान)। यहाँ करीब 20,000 चूहे रहते हैं, जिन्हें \"काबा\" कहते हैं। मान्यता है कि ये माता के वंशज हैं जो फिर से जन्मे हैं। इनका जूठा प्रसाद सम्मान माना जाता है, और ग़लती से कोई चूहा मर जाए तो बदले में सोने या चाँदी का चूहा देना पड़ता है।\n\nये उस दोस्त को भेजो जो एक चूहा देखकर भागता है 😄🔁\nआप यहाँ प्रसाद खाओगे? कमेंट में हाँ या ना 👇\n\n📸 Photos (Wikimedia Commons): Schwiki (CC BY-SA 3.0), Jean-Pierre Dalbéra (CC BY 2.0), Vivek2285 (CC BY-SA 4.0), Avinashmaurya (CC BY-SA 3.0). Voice: AI (Chatterbox, open source)\n\n#KarniMataTemple #Rajasthan #RatTemple #IndianTemples #TempleTrail",
-   "youtube": {
-    "title": "करणी माता मंदिर का रहस्य: 20,000 चूहे और इनका जूठा प्रसाद? #shorts",
-    "description": "20,000 चूहे... और लोग इनका जूठा प्रसाद खाते हैं? 🐀 करणी माता मंदिर, देशनोक (राजस्थान)। यहाँ करीब 20,000 चूहे रहते हैं, जिन्हें \"काबा\" कहते हैं। मान्यता है कि ये माता के वंशज हैं जो फिर से जन्मे हैं। इनका जूठा प्रसाद सम्मान माना जाता है, और ग़लती से कोई चूहा मर जाए तो बदले में सोने या चाँदी का चूहा देना पड़ता है।\n\nSources: https://en.wikipedia.org/wiki/Karni_Mata_Temple\n\nPhotos (Wikimedia Commons): Schwiki (CC BY-SA 3.0), Jean-Pierre Dalbéra (CC BY 2.0), Vivek2285 (CC BY-SA 4.0), Avinashmaurya (CC BY-SA 3.0).\nVoice: AI (Chatterbox, open source). Instagram: @the.temple.trail",
-    "tags": [
-     "Karni Mata Temple",
-     "Rat Temple",
-     "करणी माता मंदिर",
-     "Rajasthan",
-     "Indian temples",
-     "temple mystery",
-     "Temple Trail",
-     "shorts"
-    ]
-   }
-  },
-  {
    "file": "reels/014-tirupati.mp4",
    "temple": "Tirumala Venkateswara Temple (Tirupati Balaji)",
    "hook_type": "number question: 27 दिन में 12 लाख लोगों के बाल?",

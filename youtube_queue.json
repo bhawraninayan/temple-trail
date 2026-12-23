@@ -49,9 +49,7 @@
    "file": "reels/011-meenakshi-1500-figures.mp4",
    "video_id": "m8EajeExl6g",
    "published": "2026-12-22T19:11:00+05:30 public"
-  }
- ],
- "queue": [
+  },
   {
    "file": "reels/012-jagannath-flag-chakra.mp4",
    "title": "65 मीटर ऊपर हर दिन नया झंडा? 🚩 जगन्नाथ मंदिर, पुरी का राज़ #shorts",
@@ -65,8 +63,12 @@
     "Indian Temples",
     "Temple Trail",
     "shorts"
-   ]
-  },
+   ],
+   "video_id": "B7QtF9W7T5Q",
+   "uploaded": "2026-12-23"
+  }
+ ],
+ "queue": [
   {
    "file": "reels/013-padmanabhaswamy.mp4",
    "title": "पद्मनाभस्वामी मंदिर का रहस्य: छठा तहखाना आज भी बंद क्यों? #shorts",
@@ -81,6 +83,21 @@
     "Temple Trail",
     "shorts"
    ]
+  },
+  {
+   "title": "करणी माता मंदिर का रहस्य: 20,000 चूहे और इनका जूठा प्रसाद? #shorts",
+   "description": "20,000 चूहे... और लोग इनका जूठा प्रसाद खाते हैं? 🐀 करणी माता मंदिर, देशनोक (राजस्थान)। यहाँ करीब 20,000 चूहे रहते हैं, जिन्हें \"काबा\" कहते हैं। मान्यता है कि ये माता के वंशज हैं जो फिर से जन्मे हैं। इनका जूठा प्रसाद सम्मान माना जाता है, और ग़लती से कोई चूहा मर जाए तो बदले में सोने या चाँदी का चूहा देना पड़ता है।\n\nSources: https://en.wikipedia.org/wiki/Karni_Mata_Temple\n\nPhotos (Wikimedia Commons): Schwiki (CC BY-SA 3.0), Jean-Pierre Dalbéra (CC BY 2.0), Vivek2285 (CC BY-SA 4.0), Avinashmaurya (CC BY-SA 3.0).\nVoice: AI (Chatterbox, open source). Instagram: @the.temple.trail",
+   "tags": [
+    "Karni Mata Temple",
+    "Rat Temple",
+    "करणी माता मंदिर",
+    "Rajasthan",
+    "Indian temples",
+    "temple mystery",
+    "Temple Trail",
+    "shorts"
+   ],
+   "file": "reels/015-karni-mata.mp4"
   }
  ],
  "rules": "Windsor free plan = 1 YouTube upload per day (resets midnight Pacific = 13:30 IST). Upload the first queue item in the 19:11 IST run as private with publish_at 21:00 IST same day, category 27, made_for_kids false; then move it to done with its video_id. New reels are appended to the end of the queue. Today's (14 Dec) upload already done at 14:11 IST, so the 19:11 run on 14 Dec skips YouTube."

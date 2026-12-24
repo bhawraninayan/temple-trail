@@ -2,28 +2,6 @@
  "note": "Finished reels waiting to post. Daily runs post the first item here INSTEAD of making a new reel, after the checks in 'before_post'.",
  "queue": [
   {
-   "file": "reels/014-tirupati.mp4",
-   "temple": "Tirumala Venkateswara Temple (Tirupati Balaji)",
-   "hook_type": "number question: 27 दिन में 12 लाख लोगों के बाल?",
-   "voice": "Chatterbox (free), male A",
-   "trial": true,
-   "caption": "27 दिन में 12 लाख लोगों ने अपने बाल दे दिए! पर क्यों? 😮\n\nतिरुपति बालाजी (तिरुमला, आंध्र प्रदेश)। 1 से 27 मई 2026 के बीच 12,43,063 श्रद्धालुओं ने यहाँ बाल चढ़ाए। इसे अपना अहंकार भगवान को सौंपने का प्रतीक माना जाता है। इस सेवा में 1,152 नाई लगे हैं, जिनमें 269 महिलाएँ हैं।\n\nये उस दोस्त को भेजो जो तिरुपति में बाल देकर आया है 🔁\nआपने तिरुपति में बाल चढ़ाए हैं? कमेंट में \"गोविंदा\" लिखो 👇\n\n📸 Photos (Wikimedia Commons): Nikhilb239 (CC BY-SA 4.0), Adityamadhav83 (CC BY-SA 3.0), eclicks_by_bunny (CC BY-SA 4.0). Voice: AI (Chatterbox, open source)\n\n#TirupatiBalaji #AndhraPradesh #Tirumala #IndianTemples #TempleTrail",
-   "youtube": {
-    "title": "तिरुपति बालाजी का रहस्य: 27 दिन में 12 लाख लोगों ने बाल क्यों दिए? #shorts",
-    "description": "27 दिन में 12 लाख लोगों ने अपने बाल दे दिए! पर क्यों? 😮 तिरुपति बालाजी (तिरुमला, आंध्र प्रदेश)। 1 से 27 मई 2026 के बीच 12,43,063 श्रद्धालुओं ने यहाँ बाल चढ़ाए। इसे अपना अहंकार भगवान को सौंपने का प्रतीक माना जाता है। इस सेवा में 1,152 नाई लगे हैं, जिनमें 269 महिलाएँ हैं।\n\nSources: https://telanganatoday.com/over-12-lakh-devotees-offer-hair-at-tirumala-in-may ; https://deccanchronicle.com/southern-states/andhra-pradesh/tirumala-records-over-1243-lakh-hair-offerings-in-27-days-1959735\n\nPhotos (Wikimedia Commons): Nikhilb239 (CC BY-SA 4.0), Adityamadhav83 (CC BY-SA 3.0), eclicks_by_bunny (CC BY-SA 4.0).\nVoice: AI (Chatterbox, open source). Instagram: @the.temple.trail",
-    "tags": [
-     "Tirupati Balaji",
-     "Tirumala",
-     "तिरुपति बालाजी",
-     "Hair donation",
-     "Indian temples",
-     "temple mystery",
-     "Temple Trail",
-     "shorts"
-    ]
-   }
-  },
-  {
    "file": "reels/019-shore-temple.mp4",
    "temple": "Shore Temple, Mahabalipuram",
    "hook_type": "mystery question: 2004 की सुनामी और निकला एक मंदिर?",

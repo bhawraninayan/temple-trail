@@ -66,9 +66,7 @@
    ],
    "video_id": "B7QtF9W7T5Q",
    "uploaded": "2026-12-23"
-  }
- ],
- "queue": [
+  },
   {
    "file": "reels/013-padmanabhaswamy.mp4",
    "title": "पद्मनाभस्वामी मंदिर का रहस्य: छठा तहखाना आज भी बंद क्यों? #shorts",
@@ -82,8 +80,12 @@
     "temple mystery",
     "Temple Trail",
     "shorts"
-   ]
-  },
+   ],
+   "video_id": "pXhd26y5SDM",
+   "uploaded": "2026-12-24"
+  }
+ ],
+ "queue": [
   {
    "title": "करणी माता मंदिर का रहस्य: 20,000 चूहे और इनका जूठा प्रसाद? #shorts",
    "description": "20,000 चूहे... और लोग इनका जूठा प्रसाद खाते हैं? 🐀 करणी माता मंदिर, देशनोक (राजस्थान)। यहाँ करीब 20,000 चूहे रहते हैं, जिन्हें \"काबा\" कहते हैं। मान्यता है कि ये माता के वंशज हैं जो फिर से जन्मे हैं। इनका जूठा प्रसाद सम्मान माना जाता है, और ग़लती से कोई चूहा मर जाए तो बदले में सोने या चाँदी का चूहा देना पड़ता है।\n\nSources: https://en.wikipedia.org/wiki/Karni_Mata_Temple\n\nPhotos (Wikimedia Commons): Schwiki (CC BY-SA 3.0), Jean-Pierre Dalbéra (CC BY 2.0), Vivek2285 (CC BY-SA 4.0), Avinashmaurya (CC BY-SA 3.0).\nVoice: AI (Chatterbox, open source). Instagram: @the.temple.trail",
@@ -98,6 +100,21 @@
     "shorts"
    ],
    "file": "reels/015-karni-mata.mp4"
+  },
+  {
+   "title": "तिरुपति बालाजी का रहस्य: 27 दिन में 12 लाख लोगों ने बाल क्यों दिए? #shorts",
+   "description": "27 दिन में 12 लाख लोगों ने अपने बाल दे दिए! पर क्यों? 😮 तिरुपति बालाजी (तिरुमला, आंध्र प्रदेश)। 1 से 27 मई 2026 के बीच 12,43,063 श्रद्धालुओं ने यहाँ बाल चढ़ाए। इसे अपना अहंकार भगवान को सौंपने का प्रतीक माना जाता है। इस सेवा में 1,152 नाई लगे हैं, जिनमें 269 महिलाएँ हैं।\n\nSources: https://telanganatoday.com/over-12-lakh-devotees-offer-hair-at-tirumala-in-may ; https://deccanchronicle.com/southern-states/andhra-pradesh/tirumala-records-over-1243-lakh-hair-offerings-in-27-days-1959735\n\nPhotos (Wikimedia Commons): Nikhilb239 (CC BY-SA 4.0), Adityamadhav83 (CC BY-SA 3.0), eclicks_by_bunny (CC BY-SA 4.0).\nVoice: AI (Chatterbox, open source). Instagram: @the.temple.trail",
+   "tags": [
+    "Tirupati Balaji",
+    "Tirumala",
+    "तिरुपति बालाजी",
+    "Hair donation",
+    "Indian temples",
+    "temple mystery",
+    "Temple Trail",
+    "shorts"
+   ],
+   "file": "reels/014-tirupati.mp4"
   }
  ],
  "rules": "Windsor free plan = 1 YouTube upload per day (resets midnight Pacific = 13:30 IST). Upload the first queue item in the 19:11 IST run as private with publish_at 21:00 IST same day, category 27, made_for_kids false; then move it to done with its video_id. New reels are appended to the end of the queue. Today's (14 Dec) upload already done at 14:11 IST, so the 19:11 run on 14 Dec skips YouTube."

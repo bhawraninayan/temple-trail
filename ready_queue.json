@@ -2,28 +2,6 @@
  "note": "Finished reels waiting to post. Daily runs post the first item here INSTEAD of making a new reel, after the checks in 'before_post'.",
  "queue": [
   {
-   "file": "reels/019-shore-temple.mp4",
-   "temple": "Shore Temple, Mahabalipuram",
-   "hook_type": "mystery question: 2004 की सुनामी और निकला एक मंदिर?",
-   "voice": "Chatterbox (free), male B",
-   "trial": true,
-   "caption": "2004 की सुनामी आई... और एक छिपा हुआ मंदिर बाहर आ गया! 🌊\n\nमहाबलीपुरम (तमिलनाडु)। दिसंबर 2004 की सुनामी के बाद यहाँ ग्रेनाइट का एक पुराना, टूटा हुआ मंदिर दिखा। कहते हैं यहाँ सात मंदिर (Seven Pagodas) थे, जिनमें से छह समुद्र में डूब गए और किनारे पर शोर मंदिर बचा।\n\nतस्वीरें शोर मंदिर और पास के समुद्र की हैं, निकले हुए अवशेषों की नहीं।\n\nये उस दोस्त को भेजो जो महाबलीपुरम में सिर्फ़ बीच देखकर आया 😄🔁\nक्या समुद्र के नीचे सच में छह मंदिर हैं? कमेंट में बताओ 👇\n\n📸 Photos (Wikimedia Commons): Pspk (CC0), Rainer Halama (CC BY-SA 4.0), Rangan Datta Wiki (CC BY-SA 4.0), Sivanjali Sivapatham (CC BY-SA 3.0). Voice: AI (Chatterbox, open source)\n\n#ShoreTemple #Mahabalipuram #SevenPagodas #IndianTemples #TempleTrail",
-   "youtube": {
-    "title": "महाबलीपुरम का रहस्य: सुनामी के बाद कौन सा मंदिर निकला? #shorts",
-    "description": "2004 की सुनामी आई... और एक छिपा हुआ मंदिर बाहर आ गया! 🌊 महाबलीपुरम (तमिलनाडु)। दिसंबर 2004 की सुनामी के बाद यहाँ ग्रेनाइट का एक पुराना, टूटा हुआ मंदिर दिखा। कहते हैं यहाँ सात मंदिर (Seven Pagodas) थे, जिनमें से छह समुद्र में डूब गए और किनारे पर शोर मंदिर बचा।\n\nतस्वीरें शोर मंदिर और पास के समुद्र की हैं, निकले हुए अवशेषों की नहीं।\n\nSources: https://en.wikipedia.org/wiki/Shore_Temple\n\nPhotos (Wikimedia Commons): Pspk (CC0), Rainer Halama (CC BY-SA 4.0), Rangan Datta Wiki (CC BY-SA 4.0), Sivanjali Sivapatham (CC BY-SA 3.0).\nVoice: AI (Chatterbox, open source). Instagram: @the.temple.trail",
-    "tags": [
-     "Mahabalipuram",
-     "Shore Temple",
-     "महाबलीपुरम",
-     "Seven Pagodas",
-     "Indian temples",
-     "temple mystery",
-     "Temple Trail",
-     "shorts"
-    ]
-   }
-  },
-  {
    "file": "reels/018-tungnath.mp4",
    "temple": "Tungnath Temple, Uttarakhand",
    "hook_type": "mystery question + number: 6° तक झुका हुआ मंदिर?",

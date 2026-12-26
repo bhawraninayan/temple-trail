@@ -100,9 +100,7 @@
    "file": "reels/015-karni-mata.mp4",
    "video_id": "c0IohZYD8Io",
    "uploaded": "2026-12-25"
-  }
- ],
- "queue": [
+  },
   {
    "title": "तिरुपति बालाजी का रहस्य: 27 दिन में 12 लाख लोगों ने बाल क्यों दिए? #shorts",
    "description": "27 दिन में 12 लाख लोगों ने अपने बाल दे दिए! पर क्यों? 😮 तिरुपति बालाजी (तिरुमला, आंध्र प्रदेश)। 1 से 27 मई 2026 के बीच 12,43,063 श्रद्धालुओं ने यहाँ बाल चढ़ाए। इसे अपना अहंकार भगवान को सौंपने का प्रतीक माना जाता है। इस सेवा में 1,152 नाई लगे हैं, जिनमें 269 महिलाएँ हैं।\n\nSources: https://telanganatoday.com/over-12-lakh-devotees-offer-hair-at-tirumala-in-may ; https://deccanchronicle.com/southern-states/andhra-pradesh/tirumala-records-over-1243-lakh-hair-offerings-in-27-days-1959735\n\nPhotos (Wikimedia Commons): Nikhilb239 (CC BY-SA 4.0), Adityamadhav83 (CC BY-SA 3.0), eclicks_by_bunny (CC BY-SA 4.0).\nVoice: AI (Chatterbox, open source). Instagram: @the.temple.trail",
@@ -116,8 +114,11 @@
     "Temple Trail",
     "shorts"
    ],
-   "file": "reels/014-tirupati.mp4"
-  },
+   "file": "reels/014-tirupati.mp4",
+   "video_id": "HDLyh4rBKvw"
+  }
+ ],
+ "queue": [
   {
    "title": "महाबलीपुरम का रहस्य: सुनामी के बाद कौन सा मंदिर निकला? #shorts",
    "description": "2004 की सुनामी आई... और एक छिपा हुआ मंदिर बाहर आ गया! 🌊 महाबलीपुरम (तमिलनाडु)। दिसंबर 2004 की सुनामी के बाद यहाँ ग्रेनाइट का एक पुराना, टूटा हुआ मंदिर दिखा। कहते हैं यहाँ सात मंदिर (Seven Pagodas) थे, जिनमें से छह समुद्र में डूब गए और किनारे पर शोर मंदिर बचा।\n\nतस्वीरें शोर मंदिर और पास के समुद्र की हैं, निकले हुए अवशेषों की नहीं।\n\nSources: https://en.wikipedia.org/wiki/Shore_Temple\n\nPhotos (Wikimedia Commons): Pspk (CC0), Rainer Halama (CC BY-SA 4.0), Rangan Datta Wiki (CC BY-SA 4.0), Sivanjali Sivapatham (CC BY-SA 3.0).\nVoice: AI (Chatterbox, open source). Instagram: @the.temple.trail",
@@ -132,6 +133,21 @@
     "shorts"
    ],
    "file": "reels/019-shore-temple.mp4"
+  },
+  {
+   "title": "तुंगनाथ मंदिर का रहस्य: 3,680 मीटर ऊपर ये मंदिर झुक क्यों रहा है? #shorts",
+   "description": "पहाड़ों के ऊपर एक मंदिर... जो झुकता जा रहा है? 🏔️ तुंगनाथ, उत्तराखंड। 3,680 मीटर पर बना ये दुनिया के सबसे ऊँचे शिव मंदिरों में से एक है। 2023 में भारतीय पुरातत्व सर्वेक्षण (ASI) की स्टडी में पता चला कि मंदिर करीब 5 से 6 डिग्री झुक चुका है।\n\nझुकाव दिखाने के लिए वीडियो में एक फोटो घुमाई गई है।\n\nSources: https://en.wikipedia.org/wiki/Tungnath ; https://telanganatoday.com/worlds-highest-shiva-temple-tungnath-tilting-by-5-6-degrees-asi ; https://www.indiatvnews.com/news/india/uttarakhand-world-highest-shiva-temple-tungnath-is-tilting-by-5-to-6-degrees-reveals-asi-report-latest-news-2023-05-18-871274\n\nPhotos (Wikimedia Commons): Navdeep Gusain (CC BY-SA 4.0), Varun Shiv Kapur (CC BY 2.0), Vaishalichandola04 (CC BY-SA 4.0).\nVoice: AI (Chatterbox, open source). Instagram: @the.temple.trail",
+   "tags": [
+    "Tungnath",
+    "तुंगनाथ",
+    "Panch Kedar",
+    "Uttarakhand",
+    "Indian temples",
+    "temple mystery",
+    "Temple Trail",
+    "shorts"
+   ],
+   "file": "reels/018-tungnath.mp4"
   }
  ],
  "rules": "Windsor free plan = 1 YouTube upload per day (resets midnight Pacific = 13:30 IST). Upload the first queue item in the 19:11 IST run as private with publish_at 21:00 IST same day, category 27, made_for_kids false; then move it to done with its video_id. New reels are appended to the end of the queue. Today's (14 Dec) upload already done at 14:11 IST, so the 19:11 run on 14 Dec skips YouTube."

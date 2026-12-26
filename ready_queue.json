@@ -2,28 +2,6 @@
  "note": "Finished reels waiting to post. Daily runs post the first item here INSTEAD of making a new reel, after the checks in 'before_post'.",
  "queue": [
   {
-   "file": "reels/018-tungnath.mp4",
-   "temple": "Tungnath Temple, Uttarakhand",
-   "hook_type": "mystery question + number: 6° तक झुका हुआ मंदिर?",
-   "voice": "Chatterbox (free), male A",
-   "trial": true,
-   "caption": "पहाड़ों के ऊपर एक मंदिर... जो झुकता जा रहा है? 🏔️\n\nतुंगनाथ, उत्तराखंड। 3,680 मीटर पर बना ये दुनिया के सबसे ऊँचे शिव मंदिरों में से एक है। 2023 में भारतीय पुरातत्व सर्वेक्षण (ASI) की स्टडी में पता चला कि मंदिर करीब 5 से 6 डिग्री झुक चुका है।\n\nझुकाव दिखाने के लिए वीडियो में एक फोटो घुमाई गई है।\n\nये उस दोस्त को भेजो जिसके साथ यहाँ का ट्रेक करना है 🔁\nआपका ट्रेक पार्टनर कौन है? कमेंट में टैग करो 👇\n\n📸 Photos (Wikimedia Commons): Navdeep Gusain (CC BY-SA 4.0), Varun Shiv Kapur (CC BY 2.0), Vaishalichandola04 (CC BY-SA 4.0). Voice: AI (Chatterbox, open source)\n\n#Tungnath #Uttarakhand #PanchKedar #IndianTemples #TempleTrail",
-   "youtube": {
-    "title": "तुंगनाथ मंदिर का रहस्य: 3,680 मीटर ऊपर ये मंदिर झुक क्यों रहा है? #shorts",
-    "description": "पहाड़ों के ऊपर एक मंदिर... जो झुकता जा रहा है? 🏔️ तुंगनाथ, उत्तराखंड। 3,680 मीटर पर बना ये दुनिया के सबसे ऊँचे शिव मंदिरों में से एक है। 2023 में भारतीय पुरातत्व सर्वेक्षण (ASI) की स्टडी में पता चला कि मंदिर करीब 5 से 6 डिग्री झुक चुका है।\n\nझुकाव दिखाने के लिए वीडियो में एक फोटो घुमाई गई है।\n\nSources: https://en.wikipedia.org/wiki/Tungnath ; https://telanganatoday.com/worlds-highest-shiva-temple-tungnath-tilting-by-5-6-degrees-asi ; https://www.indiatvnews.com/news/india/uttarakhand-world-highest-shiva-temple-tungnath-is-tilting-by-5-to-6-degrees-reveals-asi-report-latest-news-2023-05-18-871274\n\nPhotos (Wikimedia Commons): Navdeep Gusain (CC BY-SA 4.0), Varun Shiv Kapur (CC BY 2.0), Vaishalichandola04 (CC BY-SA 4.0).\nVoice: AI (Chatterbox, open source). Instagram: @the.temple.trail",
-    "tags": [
-     "Tungnath",
-     "तुंगनाथ",
-     "Panch Kedar",
-     "Uttarakhand",
-     "Indian temples",
-     "temple mystery",
-     "Temple Trail",
-     "shorts"
-    ]
-   }
-  },
-  {
    "file": "reels/017-khajuraho.mp4",
    "temple": "Khajuraho Group of Monuments",
    "hook_type": "mystery question: 85 मंदिर और दुनिया भूल गई?",

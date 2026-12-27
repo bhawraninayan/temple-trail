@@ -2,28 +2,6 @@
  "note": "Finished reels waiting to post. Daily runs post the first item here INSTEAD of making a new reel, after the checks in 'before_post'.",
  "queue": [
   {
-   "file": "reels/017-khajuraho.mp4",
-   "temple": "Khajuraho Group of Monuments",
-   "hook_type": "mystery question: 85 मंदिर और दुनिया भूल गई?",
-   "voice": "Chatterbox (free), female B",
-   "trial": true,
-   "caption": "85 मंदिर... और दुनिया इन्हें भूल ही गई! कैसे? 🌿\n\nखजुराहो (मध्य प्रदेश)। चंदेल राजाओं ने इन्हें करीब 1000 साल पहले बनवाया। 12वीं सदी तक यहाँ 85 मंदिर थे। फिर जंगल ने इन्हें ढक लिया, और 1830 के दशक में गाँव वाले अंग्रेज़ इंजीनियर टी. एस. बर्ट को यहाँ लाए। आज करीब 25 मंदिर बचे हैं।\n\nये उस दोस्त को भेजो जिसे खजुराहो की ये कहानी नहीं पता 🔁\nआप खजुराहो गए हो? कमेंट में बताओ 👇\n\n📸 Photos (Wikimedia Commons): Rohit Sharma (CC BY-SA 4.0), Ms Sarah Welch (CC0), Bibhashlahiri (CC BY-SA 3.0), Getty Museum Collection (CC0). Voice: AI (Chatterbox, open source)\n\n#Khajuraho #MadhyaPradesh #Chandela #IndianTemples #TempleTrail",
-   "youtube": {
-    "title": "खजुराहो का रहस्य: 85 मंदिर, और दुनिया इन्हें भूल गई? #shorts",
-    "description": "85 मंदिर... और दुनिया इन्हें भूल ही गई! कैसे? 🌿 खजुराहो (मध्य प्रदेश)। चंदेल राजाओं ने इन्हें करीब 1000 साल पहले बनवाया। 12वीं सदी तक यहाँ 85 मंदिर थे। फिर जंगल ने इन्हें ढक लिया, और 1830 के दशक में गाँव वाले अंग्रेज़ इंजीनियर टी. एस. बर्ट को यहाँ लाए। आज करीब 25 मंदिर बचे हैं।\n\nSources: https://en.wikipedia.org/wiki/Khajuraho_Group_of_Monuments\n\nPhotos (Wikimedia Commons): Rohit Sharma (CC BY-SA 4.0), Ms Sarah Welch (CC0), Bibhashlahiri (CC BY-SA 3.0), Getty Museum Collection (CC0).\nVoice: AI (Chatterbox, open source). Instagram: @the.temple.trail",
-    "tags": [
-     "Khajuraho",
-     "खजुराहो",
-     "Chandela",
-     "Madhya Pradesh",
-     "Indian temples",
-     "temple mystery",
-     "Temple Trail",
-     "shorts"
-    ]
-   }
-  },
-  {
    "file": "reels/016-rameswaram.mp4",
    "temple": "Ramanathaswamy Temple, Rameswaram",
    "hook_type": "number question: एक ही गलियारा, 1200 खंभे?",

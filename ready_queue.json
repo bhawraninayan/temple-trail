@@ -2,28 +2,6 @@
  "note": "Finished reels waiting to post. Daily runs post the first item here INSTEAD of making a new reel, after the checks in 'before_post'.",
  "queue": [
   {
-   "file": "reels/016-rameswaram.mp4",
-   "temple": "Ramanathaswamy Temple, Rameswaram",
-   "hook_type": "number question: एक ही गलियारा, 1200 खंभे?",
-   "voice": "Chatterbox (free), male B",
-   "trial": true,
-   "caption": "एक ही गलियारे में 1200 खंभे? ये मंदिर कहाँ है? 😮\n\nरामनाथस्वामी मंदिर, रामेश्वरम (तमिलनाडु)। बाहरी गलियारे में करीब 1212 खंभे हैं, और ये भारत के हिंदू मंदिरों का सबसे लंबा गलियारा है। कथा है कि यहाँ दो शिवलिंग हैं: एक राम जी ने रेत से बनाया, दूसरा हनुमान जी कैलाश से लाए।\n\nये उस दोस्त को भेजो जिसके साथ इस गलियारे में चलना है 🔁\nआप रामेश्वरम गए हो? कमेंट में \"जय श्री राम\" लिखो 👇\n\n📸 Photos (Wikimedia Commons): Jyothis (CC BY-SA 3.0), Vensatry (CC BY-SA 3.0), rajaraman sundaram (CC BY 3.0), Wanderlusts (CC BY-SA 4.0). Voice: AI (Chatterbox, open source)\n\n#Rameswaram #TamilNadu #RamanathaswamyTemple #IndianTemples #TempleTrail",
-   "youtube": {
-    "title": "रामेश्वरम मंदिर का रहस्य: एक ही गलियारे में 1200 खंभे? #shorts",
-    "description": "एक ही गलियारे में 1200 खंभे? ये मंदिर कहाँ है? 😮 रामनाथस्वामी मंदिर, रामेश्वरम (तमिलनाडु)। बाहरी गलियारे में करीब 1212 खंभे हैं, और ये भारत के हिंदू मंदिरों का सबसे लंबा गलियारा है। कथा है कि यहाँ दो शिवलिंग हैं: एक राम जी ने रेत से बनाया, दूसरा हनुमान जी कैलाश से लाए।\n\nSources: https://en.wikipedia.org/wiki/Ramanathaswamy_Temple\n\nPhotos (Wikimedia Commons): Jyothis (CC BY-SA 3.0), Vensatry (CC BY-SA 3.0), rajaraman sundaram (CC BY 3.0), Wanderlusts (CC BY-SA 4.0).\nVoice: AI (Chatterbox, open source). Instagram: @the.temple.trail",
-    "tags": [
-     "Rameswaram",
-     "Ramanathaswamy Temple",
-     "रामेश्वरम",
-     "Tamil Nadu",
-     "Indian temples",
-     "temple mystery",
-     "Temple Trail",
-     "shorts"
-    ]
-   }
-  },
-  {
    "file": "reels/020-jwalamukhi.mp4",
    "temple": "Jwalamukhi Temple, Kangra",
    "hook_type": "impossibility question: 0 तेल, 0 बाती, फिर भी जलती आग?",

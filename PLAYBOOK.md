@@ -142,3 +142,10 @@ Data: 19 reels stall at 110-150 views; 40-56% leave in 3 s; avg watch 5-8 s; 1 s
 - Rewritten queue: pipeline/short/scripts_v2.json (reels 020-036).
 - After pushing a NEW reel file, if https://cdn.jsdelivr.net/gh/bhawraninayan/temple-trail@main/<path> gives 404, purge it: curl https://purge.jsdelivr.net/gh/bhawraninayan/temple-trail@main/<path>, then check again for 200 video/mp4.
 - Chatterbox stutters on "छ" clusters (छत्र, छतरी): reword (e.g. "सोना चढ़ाया") and keep the detail in the caption. Re-check every take with ASR; regenerate any line under 0.9.
+
+## Script rules v7 (29 Dec 2026, Nayan: "more interesting, suspense, mysterious, 30-35 seconds, why so short") — overrides v5/v6 length rules
+- Length 30-35 s: 6 short lines, 65-90 Hindi words. Structure: 1 mystery (place + impossible-sounding fact, no name dump) -> 2 deepen it -> 3 legend/history (कथा है / मान्यता है) -> 4 a pause line that builds tension ("पर असली रहस्य तो अब है...") -> 5 the reveal (the best fact or the science) -> 6 a question back to the viewer (comment bait) that echoes line 1.
+- Still never "ये है X मंदिर" as a dead intro, never a spoken share line (on-screen card + caption only), one hero number.
+- Rewritten queue: pipeline/short/scripts_v3.json (reels 021-036; 020 posted 29 Dec as the short v6 version). Only facts in facts/2026-12-22-batch2.md.
+- Visuals for 30-35 s: 5-6 scenes, a new picture every 4-6 s; the hook and at least one more scene use the 3D photo move (pipeline/3d/depth3d.py, TEAR=1.25 when the subject meets the sky); illustrations (flame, door) labelled चित्रण.
+- Chatterbox (free voice, until ElevenLabs credits return on 13 Jan): 2 takes per line, keep the take with ASR match >= 0.9 (faster-whisper small), otherwise regenerate with a new seed or reword the hard word (छ clusters, "बादशाह").

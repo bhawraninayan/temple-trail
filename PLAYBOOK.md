@@ -131,3 +131,12 @@ No follow/unfollow bots, no bought or bot views, no logging in with the password
 - Photos under 1920 px wide: the API's thumburl points at upload.wikimedia.org (always 429). Build the thumb.wikimedia.org URL at 1280 or 960 instead (pipeline/short/dl4.py), 30 s apart.
 - Give every photo a unique short code across ALL reels (Kamakhya and Karni Mata once shared "km"), and check each photo is the right temple ("Kashi vishwanath temple.jpg" is the BHU temple).
 - Queue filled on 22 Dec 2026 with reels 014-036, one a day to 14 Jan 2027 (Modhera Sun Temple lands on 14 Jan, around Makar Sankranti). ElevenLabs credits return 13 Jan.
+
+## Script rules v6 (29 Dec 2026, Nayan: "improve the script")
+Data: 19 reels stall at 110-150 views; 40-56% leave in 3 s; avg watch 5-8 s; 1 share in total. Scripts lost people at "ये है X मंदिर" (s 4-6) and during the spoken "ये उस दोस्त को भेजो" ending.
+- 3 lines only, 30-45 Hindi words (12-17 s). Line 1 = the most surprising claim (a contradiction or a famous name + impossible-sounding fact), no "क्या आप जानते हैं". Line 2 = the answer with ONE number. Line 3 = the kicker (best fact held to the end) and, where it fits, words that echo line 1 so the reel loops.
+- Never open line 2 with "ये है <temple>". The name goes on screen (label) or inside the sentence.
+- Never speak the share CTA. Put "उस दोस्त को भेजो जो..." on screen in the last second and in the caption.
+- One number per reel; spoken in Hindi words.
+- Only facts already in facts/*.md; legends keep "कथा है / मान्यता है / कहते हैं".
+- Rewritten queue: pipeline/short/scripts_v2.json (reels 020-036).

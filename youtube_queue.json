@@ -150,9 +150,7 @@
    "file": "reels/018-tungnath.mp4",
    "video_id": "Itjyl4alTkk",
    "uploaded": "2026-12-28"
-  }
- ],
- "queue": [
+  },
   {
    "title": "खजुराहो का रहस्य: 85 मंदिर, और दुनिया इन्हें भूल गई? #shorts",
    "description": "85 मंदिर... और दुनिया इन्हें भूल ही गई! कैसे? 🌿 खजुराहो (मध्य प्रदेश)। चंदेल राजाओं ने इन्हें करीब 1000 साल पहले बनवाया। 12वीं सदी तक यहाँ 85 मंदिर थे। फिर जंगल ने इन्हें ढक लिया, और 1830 के दशक में गाँव वाले अंग्रेज़ इंजीनियर टी. एस. बर्ट को यहाँ लाए। आज करीब 25 मंदिर बचे हैं।\n\nSources: https://en.wikipedia.org/wiki/Khajuraho_Group_of_Monuments\n\nPhotos (Wikimedia Commons): Rohit Sharma (CC BY-SA 4.0), Ms Sarah Welch (CC0), Bibhashlahiri (CC BY-SA 3.0), Getty Museum Collection (CC0).\nVoice: AI (Chatterbox, open source). Instagram: @the.temple.trail",
@@ -166,8 +164,12 @@
     "Temple Trail",
     "shorts"
    ],
-   "file": "reels/017-khajuraho.mp4"
-  },
+   "file": "reels/017-khajuraho.mp4",
+   "video_id": "lz-Mny7QDq0",
+   "uploaded": "2026-12-29"
+  }
+ ],
+ "queue": [
   {
    "title": "रामेश्वरम मंदिर का रहस्य: एक ही गलियारे में 1200 खंभे? #shorts",
    "description": "एक ही गलियारे में 1200 खंभे? ये मंदिर कहाँ है? 😮 रामनाथस्वामी मंदिर, रामेश्वरम (तमिलनाडु)। बाहरी गलियारे में करीब 1212 खंभे हैं, और ये भारत के हिंदू मंदिरों का सबसे लंबा गलियारा है। कथा है कि यहाँ दो शिवलिंग हैं: एक राम जी ने रेत से बनाया, दूसरा हनुमान जी कैलाश से लाए।\n\nSources: https://en.wikipedia.org/wiki/Ramanathaswamy_Temple\n\nPhotos (Wikimedia Commons): Jyothis (CC BY-SA 3.0), Vensatry (CC BY-SA 3.0), rajaraman sundaram (CC BY 3.0), Wanderlusts (CC BY-SA 4.0).\nVoice: AI (Chatterbox, open source). Instagram: @the.temple.trail",
@@ -182,6 +184,20 @@
     "shorts"
    ],
    "file": "reels/016-rameswaram.mp4"
+  },
+  {
+   "title": "अकबर भी इस आग को नहीं बुझा पाया? ज्वालामुखी मंदिर #shorts",
+   "description": "कथा है, अकबर ने इस आग को बुझाने की कोशिश की... और हार गया 🔥 ज्वालामुखी मंदिर, कांगड़ा (हिमाचल)। यहाँ मूर्ति नहीं, चट्टानों से निकलती ज्योति को देवी माना जाता है। माना जाता है कि ये ज़मीन से निकलती प्राकृतिक गैस से जलती है। कथा है कि अकबर ने इसे बुझाने की कोशिश की और फिर सोने का छत्र चढ़ाया।\n\nज्योति वाला सीन चित्रण (illustration) है।\n\nSources: https://en.wikipedia.org/wiki/Jwala_Ji\n\nPhotos (Wikimedia Commons): Nswn03 (CC BY-SA 3.0), Pdogra2011 (CC BY-SA 3.0), Dhanna Singh Chahal 'Patialvi' (Public domain).\nVoice: AI (Chatterbox, open source). Instagram: @the.temple.trail",
+   "tags": [
+    "ज्वालामुखी मंदिर",
+    "Jwala Ji",
+    "Kangra",
+    "Indian temples",
+    "temple mystery",
+    "Temple Trail",
+    "shorts"
+   ],
+   "file": "reels/020-jwalamukhi-v2.mp4"
   }
  ],
  "rules": "Windsor free plan = 1 YouTube upload per day (resets midnight Pacific = 13:30 IST). Upload the first queue item in the 19:11 IST run as private with publish_at 21:00 IST same day, category 27, made_for_kids false; then move it to done with its video_id. New reels are appended to the end of the queue. Today's (14 Dec) upload already done at 14:11 IST, so the 19:11 run on 14 Dec skips YouTube."

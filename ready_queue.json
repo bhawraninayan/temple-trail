@@ -2,28 +2,6 @@
  "note": "Finished reels waiting to post. Daily runs post the first item here INSTEAD of making a new reel, after the checks in 'before_post'.",
  "queue": [
   {
-   "file": "reels/020-jwalamukhi-v2.mp4",
-   "temple": "Jwalamukhi Temple, Kangra",
-   "hook_type": "legend + impossibility: \"अकबर भी नहीं बुझा पाया?\" (script v6, 3D hook)",
-   "voice": "Chatterbox (free), male A",
-   "trial": true,
-   "caption": "कथा है, अकबर ने इस आग को बुझाने की कोशिश की... और हार गया 🔥\n\nज्वालामुखी मंदिर, कांगड़ा (हिमाचल)। यहाँ मूर्ति नहीं, चट्टानों से निकलती ज्योति को देवी माना जाता है। माना जाता है कि ये ज़मीन से निकलती प्राकृतिक गैस से जलती है। कथा है कि अकबर ने इसे बुझाने की कोशिश की और फिर सोने का छत्र चढ़ाया।\nज्योति वाला सीन चित्रण (illustration) है। पहला सीन असली फोटो से बना 3D है।\n\nये उस दोस्त को भेजो जो हिमाचल जाने वाला है 🔁\nआपने ये ज्योति देखी है? कमेंट में \"जय माता दी\" लिखो 👇\n\n📸 Photos (Wikimedia Commons): Nswn03 (CC BY-SA 3.0), Pdogra2011 (CC BY-SA 3.0), Dhanna Singh Chahal 'Patialvi' (Public domain). Voice: AI (Chatterbox, open source)\n\n#JwalamukhiTemple #HimachalPradesh #EternalFlame #IndianTemples #TempleTrail",
-   "youtube": {
-    "title": "अकबर भी इस आग को नहीं बुझा पाया? ज्वालामुखी मंदिर #shorts",
-    "description": "कथा है, अकबर ने इस आग को बुझाने की कोशिश की... और हार गया 🔥 ज्वालामुखी मंदिर, कांगड़ा (हिमाचल)। यहाँ मूर्ति नहीं, चट्टानों से निकलती ज्योति को देवी माना जाता है। माना जाता है कि ये ज़मीन से निकलती प्राकृतिक गैस से जलती है। कथा है कि अकबर ने इसे बुझाने की कोशिश की और फिर सोने का छत्र चढ़ाया।\n\nज्योति वाला सीन चित्रण (illustration) है।\n\nSources: https://en.wikipedia.org/wiki/Jwala_Ji\n\nPhotos (Wikimedia Commons): Nswn03 (CC BY-SA 3.0), Pdogra2011 (CC BY-SA 3.0), Dhanna Singh Chahal 'Patialvi' (Public domain).\nVoice: AI (Chatterbox, open source). Instagram: @the.temple.trail",
-    "tags": [
-     "ज्वालामुखी मंदिर",
-     "Jwala Ji",
-     "Kangra",
-     "Indian temples",
-     "temple mystery",
-     "Temple Trail",
-     "shorts"
-    ]
-   },
-   "thumb_offset": 1500
-  },
-  {
    "file": "reels/021-amarnath.mp4",
    "temple": "Amarnath Cave Temple",
    "hook_type": "mystery question: ये शिवलिंग किसी ने बनाया ही नहीं?",

@@ -140,3 +140,5 @@ Data: 19 reels stall at 110-150 views; 40-56% leave in 3 s; avg watch 5-8 s; 1 s
 - One number per reel; spoken in Hindi words.
 - Only facts already in facts/*.md; legends keep "कथा है / मान्यता है / कहते हैं".
 - Rewritten queue: pipeline/short/scripts_v2.json (reels 020-036).
+- After pushing a NEW reel file, if https://cdn.jsdelivr.net/gh/bhawraninayan/temple-trail@main/<path> gives 404, purge it: curl https://purge.jsdelivr.net/gh/bhawraninayan/temple-trail@main/<path>, then check again for 200 video/mp4.
+- Chatterbox stutters on "छ" clusters (छत्र, छतरी): reword (e.g. "सोना चढ़ाया") and keep the detail in the caption. Re-check every take with ASR; regenerate any line under 0.9.

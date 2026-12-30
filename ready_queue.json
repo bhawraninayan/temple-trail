@@ -2,27 +2,6 @@
  "note": "Finished reels waiting to post. Daily runs post the first item here INSTEAD of making a new reel, after the checks in 'before_post'.",
  "queue": [
   {
-   "file": "reels/021-amarnath.mp4",
-   "temple": "Amarnath Cave Temple",
-   "hook_type": "mystery question: ये शिवलिंग किसी ने बनाया ही नहीं?",
-   "voice": "Chatterbox (free), female A",
-   "trial": true,
-   "caption": "एक शिवलिंग... जिसे किसी इंसान ने बनाया ही नहीं? 🧊\n\nअमरनाथ गुफ़ा (जम्मू-कश्मीर), 3,888 मीटर की ऊँचाई पर। गुफ़ा की छत से टपकता पानी जमकर बर्फ़ का शिवलिंग बन जाता है। मान्यता है कि यहीं शिव जी ने पार्वती जी को जीवन और अमरता का रहस्य बताया था।\n\nये उस दोस्त को भेजो जिसके साथ अमरनाथ यात्रा करनी है 🔁\nआप अमरनाथ गए हो? कमेंट में \"बम बम भोले\" लिखो 👇\n\n📸 Photos (Wikimedia Commons): Gktambe (Public domain), Unknown author (CC BY 2.5), Ashishyadav.photographs (CC BY-SA 4.0). Voice: AI (Chatterbox, open source)\n\n#Amarnath #JammuKashmir #AmarnathYatra #IndianTemples #TempleTrail",
-   "youtube": {
-    "title": "अमरनाथ का रहस्य: ये शिवलिंग किसी ने बनाया ही नहीं? #shorts",
-    "description": "एक शिवलिंग... जिसे किसी इंसान ने बनाया ही नहीं? 🧊 अमरनाथ गुफ़ा (जम्मू-कश्मीर), 3,888 मीटर की ऊँचाई पर। गुफ़ा की छत से टपकता पानी जमकर बर्फ़ का शिवलिंग बन जाता है। मान्यता है कि यहीं शिव जी ने पार्वती जी को जीवन और अमरता का रहस्य बताया था।\n\nSources: https://en.wikipedia.org/wiki/Amarnath_Temple\n\nPhotos (Wikimedia Commons): Gktambe (Public domain), Unknown author (CC BY 2.5), Ashishyadav.photographs (CC BY-SA 4.0).\nVoice: AI (Chatterbox, open source). Instagram: @the.temple.trail",
-    "tags": [
-     "Amarnath",
-     "अमरनाथ",
-     "Amarnath Yatra",
-     "Indian temples",
-     "temple mystery",
-     "Temple Trail",
-     "shorts"
-    ]
-   }
-  },
-  {
    "file": "reels/022-srirangam.mp4",
    "temple": "Ranganathaswamy Temple, Srirangam",
    "hook_type": "number question: 155 एकड़ में मंदिर है या शहर?",

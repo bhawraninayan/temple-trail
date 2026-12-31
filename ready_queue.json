@@ -2,27 +2,6 @@
  "note": "Finished reels waiting to post. Daily runs post the first item here INSTEAD of making a new reel, after the checks in 'before_post'.",
  "queue": [
   {
-   "file": "reels/022-srirangam.mp4",
-   "temple": "Ranganathaswamy Temple, Srirangam",
-   "hook_type": "number question: 155 एकड़ में मंदिर है या शहर?",
-   "voice": "Chatterbox (free), male B",
-   "trial": true,
-   "caption": "एक ही मंदिर... 155 एकड़ में? ये मंदिर है या पूरा शहर? 🤯\n\nश्री रंगनाथस्वामी मंदिर, श्रीरंगम (तमिलनाडु)। एक ही परिसर में 21 गोपुरम हैं। सबसे ऊँचा राजगोपुरम करीब 73 मीटर का है और वो 1987 में पूरा हुआ।\n\nये उस दोस्त को भेजो जो कहता है उसने सारे बड़े मंदिर देखे हैं 🔁\nआपने देखा हुआ सबसे बड़ा मंदिर कौन सा है? कमेंट करो 👇\n\n📸 Photos (Wikimedia Commons): IM3847 (CC BY-SA 4.0), Writer hit (CC BY-SA 4.0), Lodo (CC BY-SA 2.0). Voice: AI (Chatterbox, open source)\n\n#Srirangam #TamilNadu #Rajagopuram #IndianTemples #TempleTrail",
-   "youtube": {
-    "title": "श्रीरंगम मंदिर का रहस्य: 155 एकड़ में मंदिर है या शहर? #shorts",
-    "description": "एक ही मंदिर... 155 एकड़ में? ये मंदिर है या पूरा शहर? 🤯 श्री रंगनाथस्वामी मंदिर, श्रीरंगम (तमिलनाडु)। एक ही परिसर में 21 गोपुरम हैं। सबसे ऊँचा राजगोपुरम करीब 73 मीटर का है और वो 1987 में पूरा हुआ।\n\nSources: https://en.wikipedia.org/wiki/Ranganathaswamy_Temple,_Srirangam\n\nPhotos (Wikimedia Commons): IM3847 (CC BY-SA 4.0), Writer hit (CC BY-SA 4.0), Lodo (CC BY-SA 2.0).\nVoice: AI (Chatterbox, open source). Instagram: @the.temple.trail",
-    "tags": [
-     "Srirangam",
-     "श्रीरंगम",
-     "Tamil Nadu",
-     "Indian temples",
-     "temple mystery",
-     "Temple Trail",
-     "shorts"
-    ]
-   }
-  },
-  {
    "file": "reels/023-kashi-vishwanath.mp4",
    "temple": "Kashi Vishwanath Temple, Varanasi",
    "hook_type": "number question: 1 टन सोना किसने दिया?",

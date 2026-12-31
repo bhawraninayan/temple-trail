@@ -184,9 +184,7 @@
    "file": "reels/016-rameswaram.mp4",
    "video_id": "w3kFvoBjqYs",
    "uploaded_ist": "2026-12-30 19:15"
-  }
- ],
- "queue": [
+  },
   {
    "title": "अकबर भी इस आग को नहीं बुझा पाया? ज्वालामुखी मंदिर #shorts",
    "description": "कथा है, अकबर ने इस आग को बुझाने की कोशिश की... और हार गया 🔥 ज्वालामुखी मंदिर, कांगड़ा (हिमाचल)। यहाँ मूर्ति नहीं, चट्टानों से निकलती ज्योति को देवी माना जाता है। माना जाता है कि ये ज़मीन से निकलती प्राकृतिक गैस से जलती है। कथा है कि अकबर ने इसे बुझाने की कोशिश की और फिर सोने का छत्र चढ़ाया।\n\nज्योति वाला सीन चित्रण (illustration) है।\n\nSources: https://en.wikipedia.org/wiki/Jwala_Ji\n\nPhotos (Wikimedia Commons): Nswn03 (CC BY-SA 3.0), Pdogra2011 (CC BY-SA 3.0), Dhanna Singh Chahal 'Patialvi' (Public domain).\nVoice: AI (Chatterbox, open source). Instagram: @the.temple.trail",
@@ -199,8 +197,12 @@
     "Temple Trail",
     "shorts"
    ],
-   "file": "reels/020-jwalamukhi-v2.mp4"
-  },
+   "file": "reels/020-jwalamukhi-v2.mp4",
+   "video_id": "AY43SYZ-Qvw",
+   "uploaded_ist": "2026-12-31 19:15"
+  }
+ ],
+ "queue": [
   {
    "title": "अमरनाथ का रहस्य: ये शिवलिंग किसी ने बनाया ही नहीं? #shorts",
    "description": "एक शिवलिंग... जिसे किसी इंसान ने बनाया ही नहीं? 🧊 अमरनाथ गुफ़ा (जम्मू-कश्मीर), 3,888 मीटर की ऊँचाई पर। गुफ़ा की छत से टपकता पानी जमकर बर्फ़ का शिवलिंग बन जाता है। मान्यता है कि यहीं शिव जी ने पार्वती जी को जीवन और अमरता का रहस्य बताया था।\n\nSources: https://en.wikipedia.org/wiki/Amarnath_Temple\n\nPhotos (Wikimedia Commons): Gktambe (Public domain), Unknown author (CC BY 2.5), Ashishyadav.photographs (CC BY-SA 4.0).\nVoice: AI (Chatterbox, open source). Instagram: @the.temple.trail",
@@ -214,6 +216,20 @@
     "shorts"
    ],
    "file": "reels/021-amarnath.mp4"
+  },
+  {
+   "title": "श्रीरंगम मंदिर का रहस्य: 155 एकड़ में मंदिर है या शहर? #shorts",
+   "description": "एक ही मंदिर... 155 एकड़ में? ये मंदिर है या पूरा शहर? 🤯 श्री रंगनाथस्वामी मंदिर, श्रीरंगम (तमिलनाडु)। एक ही परिसर में 21 गोपुरम हैं। सबसे ऊँचा राजगोपुरम करीब 73 मीटर का है और वो 1987 में पूरा हुआ।\n\nSources: https://en.wikipedia.org/wiki/Ranganathaswamy_Temple,_Srirangam\n\nPhotos (Wikimedia Commons): IM3847 (CC BY-SA 4.0), Writer hit (CC BY-SA 4.0), Lodo (CC BY-SA 2.0).\nVoice: AI (Chatterbox, open source). Instagram: @the.temple.trail",
+   "tags": [
+    "Srirangam",
+    "श्रीरंगम",
+    "Tamil Nadu",
+    "Indian temples",
+    "temple mystery",
+    "Temple Trail",
+    "shorts"
+   ],
+   "file": "reels/022-srirangam.mp4"
   }
  ],
  "rules": "Windsor free plan = 1 YouTube upload per day (resets midnight Pacific = 13:30 IST). Upload the first queue item in the 19:11 IST run as private with publish_at 21:00 IST same day, category 27, made_for_kids false; then move it to done with its video_id. New reels are appended to the end of the queue. Today's (14 Dec) upload already done at 14:11 IST, so the 19:11 run on 14 Dec skips YouTube."

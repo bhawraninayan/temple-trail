@@ -2,27 +2,6 @@
  "note": "Finished reels waiting to post. Daily runs post the first item here INSTEAD of making a new reel, after the checks in 'before_post'.",
  "queue": [
   {
-   "file": "reels/023-kashi-vishwanath.mp4",
-   "temple": "Kashi Vishwanath Temple, Varanasi",
-   "hook_type": "number question: 1 टन सोना किसने दिया?",
-   "voice": "Chatterbox (free), female B",
-   "trial": true,
-   "caption": "एक मंदिर के लिए... पूरा 1 टन सोना? किसने दिया? ✨\n\nकाशी विश्वनाथ, वाराणसी। महाराजा रणजीत सिंह ने मंदिर पर सोना चढ़ाने के लिए करीब 1 टन सोना दान किया। आज का मंदिर इंदौर की रानी अहिल्याबाई होल्कर ने 1780 में बनवाया था।\nमंदिर की तस्वीर करीब 1915 की रंगी हुई फोटो है।\n\nये उस दोस्त को भेजो जिसके साथ काशी जाना है 🔁\nआप काशी गए हो? कमेंट में \"हर हर महादेव\" लिखो 👇\n\n📸 Photos (Wikimedia Commons): Unknown author (Public domain), आशीष भटनागर (CC BY-SA 4.0). Voice: AI (Chatterbox, open source)\n\n#KashiVishwanath #Varanasi #AhilyabaiHolkar #IndianTemples #TempleTrail",
-   "youtube": {
-    "title": "काशी विश्वनाथ का रहस्य: 1 टन सोना किसने दिया? #shorts",
-    "description": "एक मंदिर के लिए... पूरा 1 टन सोना? किसने दिया? ✨ काशी विश्वनाथ, वाराणसी। महाराजा रणजीत सिंह ने मंदिर पर सोना चढ़ाने के लिए करीब 1 टन सोना दान किया। आज का मंदिर इंदौर की रानी अहिल्याबाई होल्कर ने 1780 में बनवाया था।\n\nमंदिर की तस्वीर करीब 1915 की रंगी हुई फोटो है।\n\nSources: https://en.wikipedia.org/wiki/Kashi_Vishwanath_Temple\n\nPhotos (Wikimedia Commons): Unknown author (Public domain), आशीष भटनागर (CC BY-SA 4.0).\nVoice: AI (Chatterbox, open source). Instagram: @the.temple.trail",
-    "tags": [
-     "Kashi Vishwanath",
-     "काशी विश्वनाथ",
-     "Varanasi",
-     "Indian temples",
-     "temple mystery",
-     "Temple Trail",
-     "shorts"
-    ]
-   }
-  },
-  {
    "file": "reels/024-kamakhya.mp4",
    "temple": "Kamakhya Temple, Guwahati",
    "hook_type": "mystery question: कोई मूर्ति नहीं, तो पूजा किसकी?",

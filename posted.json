@@ -271,5 +271,18 @@
   "status": "posted",
   "posted_ist": "2026-12-31 19:13",
   "note": "posted as normal reel: Trial Reel refused (account has too few followers for trial reels)"
+ },
+ {
+  "day": "2027-01-01",
+  "slot": "19:11",
+  "temple": "Kashi Vishwanath Temple, Varanasi",
+  "hook_type": "number question: 1 टन सोना किसने दिया?",
+  "style": "short v5",
+  "voice": "Chatterbox (free), female B",
+  "file": "reels/023-kashi-vishwanath.mp4",
+  "media_id": "17904380376399216",
+  "status": "posted",
+  "posted_ist": "2027-01-01 19:13",
+  "note": "posted as normal reel: Trial Reel refused (account has too few followers for trial reels)"
  }
 ]

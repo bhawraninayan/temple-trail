@@ -215,9 +215,7 @@
    ],
    "file": "reels/021-amarnath.mp4",
    "video_id": "B5GFfHd8Wp4"
-  }
- ],
- "queue": [
+  },
   {
    "title": "श्रीरंगम मंदिर का रहस्य: 155 एकड़ में मंदिर है या शहर? #shorts",
    "description": "एक ही मंदिर... 155 एकड़ में? ये मंदिर है या पूरा शहर? 🤯 श्री रंगनाथस्वामी मंदिर, श्रीरंगम (तमिलनाडु)। एक ही परिसर में 21 गोपुरम हैं। सबसे ऊँचा राजगोपुरम करीब 73 मीटर का है और वो 1987 में पूरा हुआ।\n\nSources: https://en.wikipedia.org/wiki/Ranganathaswamy_Temple,_Srirangam\n\nPhotos (Wikimedia Commons): IM3847 (CC BY-SA 4.0), Writer hit (CC BY-SA 4.0), Lodo (CC BY-SA 2.0).\nVoice: AI (Chatterbox, open source). Instagram: @the.temple.trail",
@@ -230,8 +228,11 @@
     "Temple Trail",
     "shorts"
    ],
-   "file": "reels/022-srirangam.mp4"
-  },
+   "file": "reels/022-srirangam.mp4",
+   "video_id": "bB0asFYTGiQ"
+  }
+ ],
+ "queue": [
   {
    "title": "काशी विश्वनाथ का रहस्य: 1 टन सोना किसने दिया? #shorts",
    "description": "एक मंदिर के लिए... पूरा 1 टन सोना? किसने दिया? ✨ काशी विश्वनाथ, वाराणसी। महाराजा रणजीत सिंह ने मंदिर पर सोना चढ़ाने के लिए करीब 1 टन सोना दान किया। आज का मंदिर इंदौर की रानी अहिल्याबाई होल्कर ने 1780 में बनवाया था।\n\nमंदिर की तस्वीर करीब 1915 की रंगी हुई फोटो है।\n\nSources: https://en.wikipedia.org/wiki/Kashi_Vishwanath_Temple\n\nPhotos (Wikimedia Commons): Unknown author (Public domain), आशीष भटनागर (CC BY-SA 4.0).\nVoice: AI (Chatterbox, open source). Instagram: @the.temple.trail",
@@ -245,6 +246,20 @@
     "shorts"
    ],
    "file": "reels/023-kashi-vishwanath.mp4"
+  },
+  {
+   "title": "कामाख्या मंदिर का रहस्य: कोई मूर्ति नहीं, तो पूजा किसकी? #shorts",
+   "description": "इस शक्तिपीठ में कोई मूर्ति ही नहीं... तो पूजा किसकी होती है? 🌺 कामाख्या मंदिर, गुवाहाटी (असम)। यहाँ चट्टान की एक दरार की पूजा होती है, जो ज़मीन के नीचे के झरने के पानी से हमेशा भरी रहती है। साल में एक बार अंबुबाची मेले पर, जो देवी के मासिक धर्म का उत्सव है, मंदिर तीन दिन बंद रहता है।\n\nSources: https://en.wikipedia.org/wiki/Kamakhya_Temple ; https://en.wikipedia.org/wiki/Ambubachi_Mela\n\nPhotos (Wikimedia Commons): Kunal Dalui (CC BY-SA 3.0), SurajJC (CC BY-SA 4.0), Hrishikeskashyap (CC BY-SA 4.0).\nVoice: AI (Chatterbox, open source). Instagram: @the.temple.trail",
+   "tags": [
+    "Kamakhya Temple",
+    "कामाख्या मंदिर",
+    "Assam",
+    "Indian temples",
+    "temple mystery",
+    "Temple Trail",
+    "shorts"
+   ],
+   "file": "reels/024-kamakhya.mp4"
   }
  ],
  "rules": "Windsor free plan = 1 YouTube upload per day (resets midnight Pacific = 13:30 IST). Upload the first queue item in the 19:11 IST run as private with publish_at 21:00 IST same day, category 27, made_for_kids false; then move it to done with its video_id. New reels are appended to the end of the queue. Today's (14 Dec) upload already done at 14:11 IST, so the 19:11 run on 14 Dec skips YouTube."

@@ -2,27 +2,6 @@
  "note": "Finished reels waiting to post. Daily runs post the first item here INSTEAD of making a new reel, after the checks in 'before_post'.",
  "queue": [
   {
-   "file": "reels/024-kamakhya.mp4",
-   "temple": "Kamakhya Temple, Guwahati",
-   "hook_type": "mystery question: कोई मूर्ति नहीं, तो पूजा किसकी?",
-   "voice": "Chatterbox (free), male A",
-   "trial": true,
-   "caption": "इस शक्तिपीठ में कोई मूर्ति ही नहीं... तो पूजा किसकी होती है? 🌺\n\nकामाख्या मंदिर, गुवाहाटी (असम)। यहाँ चट्टान की एक दरार की पूजा होती है, जो ज़मीन के नीचे के झरने के पानी से हमेशा भरी रहती है। साल में एक बार अंबुबाची मेले पर, जो देवी के मासिक धर्म का उत्सव है, मंदिर तीन दिन बंद रहता है।\n\nये उस दोस्त को भेजो जिसे असम घूमने जाना है 🔁\nक्या आपको ये पता था? कमेंट में \"जय माँ कामाख्या\" लिखो 👇\n\n📸 Photos (Wikimedia Commons): Kunal Dalui (CC BY-SA 3.0), SurajJC (CC BY-SA 4.0), Hrishikeskashyap (CC BY-SA 4.0). Voice: AI (Chatterbox, open source)\n\n#KamakhyaTemple #Assam #AmbubachiMela #IndianTemples #TempleTrail",
-   "youtube": {
-    "title": "कामाख्या मंदिर का रहस्य: कोई मूर्ति नहीं, तो पूजा किसकी? #shorts",
-    "description": "इस शक्तिपीठ में कोई मूर्ति ही नहीं... तो पूजा किसकी होती है? 🌺 कामाख्या मंदिर, गुवाहाटी (असम)। यहाँ चट्टान की एक दरार की पूजा होती है, जो ज़मीन के नीचे के झरने के पानी से हमेशा भरी रहती है। साल में एक बार अंबुबाची मेले पर, जो देवी के मासिक धर्म का उत्सव है, मंदिर तीन दिन बंद रहता है।\n\nSources: https://en.wikipedia.org/wiki/Kamakhya_Temple ; https://en.wikipedia.org/wiki/Ambubachi_Mela\n\nPhotos (Wikimedia Commons): Kunal Dalui (CC BY-SA 3.0), SurajJC (CC BY-SA 4.0), Hrishikeskashyap (CC BY-SA 4.0).\nVoice: AI (Chatterbox, open source). Instagram: @the.temple.trail",
-    "tags": [
-     "Kamakhya Temple",
-     "कामाख्या मंदिर",
-     "Assam",
-     "Indian temples",
-     "temple mystery",
-     "Temple Trail",
-     "shorts"
-    ]
-   }
-  },
-  {
    "file": "reels/025-mitaoli.mp4",
    "temple": "Chausath Yogini Temple, Mitaoli",
    "hook_type": "question: संसद भवन इस मंदिर से बना?",
